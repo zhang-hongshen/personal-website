@@ -4,7 +4,7 @@ import { FerryDemo } from "~/components/ferry-demo";
 import { FerryModel } from "~/components/ferry-model";
 import { Glyph } from "~/components/glyph";
 import {
-    ComingSoonButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -36,8 +36,7 @@ export default function Ferry() {
                 id="ferry"
                 tint="#1f5fd6 18%"
                 visual={<FerryModel className="mb-2 max-w-[560px]" />}
-                tagline={t("ferry.s3_sftp_and_webdav_in")}
-                action={<ComingSoonButton label={t("ferry.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Ferry" />}
                 note={t("ferry.requirements")}
             >
                 <FerryDemo className="mt-16" />

@@ -8,17 +8,18 @@ import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
 import { PRODUCT_GROUPS } from "~/lib/products";
 
-const TAGLINES: Record<string, { tagline: string; desc: string }> = {
-    modelcraft: { tagline: "home.on_device_ai_assistant", desc: "home.a_private_ai_assistant_that" },
-    arthub: { tagline: "home.media_library", desc: "home.movies_tv_shows_and_music" },
-    keel: { tagline: "home.redis_client", desc: "home.a_native_redis_client_for" },
-    tunestudio: { tagline: "home.vocal_pitch_correction", desc: "home.put_your_singing_on_pitch" },
-    container: { tagline: "home.linux_containers", desc: "home.run_linux_containers_on_your_mac" },
-    cellar: { tagline: "home.notes_and_databases", desc: "home.pages_tables_and_databases_that" },
-    quaero: { tagline: "home.database_client", desc: "home.a_native_client_for_sql_and" },
-    pinch: { tagline: "home.trackpad_scale", desc: "home.weigh_light_objects_on_your" },
-    screenshot: { tagline: "home.scrolling_screenshots", desc: "home.capture_mark_up_and_scroll" },
-    ferry: { tagline: "home.file_transfer", desc: "home.browse_s3_sftp_and_webdav" },
+const PRODUCT_LABELS: Record<string, string> = {
+    modelcraft: "home.on_device_ai_assistant",
+    arthub: "home.media_library",
+    keel: "home.redis_client",
+    tunestudio: "home.vocal_pitch_correction",
+    container: "home.linux_containers",
+    cellar: "home.notes_and_databases",
+    quaero: "home.database_client",
+    pinch: "home.trackpad_scale",
+    screenshot: "home.scrolling_screenshots",
+    ferry: "home.file_transfer",
+    vox: "home.local_dictation",
 };
 
 export default function Home() {
@@ -53,10 +54,10 @@ export default function Home() {
                                             <ProductIcon id={p.id} className="-m-1 size-[88px]" width={80} height={80} />
                                             <div>
                                                 <h3 className="text-2xl font-bold">{p.name}</h3>
-                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(TAGLINES[p.id].tagline)}</p>
+                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(PRODUCT_LABELS[p.id])}</p>
                                             </div>
                                         </Link>
-                                        <p className="text-muted-foreground">{t(TAGLINES[p.id].desc)}</p>
+                                        <p className="text-muted-foreground">{t(`${p.id}.tagline`)}</p>
                                         <div className="mt-auto flex flex-wrap items-center gap-3">
                                             <Button asChild variant="outline">
                                                 <Link to={href}>{t("home.learn_more")}</Link>

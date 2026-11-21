@@ -1,0 +1,39 @@
+.vox-flow {
+    position: relative;
+    overflow: hidden;
+    margin: 1.5rem auto 0;
+}
+.vox-flow svg {
+    display: block;
+}
+.vox-signal {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    opacity: .65;
+}
+.vox-transcript {
+    fill: var(--text);
+    white-space: pre;
+    font-size: clamp(16px, 2vw, 23px);
+    font-weight: 500;
+}
+.vox-capsule {
+    color: var(--text);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.vox-capsule-shell {
+    fill: var(--surface);
+    stroke: var(--border-strong);
+    stroke-width: .5;
+}
+.vox-capsule-meter {
+    stroke-width: 3;
+    opacity: .8;
+}

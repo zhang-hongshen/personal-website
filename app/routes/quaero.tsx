@@ -32,7 +32,6 @@ export default function Quaero() {
             <Hero
                 id="quaero"
                 tint="#5b62d6 18%"
-                tagline={t("quaero.a_native_client_for_sql_and")}
                 action={<ComingSoonButton label={t("quaero.coming_soon")} />}
                 note={t("quaero.requirements")}
             >

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="background" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b2336"/><stop offset="1" stop-color="#0a0e19"/></linearGradient>
+    <linearGradient id="voice" x2="0" y2="1"><stop stop-color="#63bbff"/><stop offset="1" stop-color="#3e71f2"/></linearGradient>
+  </defs>
+  <rect x="72" y="72" width="880" height="880" rx="192" fill="url(#background)"/>
+  <g fill="url(#voice)">
+    <rect x="236" y="280" width="96" height="288" rx="48"/>
+    <rect x="350" y="368" width="96" height="288" rx="48"/>
+    <rect x="464" y="456" width="96" height="288" rx="48"/>
+    <rect x="578" y="368" width="96" height="288" rx="48"/>
+    <rect x="692" y="280" width="96" height="288" rx="48"/>
+  </g>
+</svg>

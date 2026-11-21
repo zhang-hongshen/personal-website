@@ -25,38 +25,28 @@
   },
   "home": {
     "made_for_every_day": "Made for every day",
-    "on_device_ai_assistant": "Local AI assistant",
-    "a_private_ai_assistant_that": "A private AI assistant that runs entirely locally. Ask questions, write, create images and music, and get everyday work done.",
     "learn_more": "Learn more",
-    "media_library": "Media library",
-    "movies_tv_shows_and_music": "Movies, TV shows and music, organized automatically — with artwork, lyrics and subtitles.",
-    "redis_client": "Redis client",
-    "a_native_redis_client_for": "A native Redis client that opens instantly and stays smooth past 100,000 keys. Browse, edit and watch the server without the wait.",
-    "vocal_pitch_correction": "Vocal pitch correction",
-    "put_your_singing_on_pitch": "Put your singing on pitch. One click for Auto Tune, or move every note by hand.",
     "better_together": "Better together",
     "one_conversation_every_app": "One conversation, every app",
     "tell_modelcraft_what_you_need": "Tell ModelCraft what you need, and it works your other apps for you — playing a film in Arthub, looking up keys in Keel, tuning a vocal in TuneStudio or starting a container.",
     "coming_soon": "Coming soon",
     "meta": {
       "title": "Home",
-      "description": "ModelCraft, Arthub, Keel, TuneStudio, Container, Cellar, Quaero and Pinch — made for every day."
+      "description": "Mac apps for local AI, dictation, media, development and everyday work."
     },
+    "on_device_ai_assistant": "Local AI assistant",
+    "media_library": "Media library",
+    "redis_client": "Redis client",
+    "vocal_pitch_correction": "Vocal pitch correction",
     "linux_containers": "Linux containers",
-    "run_linux_containers_on_your_mac": "Run Linux containers on your Mac. Pick an image, set ports and folders, and it's running in seconds.",
     "notes_and_databases": "Notes and databases",
-    "pages_tables_and_databases_that": "Notes, tables and databases, all kept locally. Write, organize and find anything — even offline.",
-    "trackpad_scale": "Trackpad scale",
-    "weigh_light_objects_on_your": "Weigh light objects on your MacBook's trackpad. Tare, hold, count pieces and calibrate — like a real scale.",
-    "scrolling_screenshots": "Scrolling screenshots",
-    "capture_mark_up_and_scroll": "A menu bar screenshot tool built for scrolling capture. Scroll a window as usual and get every scroll area in one long picture, then mark it up in place.",
     "database_client": "Database client",
-    "a_native_client_for_sql_and": "A native client for SQL and vector databases: MySQL, PostgreSQL, SQLite, Qdrant and Milvus. Browse tables and collections, edit rows, run queries and find similar vectors.",
+    "trackpad_scale": "Trackpad scale",
+    "scrolling_screenshots": "Scrolling screenshots",
     "file_transfer": "File transfer",
-    "browse_s3_sftp_and_webdav": "One window for S3, SFTP and WebDAV. Browse buckets and servers like Finder, and move files between them."
+    "local_dictation": "Local dictation"
   },
   "modelcraft": {
-    "ai_that_runs_entirely_on": "AI that runs entirely locally",
     "download_for_macos": "Download for macOS",
     "apple_silicon_m1_or_later": "Apple silicon (M1 or later) · macOS 15 or later",
     "capable_and_completely_private": "Capable. And completely private",
@@ -94,10 +84,10 @@
     "runs_on_its_own_schedule": "Runs on its own schedule",
     "give_it_a_prompt_and_a_time": "Give it a prompt and a time. Every day or every week, it runs the task with your connected apps — a digest of today's notes, a movie for Friday night.",
     "demo_chat_title": "Ask, and it works your apps",
-    "demo_chat_body": "Replies come from the model on your Mac. Open a reply's tool calls to see which apps it used and what each one sent back."
+    "demo_chat_body": "Replies come from the model on your Mac. Open a reply's tool calls to see which apps it used and what each one sent back.",
+    "tagline": "Put local AI to work on your ideas."
   },
   "arthub": {
-    "movies_shows_and_music_beautifully": "Movies, shows and music. Beautifully organized",
     "apple_silicon_m1_or_later": "Apple silicon (M1 or later) and Intel · macOS 14 or later",
     "add_a_folder_arthub_does": "Add a folder. Arthub does the rest",
     "recognition": "Recognition",
@@ -130,10 +120,10 @@
     "demo_shows_body": "Episodes are grouped by season, specials included, and each one remembers how far you got.",
     "demo_music_title": "Music with lyrics that follow along",
     "demo_music_body": "Browse by song, album or artist, play an album, and open Lyrics to see each line light up as it’s sung.",
-    "demo_library_body": "Media lists every file in the folder and what Arthub recognized it as. Files stay where they are, and a drive that goes offline keeps its titles in the library."
+    "demo_library_body": "Media lists every file in the folder and what Arthub recognized it as. Files stay where they are, and a drive that goes offline keeps its titles in the library.",
+    "tagline": "Find the scene from the line you remember."
   },
   "keel": {
-    "a_native_redis_client": "A native Redis client. Fast, fluid, instant",
     "coming_soon": "Coming Soon",
     "requirements": "macOS 26 or later · iOS 26 or later",
     "connections": "Connections",
@@ -158,14 +148,14 @@
     "demo_insights_title": "See where the memory goes",
     "demo_insights_body": "Insights breaks memory down by type and key prefix, lists the largest keys, and shows the server’s clients, commands and slow log.",
     "demo_console_title": "A console of its own",
-    "demo_console_body": "Run any Redis command in the console beside your keys. It uses its own connection, so blocking commands never stall the browser."
+    "demo_console_body": "Run any Redis command in the console beside your keys. It uses its own connection, so blocking commands never stall the browser.",
+    "tagline": "Find your Redis key in a hundred thousand."
   },
   "tunestudio": {
-    "put_your_singing_on_pitch": "Put your singing on pitch. No studio required",
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15 or later",
+    "requirements": "macOS 15 or later · Apple silicon for stem separation",
     "one_click_or_every_note": "One click, or every note",
-    "made_for_beginners_with_room": "Made for beginners, with room to grow — Auto Tune when you want it done, hands-on editing when you want control.",
+    "made_for_beginners_with_room": "Isolate the vocal and tune the notes that need it.",
     "open_any_recording": "Open any recording",
     "wav_mp3_and_m4a": "WAV, MP3 and M4A — open a file or drop it on the window.",
     "see_your_singing": "See your singing",
@@ -199,14 +189,14 @@
       "title": "TuneStudio",
       "description": "TuneStudio puts your singing on pitch — Auto Tune in one click, or adjust every note by hand."
     },
-    "demo_hint": "Try it: press Play to hear the take, turn on Auto Tune or pick a style, drag a note up or down, and play it again. Hover the curve to read each pitch."
+    "demo_hint": "Try it: press Play to hear the take, turn on Auto Tune or pick a style, drag a note up or down, and play it again. Hover the curve to read each pitch.",
+    "tagline": "Find your pitch without losing your voice."
   },
   "container": {
     "meta": {
       "title": "Container",
       "description": "Container runs Linux containers natively on your Mac, in a light app that opens in seconds."
     },
-    "linux_containers_native_on_your_mac": "Linux containers, native on your Mac",
     "coming_soon": "Coming Soon",
     "requirements": "macOS 26 or later on Apple silicon",
     "choose_host_ports_or_leave": "choose host ports, or leave them unpublished.",
@@ -234,18 +224,18 @@
     "demo_networks_title": "Networks between containers",
     "demo_networks_body": "Create networks and join containers to them. Each network has its own mode and subnet, and shows how many containers are on it.",
     "demo_volumes_title": "Volumes that outlive containers",
-    "demo_volumes_body": "Keep data in a volume and it stays when the container is deleted. See how much space each one uses."
+    "demo_volumes_body": "Keep data in a volume and it stays when the container is deleted. See how much space each one uses.",
+    "tagline": "Give Linux a home on your Mac."
   },
   "cellar": {
     "meta": {
       "title": "Cellar",
       "description": "Cellar is a notes and databases app that keeps everything local. Write, organize and link your ideas, no internet needed."
     },
-    "notes_and_databases_that_stay": "Notes and databases that stay local",
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15.0 or later",
+    "requirements": "macOS 15.0 or later · Apple silicon for local AI extraction",
     "everything_is_a_block": "Everything is a block",
-    "write_notes_build_databases_and": "Write notes, build databases and link them together. Every page is made of blocks you can type, drag and nest.",
+    "write_notes_build_databases_and": "Turn notes into an editable database, all on device.",
     "pages_and_blocks": "Pages and blocks",
     "headings_lists_to_dos_code": "Headings, lists, to-dos, code, images, diagrams and mind maps — type “/” to add any of them.",
     "databases": "Databases",
@@ -270,7 +260,8 @@
     "edits_deletes_and_whole_imports": "Edits, deletes and whole imports each come back with ⌘Z.",
     "yours_to_take": "Yours to take",
     "export_to_open_formats_whenever": "Export to open formats whenever you like. No lock-in.",
-    "demo_hint": "Try it: type in a page, press “/” for block types, add a page with +, or drag cards on the Tasks board."
+    "demo_hint": "Try it: type in a page, press “/” for block types, add a page with +, or drag cards on the Tasks board.",
+    "tagline": "Build a home for your knowledge, right on your device."
   },
   "quaero": {
     "meta": {
@@ -290,19 +281,18 @@
     "the_mysql_and_postgresql_protocols": "The MySQL and PostgreSQL protocols are built in, and Qdrant and Milvus are reached through their REST APIs. No drivers to install.",
     "null_is_null": "NULL is NULL",
     "sql_null_shows_as_a": "SQL NULL shows as a badge, so it never looks like the text “NULL”.",
-    "a_native_client_for_sql_and": "A fast, native client for SQL and vector databases",
     "demo_sql_title": "PostgreSQL, MySQL and SQLite",
     "demo_sql_body": "Open a table to browse its rows, filter them with conditions, and double-click a cell to edit it. Table Info shows its columns and CREATE statement.",
     "demo_console_body": "The console opens beside the table. Run SQL and the results appear under it; on a vector database it sends REST requests instead.",
     "demo_vector_title": "Qdrant and Milvus, too",
-    "demo_vector_body": "Collections open like tables, and each vector shows as a color strip you can read at a glance. Right-click one to find the most similar rows."
+    "demo_vector_body": "Collections open like tables, and each vector shows as a color strip you can read at a glance. Right-click one to find the most similar rows.",
+    "tagline": "Turn a query into a clear answer."
   },
   "pinch": {
     "meta": {
       "title": "Pinch",
-      "description": "Pinch turns a MacBook's Force Touch trackpad into a small scale for light objects, with tare, hold, counting mode and calibration."
+      "description": "Weigh small objects on your MacBook’s Force Touch trackpad with Pinch."
     },
-    "turn_your_trackpad_into_a": "Turn your trackpad into a scale",
     "coming_soon": "Coming Soon",
     "requirements": "macOS 27 or later · a Mac with a Force Touch trackpad",
     "a_real_scale_on_your": "A real scale on your desk",
@@ -331,18 +321,18 @@
     "place_the_object_on_your": "Place the object on your fingertip or nail.",
     "read_the_weight": "Read the weight",
     "when_the_reading_settles_the": "When it settles, Stable lights up and the trackpad taps once.",
-    "demo_hint": "Try it: click the trackpad to rest a finger, put things from the desk on it, then tare, hold, count paper clips, or calibrate with the coin."
+    "demo_hint": "Try it: click the trackpad to rest a finger, put things from the desk on it, then tare, hold, count paper clips, or calibrate with the coin.",
+    "tagline": "Your MacBook trackpad is a scale."
   },
   "screenshot": {
     "meta": {
       "title": "Screenshot",
-      "description": "Screenshot is a native macOS menu bar screenshot tool built for scrolling capture, with in-place markup, a floating preview and combining screenshots."
+      "description": "Screenshot captures an entire scrolling window in one image and lets you mark it up in place."
     },
-    "screenshots_that_keep_scrolling": "Screenshots that keep scrolling",
     "requirements": "macOS 26 or later · free and open source",
     "demo_hint": "A whole window in one picture, made with scrolling capture. Scroll it yourself, or click the overview to jump.",
     "everything_from_the_menu_bar": "Everything from the menu bar",
-    "screenshot_lives_in_the_menu": "Screenshot lives in the menu bar, with no Dock icon. Global shortcuts start a capture from anywhere, and the result stays on the screen you're working on.",
+    "screenshot_lives_in_the_menu": "Capture the whole window, then brush over details you want to keep private.",
     "capture": "Capture",
     "click_a_window_or_drag": "Click a window or drag out a region. Move or resize the selection before you take it, on any display.",
     "markup_in_place": "Markup in place",
@@ -366,20 +356,20 @@
     "auto_scroll": "Auto",
     "on_a_window_auto_scrolls": "On a window, press Auto and Screenshot scrolls to the end for you.",
     "never_moves_the_pointer": "Hands off the pointer",
-    "you_stay_in_control_frames": "Screenshot never moves the pointer. It watches you scroll and joins frames as they settle."
+    "you_stay_in_control_frames": "Screenshot never moves the pointer. It watches you scroll and joins frames as they settle.",
+    "tagline": "Catch the whole story in one scroll."
   },
   "ferry": {
     "meta": {
       "title": "Ferry",
-      "description": "Ferry is a native macOS client for S3, SFTP and WebDAV storage, with Finder-style browsing, resumable transfers and in-place editing."
+      "description": "Ferry lets you browse and transfer files across S3, SFTP and WebDAV connections."
     },
-    "s3_sftp_and_webdav_in": "S3, SFTP and WebDAV in one Finder-style window.",
     "coming_soon": "Coming soon",
     "requirements": "macOS 15 or later",
     "demo_hint": "Try it: double-click a folder, upload a file, or drag one onto another connection to copy it there.",
     "model_label": "3D model of the ferry from Ferry's app icon",
     "remote_files_feel_local": "Remote files that feel local",
-    "ferry_browses_buckets_and_servers": "Ferry browses buckets and servers the way Finder browses your Mac, so there's nothing new to learn.",
+    "ferry_browses_buckets_and_servers": "Browse remote folders the same way you browse local files in Finder.",
     "browse_like_finder": "Browse like Finder",
     "tabs_list_icon_and_column": "Tabs, list, icon and column views, folders that expand in place, back and forward, rename by clicking the name.",
     "resumable_transfers": "Resumable transfers",
@@ -404,7 +394,8 @@
     "webdav": "WebDAV",
     "nextcloud_and_other_webdav_servers": "Nextcloud and other WebDAV servers, with server-side copy and move.",
     "ftp_and_smb": "FTP and SMB",
-    "on_the_way": "On the way."
+    "on_the_way": "On the way.",
+    "tagline": "Move files between servers like they’re folders."
   },
   "about": {
     "software_engineer_backend_ai_agents": "Software Engineer · Backend, AI Agents & native macOS apps",
@@ -493,5 +484,19 @@
         "<span class=\"lead\">Unit testing improvements</span>Raised coverage of legacy code and kept every incremental change above <span class=\"metric\">70%</span> coverage, lifting overall project coverage by <span class=\"metric\">10%+</span>."
       ]
     }
+  },
+  "vox": {
+    "meta": {
+      "title": "Vox",
+      "description": "Vox turns speech into text locally with Whisper."
+    },
+    "requirements": "Apple silicon · macOS 15 or later",
+    "demo_label": "A voice waveform enters Vox and the spoken words flow out.",
+    "phrases": [
+      "Meet me by the river.",
+      "Bring your sketchbook.",
+      "We can draw the sunset."
+    ],
+    "tagline": "Turn speech into writing, all on device."
   }
 }

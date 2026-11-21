@@ -34,7 +34,6 @@ export default function Screenshot() {
             <Hero
                 id="screenshot"
                 tint="#4a5cf0 18%"
-                tagline={t("screenshot.screenshots_that_keep_scrolling")}
                 action={<DownloadButton repo="zhang-hongshen/Screenshot" />}
                 note={t("screenshot.requirements")}
             >

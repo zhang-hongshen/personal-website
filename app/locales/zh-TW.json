@@ -25,38 +25,28 @@
   },
   "home": {
     "made_for_every_day": "為日常而生",
-    "on_device_ai_assistant": "本機 AI 助理",
-    "a_private_ai_assistant_that": "完全在本機執行的私人 AI 助理。問答、寫作、生成圖片與音樂，處理日常事務。",
     "learn_more": "進一步了解",
-    "media_library": "影音資料庫",
-    "movies_tv_shows_and_music": "自動整理電影、影集與音樂，配齊海報、歌詞與字幕。",
-    "redis_client": "Redis 用戶端",
-    "a_native_redis_client_for": "原生 Redis 用戶端，秒開即用，10 萬個 Key 依然流暢。瀏覽、編輯、監控伺服器，不必等待。",
-    "vocal_pitch_correction": "人聲修音",
-    "put_your_singing_on_pitch": "把歌聲修準。一鍵 Auto Tune，也能親手調整每一個音符。",
     "better_together": "連動",
     "one_conversation_every_app": "一次對話，調動所有 App",
     "tell_modelcraft_what_you_need": "告訴 ModelCraft 你想做什麼，它會替你操作其他 App：在 Arthub 裡播放電影、在 Keel 裡查找 Key、在 TuneStudio 裡修音，或啟動一個容器。",
     "coming_soon": "即將推出",
     "meta": {
       "title": "首頁",
-      "description": "ModelCraft、Arthub、Keel、TuneStudio、Container、Cellar、Quaero 與 Pinch——為日常而生。"
+      "description": "探索適用於 Mac 的本機 AI、聽寫、影音、開發與日常效率工具。"
     },
+    "on_device_ai_assistant": "本機 AI 助理",
+    "media_library": "影音資料庫",
+    "redis_client": "Redis 用戶端",
+    "vocal_pitch_correction": "人聲修音",
     "linux_containers": "Linux 容器",
-    "run_linux_containers_on_your_mac": "在 Mac 上執行 Linux 容器。選好映像檔，設定連接埠和資料夾，幾秒就能跑起來。",
     "notes_and_databases": "筆記與資料庫",
-    "pages_tables_and_databases_that": "筆記、表格與資料庫，全部保存在本機。書寫、整理、隨手找到，離線也能用。",
-    "trackpad_scale": "觸控式軌跡板秤",
-    "weigh_light_objects_on_your": "用 MacBook 的觸控式軌跡板秤輕巧的物件。扣重、鎖定、計數、校正，像一台真正的電子秤。",
-    "scrolling_screenshots": "捲動截圖",
-    "capture_mark_up_and_scroll": "主打捲動截圖的選單列截圖工具。照常捲動視窗，每個捲動區域都完整展開成一張長圖，還能原地標註。",
     "database_client": "資料庫用戶端",
-    "a_native_client_for_sql_and": "原生的 SQL 與向量資料庫用戶端，支援 MySQL、PostgreSQL、SQLite、Qdrant 和 Milvus。瀏覽表和集合、編輯資料、執行查詢，還能查找相似向量。",
+    "trackpad_scale": "觸控式軌跡板秤",
+    "scrolling_screenshots": "捲動截圖",
     "file_transfer": "檔案傳輸",
-    "browse_s3_sftp_and_webdav": "一個視窗管理 S3、SFTP 和 WebDAV。像 Finder 一樣瀏覽儲存貯體和伺服器，在它們之間搬運檔案。"
+    "local_dictation": "本機聽寫"
   },
   "modelcraft": {
-    "ai_that_runs_entirely_on": "AI，完全在本機執行",
     "download_for_macos": "下載 macOS 版",
     "apple_silicon_m1_or_later": "Apple 晶片（M1 及後續機型）· macOS 15 或以上版本",
     "capable_and_completely_private": "強大，而且私密",
@@ -94,10 +84,10 @@
     "runs_on_its_own_schedule": "時間一到，自己開工",
     "give_it_a_prompt_and_a_time": "寫下要做的事，排好時間。每天或每週，它都會結合已連接的 App 準時完成：彙整今天的筆記，替你挑一部週五晚上的電影。",
     "demo_chat_title": "說一句，它替你操作 App",
-    "demo_chat_body": "回覆由你 Mac 上的模型生成。展開回覆裡的工具呼叫，看看它用了哪些 App、每一步拿到了什麼。"
+    "demo_chat_body": "回覆由你 Mac 上的模型生成。展開回覆裡的工具呼叫，看看它用了哪些 App、每一步拿到了什麼。",
+    "tagline": "把想法交給你的本機 AI 助手。"
   },
   "arthub": {
-    "movies_shows_and_music_beautifully": "電影、影集與音樂，自成一庫",
     "apple_silicon_m1_or_later": "Apple 晶片（M1 及後續機型）與 Intel 晶片 · macOS 14 或以上版本",
     "add_a_folder_arthub_does": "加入資料夾，其餘交給 Arthub",
     "recognition": "智慧辨識",
@@ -130,10 +120,10 @@
     "demo_shows_body": "每一集都按季歸好，特別篇也不例外，每集都記得你看到哪裡。",
     "demo_music_title": "音樂，歌詞跟著唱",
     "demo_music_body": "依歌曲、專輯或藝人瀏覽，播放一張專輯，再打開歌詞，每一句唱到時都會亮起。",
-    "demo_library_body": "「媒體」列出資料夾裡的每個檔案，以及 Arthub 把它辨識成什麼。檔案原地不動；磁碟離線了，上面的影片和歌曲也仍留在資料庫中。"
+    "demo_library_body": "「媒體」列出資料夾裡的每個檔案，以及 Arthub 把它辨識成什麼。檔案原地不動；磁碟離線了，上面的影片和歌曲也仍留在資料庫中。",
+    "tagline": "記得一句台詞，就找得到那一幕。"
   },
   "keel": {
-    "a_native_redis_client": "原生 Redis 用戶端，快速、流暢",
     "coming_soon": "即將推出",
     "requirements": "macOS 26 或更新版本 · iOS 26 或更新版本",
     "connections": "連線",
@@ -158,14 +148,14 @@
     "demo_insights_title": "看清記憶體用在哪裡",
     "demo_insights_body": "「洞察」依類型和 Key 前綴拆分記憶體，列出最大的 Key，並顯示伺服器的用戶端、指令和慢查詢日誌。",
     "demo_console_title": "獨立的指令主控台",
-    "demo_console_body": "在 Key 旁邊的主控台裡執行任何 Redis 指令。它使用獨立的連線，阻塞指令也不會卡住瀏覽器。"
+    "demo_console_body": "在 Key 旁邊的主控台裡執行任何 Redis 指令。它使用獨立的連線，阻塞指令也不會卡住瀏覽器。",
+    "tagline": "十萬個 Redis 鍵，直達你要的那一個。"
   },
   "tunestudio": {
-    "put_your_singing_on_pitch": "把歌聲修準，不必進錄音室",
     "coming_soon": "即將推出",
-    "requirements": "macOS 15 或更新版本",
+    "requirements": "macOS 15 或更新版本 · 音軌分離需要 Apple 晶片",
     "one_click_or_every_note": "一鍵修音，或逐個音符",
-    "made_for_beginners_with_room": "為初學者設計，也留足了進階空間：想省事就用 Auto Tune，想掌控就親手編輯。",
+    "made_for_beginners_with_room": "分離人聲，只調整需要修正的音符。",
     "open_any_recording": "開啟任意錄音",
     "wav_mp3_and_m4a": "支援 WAV、MP3 與 M4A，開啟檔案或直接拖進視窗。",
     "see_your_singing": "看見你的演唱",
@@ -199,14 +189,14 @@
       "title": "TuneStudio",
       "description": "TuneStudio 幫你把歌聲修準：一鍵 Auto Tune，或親手調整每一個音符。"
     },
-    "demo_hint": "試試看：按播放聽原聲，打開 Auto Tune 或換一種風格，把一個音符上下拖動，再播放一次。把指標移到曲線上可以看每一處的音高。"
+    "demo_hint": "試試看：按播放聽原聲，打開 Auto Tune 或換一種風格，把一個音符上下拖動，再播放一次。把指標移到曲線上可以看每一處的音高。",
+    "tagline": "音準交給它，唱腔留給你。"
   },
   "container": {
     "meta": {
       "title": "Container",
       "description": "Container 讓 Linux 容器原生跑在 Mac 上，App 輕快，幾秒就能打開。"
     },
-    "linux_containers_native_on_your_mac": "Linux 容器，原生跑在 Mac 上",
     "coming_soon": "即將推出",
     "requirements": "需要 macOS 26 或更新版本，Apple 晶片",
     "choose_host_ports_or_leave": "選擇主機連接埠，或不映射。",
@@ -234,18 +224,18 @@
     "demo_networks_title": "容器之間的網路",
     "demo_networks_body": "新增網路並把容器加入其中。每個網路有自己的模式和子網路，並顯示有多少容器連上。",
     "demo_volumes_title": "比容器更長久的卷宗",
-    "demo_volumes_body": "資料放在卷宗裡，刪掉容器也不會遺失。每個卷宗用了多少空間一目了然。"
+    "demo_volumes_body": "資料放在卷宗裡，刪掉容器也不會遺失。每個卷宗用了多少空間一目了然。",
+    "tagline": "讓 Linux 容器在 Mac 上安家。"
   },
   "cellar": {
     "meta": {
       "title": "Cellar",
       "description": "Cellar 是一款筆記與資料庫 App，所有內容都保存在本機。書寫、整理、連結你的想法，無需連網。"
     },
-    "notes_and_databases_that_stay": "只留在本機的筆記與資料庫",
     "coming_soon": "即將推出",
-    "requirements": "macOS 15.0 或更新版本",
+    "requirements": "macOS 15.0 或更新版本 · 本機 AI 擷取需要 Apple 晶片",
     "everything_is_a_block": "一切皆是區塊",
-    "write_notes_build_databases_and": "寫筆記、建資料庫，再把它們連起來。每個頁面都由可輸入、可拖移、可巢狀的區塊組成。",
+    "write_notes_build_databases_and": "在本機把筆記整理成可編輯的資料庫。",
     "pages_and_blocks": "頁面與區塊",
     "headings_lists_to_dos_code": "標題、清單、待辦、程式碼、圖片、流程圖和心智圖——輸入「/」即可加入。",
     "databases": "資料庫",
@@ -270,7 +260,8 @@
     "edits_deletes_and_whole_imports": "編輯、刪除，乃至整次匯入，都能用 ⌘Z 還原。",
     "yours_to_take": "資料隨你帶走",
     "export_to_open_formats_whenever": "隨時匯出為開放格式，不被綁定。",
-    "demo_hint": "試試看：在頁面裡打字，輸入「/」換區塊類型，點 + 新增頁面，或者在任務看板上拖曳卡片。"
+    "demo_hint": "試試看：在頁面裡打字，輸入「/」換區塊類型，點 + 新增頁面，或者在任務看板上拖曳卡片。",
+    "tagline": "讓零散筆記，在本機自成一庫。"
   },
   "quaero": {
     "meta": {
@@ -290,19 +281,18 @@
     "the_mysql_and_postgresql_protocols": "內建 MySQL 與 PostgreSQL 協定，Qdrant 和 Milvus 透過各自的 REST API 連線，無需安裝驅動程式。",
     "null_is_null": "NULL 就是 NULL",
     "sql_null_shows_as_a": "SQL NULL 顯示為標記，不會和文字「NULL」混淆。",
-    "a_native_client_for_sql_and": "快速流暢的原生用戶端，SQL 與向量資料庫都能用",
     "demo_sql_title": "PostgreSQL、MySQL 和 SQLite",
     "demo_sql_body": "打開一張表格瀏覽資料，用條件篩選列，按兩下儲存格即可編輯。「表格資訊」顯示欄位和 CREATE 陳述式。",
     "demo_console_body": "主控台在表格旁邊打開。執行 SQL，結果就顯示在下方；連到向量資料庫時，它改為傳送 REST 請求。",
     "demo_vector_title": "也支援 Qdrant 和 Milvus",
-    "demo_vector_body": "集合像表格一樣打開，每個向量都顯示成一條色帶，一眼就能看懂。按右鍵點向量即可尋找最相似的列。"
+    "demo_vector_body": "集合像表格一樣打開，每個向量都顯示成一條色帶，一眼就能看懂。按右鍵點向量即可尋找最相似的列。",
+    "tagline": "敲下查詢，看見答案。"
   },
   "pinch": {
     "meta": {
       "title": "Pinch",
-      "description": "Pinch 把 MacBook 的壓感觸控式軌跡板變成一台秤輕物的小秤，支援扣重、鎖定、計數模式與校正。"
+      "description": "用 Pinch 在 MacBook 的力度觸控式軌跡板上秤量小物件。"
     },
-    "turn_your_trackpad_into_a": "把觸控式軌跡板變成一台秤",
     "coming_soon": "即將推出",
     "requirements": "macOS 27 或以上版本 · 配備壓感觸控式軌跡板的 Mac",
     "a_real_scale_on_your": "桌上的一台真秤",
@@ -331,18 +321,18 @@
     "place_the_object_on_your": "把物件放在指尖或指甲上。",
     "read_the_weight": "讀取重量",
     "when_the_reading_settles_the": "讀數穩定後，「穩定」燈亮起，軌跡板輕震一下。",
-    "demo_hint": "試試看：點一下觸控板放上手指，把桌上的東西放上去，然後扣重、鎖定讀數、數迴紋針，或者用硬幣校正。"
+    "demo_hint": "試試看：點一下觸控板放上手指，把桌上的東西放上去，然後扣重、鎖定讀數、數迴紋針，或者用硬幣校正。",
+    "tagline": "把 MacBook 觸控板變成一台小秤。"
   },
   "screenshot": {
     "meta": {
       "title": "Screenshot",
-      "description": "Screenshot 是一款原生 macOS 選單列截圖工具，主打捲動截圖，支援原地標註、浮動預覽和拼圖。"
+      "description": "Screenshot 將捲動視窗擷取成一張長圖，擷取後即可標註。"
     },
-    "screenshots_that_keep_scrolling": "能一直往下捲的截圖",
     "requirements": "macOS 26 或以上版本 · 免費開源",
     "demo_hint": "捲動截圖得到的整窗長圖。可以自己捲動，或點按右側縮圖跳轉。",
     "everything_from_the_menu_bar": "一切都在選單列",
-    "screenshot_lives_in_the_menu": "Screenshot 常駐選單列，不佔 Dock。全域快速鍵隨時開始截圖，結果就留在你正在用的螢幕上。",
+    "screenshot_lives_in_the_menu": "擷取整個視窗，用馬賽克遮住私人資訊。",
     "capture": "截圖",
     "click_a_window_or_drag": "點按視窗或拖出區域，截圖前還能移動、縮放選取範圍；支援多部顯示器。",
     "markup_in_place": "原地標註",
@@ -366,20 +356,20 @@
     "auto_scroll": "自動",
     "on_a_window_auto_scrolls": "擷取視窗時點「自動」，Screenshot 會替你一路捲到底。",
     "never_moves_the_pointer": "不碰你的指標",
-    "you_stay_in_control_frames": "Screenshot 從不移動指標。它看著你捲動，等畫面穩定後再拼接。"
+    "you_stay_in_control_frames": "Screenshot 從不移動指標。它看著你捲動，等畫面穩定後再拼接。",
+    "tagline": "一路捲動，一張長圖。"
   },
   "ferry": {
     "meta": {
       "title": "Ferry",
-      "description": "Ferry 是一款原生 macOS 遠端儲存用戶端，支援 S3、SFTP 和 WebDAV，像 Finder 一樣瀏覽，傳輸可續傳，遠端檔案可直接編輯。"
+      "description": "用 Ferry 瀏覽並傳輸 S3、SFTP 與 WebDAV 上的檔案。"
     },
-    "s3_sftp_and_webdav_in": "在一個像 Finder 的視窗裡管理 S3、SFTP 和 WebDAV。",
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本",
     "demo_hint": "試試看：按兩下打開檔案夾、上傳檔案，或把檔案拖到另一個連線上拷貝過去。",
     "model_label": "Ferry App 圖示中渡輪的 3D 模型",
     "remote_files_feel_local": "遠端檔案，用起來像本機",
-    "ferry_browses_buckets_and_servers": "Ferry 瀏覽儲存貯體和伺服器的方式，和 Finder 瀏覽你的 Mac 一樣，不用重新學。",
+    "ferry_browses_buckets_and_servers": "像在 Finder 裡瀏覽本機檔案一樣瀏覽遠端檔案夾。",
     "browse_like_finder": "像 Finder 一樣瀏覽",
     "tabs_list_icon_and_column": "分頁，列表、圖像和直欄顯示方式，檔案夾原地展開，前進後退，點名稱就能重新命名。",
     "resumable_transfers": "可續傳的傳輸",
@@ -404,7 +394,8 @@
     "webdav": "WebDAV",
     "nextcloud_and_other_webdav_servers": "Nextcloud 等 WebDAV 伺服器，拷貝和搬移都在伺服器端完成。",
     "ftp_and_smb": "FTP 和 SMB",
-    "on_the_way": "即將支援。"
+    "on_the_way": "即將支援。",
+    "tagline": "伺服器之間，檔案一拖就到。"
   },
   "about": {
     "software_engineer_backend_ai_agents": "軟體工程師 · 後端開發、AI Agent 與原生 macOS 應用程式",
@@ -502,5 +493,19 @@
       ]
     },
     "certificate": "全國計算機等級考試二級合格證書"
+  },
+  "vox": {
+    "meta": {
+      "title": "Vox",
+      "description": "Vox 使用 Whisper 在本機將語音轉成文字。"
+    },
+    "requirements": "Apple 晶片 · macOS 15 或以上版本",
+    "demo_label": "語音波形流入 Vox，轉寫的文字沿曲線流出。",
+    "phrases": [
+      "傍晚，河邊見。",
+      "帶上你的速寫本。",
+      "我們一起畫日落。"
+    ],
+    "tagline": "開口成文，聲音留在本機。"
   }
 }

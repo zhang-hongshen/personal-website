@@ -34,7 +34,6 @@ export default function Pinch() {
             <Hero
                 id="pinch"
                 tint="#ff6b4a 16%"
-                tagline={t("pinch.turn_your_trackpad_into_a")}
                 action={<ComingSoonButton label={t("pinch.coming_soon")} />}
                 note={t("pinch.requirements")}
             >

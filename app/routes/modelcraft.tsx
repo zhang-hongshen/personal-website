@@ -27,7 +27,6 @@ export default function ModelCraft() {
             <Hero
                 id="modelcraft"
                 tint="#e8955a 20%"
-                tagline={t("modelcraft.ai_that_runs_entirely_on")}
                 action={<DownloadButton repo="zhang-hongshen/ModelCraft" />}
                 note={t("modelcraft.apple_silicon_m1_or_later")}
             >

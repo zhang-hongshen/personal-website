@@ -32,7 +32,6 @@ export default function Keel() {
             <Hero
                 id="keel"
                 tint="#d6293e 18%"
-                tagline={t("keel.a_native_redis_client")}
                 action={<ComingSoonButton label={t("keel.coming_soon")} />}
                 note={t("keel.requirements")}
             >

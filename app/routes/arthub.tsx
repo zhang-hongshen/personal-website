@@ -70,7 +70,6 @@ export default function Arthub() {
             <Hero
                 id="arthub"
                 tint="#e5484d 18%"
-                tagline={t("arthub.movies_shows_and_music_beautifully")}
                 action={<DownloadButton repo="zhang-hongshen/Arthub" />}
                 note={t("arthub.apple_silicon_m1_or_later")}
             >

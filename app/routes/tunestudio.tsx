@@ -64,7 +64,6 @@ export default function TuneStudio() {
             <Hero
                 id="tunestudio"
                 tint="#6a5cf0 18%"
-                tagline={t("tunestudio.put_your_singing_on_pitch")}
                 action={<ComingSoonButton label={t("tunestudio.coming_soon")} />}
                 note={t("tunestudio.requirements")}
             >

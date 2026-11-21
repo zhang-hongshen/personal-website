@@ -34,7 +34,6 @@ export default function Cellar() {
             <Hero
                 id="cellar"
                 tint="#ee9a3a 18%"
-                tagline={t("cellar.notes_and_databases_that_stay")}
                 action={<ComingSoonButton label={t("cellar.coming_soon")} />}
                 note={t("cellar.requirements")}
             >

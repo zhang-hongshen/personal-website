@@ -46,7 +46,6 @@ export default function Container() {
             <Hero
                 id="container"
                 tint="#339eff 18%"
-                tagline={t("container.linux_containers_native_on_your_mac")}
                 action={<ComingSoonButton label={t("container.coming_soon")} />}
                 note={t("container.requirements")}
             >

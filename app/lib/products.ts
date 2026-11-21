@@ -20,6 +20,9 @@ import screenshotIconDark from "~/assets/screenshot/icon-dark.png";
 import ferryIconLight from "~/assets/ferry/icon-light.png";
 import ferryIconDark from "~/assets/ferry/icon-dark.png";
 
+import voxIconLight from "~/assets/vox/icon-light.svg";
+import voxIconDark from "~/assets/vox/icon-dark.svg";
+
 /** Groups on the home page and in the Products menu, in display order. */
 export const CATEGORIES = ["ai", "developer", "media", "productivity"] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -44,6 +47,11 @@ export const PRODUCTS: Product[] = [
         id: "modelcraft", name: "ModelCraft", category: "ai", brand: "#e08a4e",
         icon: { light: modelcraftIconLight, dark: modelcraftIconDark },
         accent: { light: "#b85a24", dark: "#f0a06a" },
+    },
+    {
+        id: "vox", name: "Vox", category: "ai", brand: "#246ff0", ring: false,
+        icon: { light: voxIconLight, dark: voxIconDark },
+        accent: { light: "#2143c7", dark: "#63bbff" },
     },
     {
         id: "arthub", name: "Arthub", category: "media", brand: "#e5484d",
