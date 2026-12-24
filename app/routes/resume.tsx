@@ -145,7 +145,7 @@ export default function Resume() {
     const certificate = i18n.exists("about.certificate") ? t("about.certificate") : "";
     const sep = <span className="mx-1.5 opacity-50">·</span>;
     const chip =
-        "inline-flex h-[34px] items-center gap-[7px] rounded-full border border-border bg-card px-3.5 text-[13.5px] font-medium text-muted-foreground shadow-soft transition-[color,border-color] hover:border-border-strong hover:text-foreground hover:no-underline print:shadow-none [&>svg]:size-[15px] [&>svg]:flex-none";
+        "liquid-glass-pill inline-flex h-[34px] items-center gap-[7px] rounded-full px-3.5 text-[13.5px] font-medium text-muted-foreground transition-[color,transform,filter] duration-150 hover:text-foreground hover:brightness-[1.03] hover:no-underline active:scale-[0.97] dark:hover:brightness-110 print:border print:border-border print:shadow-none [&>svg]:size-[15px] [&>svg]:flex-none";
 
     return (
         <main className="pt-14 pb-[72px] print:p-0">

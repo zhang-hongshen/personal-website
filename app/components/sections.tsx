@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Button } from "~/components/ui/button";
@@ -156,34 +156,68 @@ export function Shot({ light, dark, alt, width, height, className, eager }: {
 /** A folder or file in a FileTree; `note` is a translation key shown at the end of the row. */
 export type FileNode = { name: string; icon?: SymbolName; note?: string; children?: FileNode[] };
 
-/** Folders and files laid out like a Finder list view, every folder open. */
+/** Folders and files laid out like a Finder list view; folders expand/collapse and files highlight their parsed note. */
 export function FileTree({ nodes }: { nodes: FileNode[] }) {
     const { t } = useTranslation();
-    const rows: { node: FileNode; depth: number }[] = [];
-    const walk = (list: FileNode[], depth: number) => list.forEach((node) => {
-        rows.push({ node, depth });
-        if (node.children) walk(node.children, depth + 1);
-    });
-    walk(nodes, 0);
+    const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
+    const [selected, setSelected] = useState<string | null>(null);
+
+    const rows: { key: string; node: FileNode; depth: number; isFolder: boolean; isClosed: boolean }[] = [];
+    const walk = (list: FileNode[], depth: number, prefix: string) =>
+        list.forEach((node) => {
+            const key = `${prefix}/${node.name}`;
+            const isFolder = Boolean(node.children?.length);
+            const isClosed = Boolean(collapsed[key]);
+            rows.push({ key, node, depth, isFolder, isClosed });
+            if (isFolder && !isClosed) walk(node.children!, depth + 1, key);
+        });
+    walk(nodes, 0, "");
+
+    const toggleFolder = (key: string) => setCollapsed((c) => ({ ...c, [key]: !c[key] }));
+
     return (
         <div className="overflow-x-auto rounded-card border border-border bg-card p-3 shadow-card">
-            {rows.map(({ node, depth }, i) => (
-                <div
-                    key={i}
-                    className="flex h-8 items-center gap-2 rounded-md px-2 text-[14px] whitespace-nowrap odd:bg-muted/50"
-                    style={{ paddingLeft: 8 + depth * 22 }}
-                >
-                    {node.children
-                        ? <SFSymbol name="chevron.down" className="size-2.5 shrink-0 text-faint" />
-                        : <span className="w-2.5 shrink-0" />}
-                    <SFSymbol
-                        name={node.children ? "folder" : node.icon ?? "doc"}
-                        className={cn("size-4 shrink-0", node.children ? "text-[#1a8cff]" : "text-muted-foreground")}
-                    />
-                    <span className="truncate">{node.name}</span>
-                    {node.note && <span className="ml-auto pl-6 text-[13px] text-faint">{t(node.note)}</span>}
-                </div>
-            ))}
+            {rows.map(({ key, node, depth, isFolder, isClosed }) => {
+                const isSelected = selected === key;
+                return (
+                    <button
+                        key={key}
+                        type="button"
+                        aria-expanded={isFolder ? !isClosed : undefined}
+                        aria-pressed={!isFolder ? isSelected : undefined}
+                        onClick={() => (isFolder ? toggleFolder(key) : setSelected((s) => (s === key ? null : key)))}
+                        className={cn(
+                            "flex h-8 w-full cursor-pointer items-center gap-2 rounded-md px-2 text-left text-[14px] whitespace-nowrap transition-colors odd:bg-muted/50 hover:bg-foreground/[0.05] dark:hover:bg-white/[0.07]",
+                            isSelected && "!bg-primary/14 text-foreground",
+                        )}
+                        style={{ paddingLeft: 8 + depth * 22 }}
+                    >
+                        {isFolder ? (
+                            <SFSymbol
+                                name="chevron.down"
+                                className={cn("size-2.5 shrink-0 text-faint transition-transform duration-150", isClosed && "-rotate-90")}
+                            />
+                        ) : (
+                            <span className="w-2.5 shrink-0" />
+                        )}
+                        <SFSymbol
+                            name={isFolder ? "folder" : node.icon ?? "doc"}
+                            className={cn("size-4 shrink-0", isFolder ? "text-[#1a8cff]" : isSelected ? "text-primary" : "text-muted-foreground")}
+                        />
+                        <span className="truncate">{node.name}</span>
+                        {node.note && (
+                            <span
+                                className={cn(
+                                    "ml-auto pl-6 text-[13px] transition-colors",
+                                    isSelected ? "font-semibold text-primary" : "text-faint",
+                                )}
+                            >
+                                {t(node.note)}
+                            </span>
+                        )}
+                    </button>
+                );
+            })}
         </div>
     );
 }

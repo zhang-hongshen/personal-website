@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { ModelCraftCliPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { InstallCommand } from "~/components/install-command";
 import { ModelCraftDemo, ModelCraftDesktop } from "~/components/modelcraft-demo";
@@ -49,6 +50,7 @@ export default function ModelCraft() {
                 <Eyebrow>{t("modelcraft.cli_eyebrow")}</Eyebrow>
                 <h2 className="text-[clamp(30px,5vw,48px)] font-bold tracking-[-0.03em]">{t("modelcraft.cli_title")}</h2>
                 <p className="mx-auto mt-4 max-w-[600px] text-lg text-muted-foreground">{t("modelcraft.cli_body")}</p>
+                <ModelCraftCliPreview />
                 <div className="mt-7 flex flex-col items-center gap-3.5">
                     <InstallCommand repo="zhang-hongshen/modelcraft-cli" name="ModelCraft CLI" />
                     <Button asChild variant="outline" size="sm">

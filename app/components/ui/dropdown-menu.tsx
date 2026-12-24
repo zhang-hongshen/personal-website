@@ -23,8 +23,8 @@ function DropdownMenuContent({
                 data-slot="dropdown-menu-content"
                 sideOffset={sideOffset}
                 className={cn(
-                    "z-[200] min-w-[200px] overflow-hidden rounded-2xl border border-border bg-popover p-1.5 text-popover-foreground shadow-float",
-                    "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-[0.98] data-[state=open]:zoom-in-[0.98] data-[side=bottom]:slide-in-from-top-1.5",
+                    "liquid-glass-menu z-[200] min-w-[200px] overflow-hidden rounded-[22px] p-1.5 text-popover-foreground",
+                    "data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-[0.96] data-[state=open]:zoom-in-[0.96] data-[side=bottom]:slide-in-from-top-1.5",
                     className,
                 )}
                 {...props}
@@ -38,7 +38,7 @@ function DropdownMenuItem({ className, ...props }: React.ComponentProps<typeof D
         <DropdownMenuPrimitive.Item
             data-slot="dropdown-menu-item"
             className={cn(
-                "relative flex cursor-pointer select-none items-center gap-3 rounded-[10px] p-2.5 text-sm text-foreground outline-none hover:no-underline focus:bg-accent data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
+                "relative flex cursor-pointer select-none items-center gap-3 rounded-[16px] p-2.5 text-sm text-foreground outline-none transition-colors hover:no-underline focus:bg-foreground/[0.06] dark:focus:bg-white/[0.1] data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
                 className,
             )}
             {...props}
@@ -73,7 +73,7 @@ function DropdownMenuRadioItem({
         <DropdownMenuPrimitive.RadioItem
             data-slot="dropdown-menu-radio-item"
             className={cn(
-                "relative flex cursor-pointer select-none items-center justify-between gap-3 rounded-[10px] px-3 py-[9px] text-sm text-foreground outline-none focus:bg-accent data-[state=checked]:font-semibold",
+                "relative flex cursor-pointer select-none items-center justify-between gap-3 rounded-[16px] px-3 py-[9px] text-sm text-foreground outline-none transition-colors focus:bg-foreground/[0.06] dark:focus:bg-white/[0.1] data-[state=checked]:font-semibold",
                 className,
             )}
             {...props}

@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { FerryTransferPreview } from "~/components/feature-widgets";
 import { FerryDemo } from "~/components/ferry-demo";
 import { FerryModel } from "~/components/ferry-model";
 import { Glyph } from "~/components/glyph";
@@ -49,7 +50,10 @@ export default function Ferry() {
                 <FeatureGrid features={FEATURES} />
             </Section>
 
-            <Statement eyebrow="ferry.drag_between_servers" title="ferry.copy_across_connections" body="ferry.paste_or_drag_between_tabs" />
+            <Statement className="pb-6" eyebrow="ferry.drag_between_servers" title="ferry.copy_across_connections" body="ferry.paste_or_drag_between_tabs" />
+            <Section className="pt-0">
+                <FerryTransferPreview />
+            </Section>
 
             <Statement className="pb-8" eyebrow="ferry.protocols" title="ferry.one_interface_for_every_protocol" />
             <Section className="pt-6">

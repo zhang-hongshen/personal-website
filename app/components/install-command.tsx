@@ -105,7 +105,7 @@ export function InstallCommand({
     return (
         <div
             className={cn(
-                "mx-auto inline-flex max-w-full items-center gap-2 rounded-full border border-border bg-card py-1.5 pr-1.5 pl-4 text-left shadow-soft",
+                "liquid-glass-pill mx-auto inline-flex max-w-full items-center gap-2 rounded-full py-1.5 pr-1.5 pl-4 text-left",
                 className,
             )}
         >

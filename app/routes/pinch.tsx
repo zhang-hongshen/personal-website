@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { PinchCounterPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { PinchDemo } from "~/components/pinch-demo";
 import {
@@ -47,7 +48,10 @@ export default function Pinch() {
                 <FeatureGrid features={FEATURES} />
             </Section>
 
-            <Statement eyebrow="pinch.counting_mode" title="pinch.count_instead_of_weigh" body="pinch.press_tare_add_ten_identical" />
+            <Statement className="pb-6" eyebrow="pinch.counting_mode" title="pinch.count_instead_of_weigh" body="pinch.press_tare_add_ten_identical" />
+            <Section className="pt-0">
+                <PinchCounterPreview />
+            </Section>
 
             <Statement className="pb-8" eyebrow="pinch.how_it_works" title="pinch.four_steps_to_a_reading" />
             <Section className="pt-6">

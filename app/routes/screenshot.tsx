@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 
+import { ScreenshotStitchPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { ScreenshotDemo } from "~/components/screenshot-demo";
 import {
@@ -47,7 +48,10 @@ export default function Screenshot() {
                 <FeatureGrid features={FEATURES} />
             </Section>
 
-            <Statement eyebrow="screenshot.scrolling_capture" title="screenshot.like_an_endless_screen" body="screenshot.the_result_looks_like_the" />
+            <Statement className="pb-6" eyebrow="screenshot.scrolling_capture" title="screenshot.like_an_endless_screen" body="screenshot.the_result_looks_like_the" />
+            <Section className="pt-0">
+                <ScreenshotStitchPreview />
+            </Section>
 
             <Statement className="pb-8" eyebrow="screenshot.scrolling" title="screenshot.scroll_however_you_like" />
             <Section className="pt-6">

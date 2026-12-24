@@ -5,14 +5,13 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "~/lib/utils";
 
 const buttonVariants = cva(
-    "inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-transparent font-semibold transition-[transform,box-shadow,background-color,border-color,color] duration-150 cursor-pointer hover:no-underline disabled:pointer-events-none disabled:opacity-60 aria-disabled:cursor-default aria-disabled:opacity-60 aria-disabled:shadow-none [&_svg]:pointer-events-none [&_svg]:shrink-0",
+    "inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-transparent font-semibold transition-[transform,box-shadow,background-color,border-color,color,filter] duration-150 cursor-pointer hover:no-underline active:scale-[0.97] disabled:pointer-events-none disabled:opacity-60 aria-disabled:cursor-default aria-disabled:opacity-60 aria-disabled:shadow-none aria-disabled:transform-none [&_svg]:pointer-events-none [&_svg]:shrink-0",
     {
         variants: {
             variant: {
-                default:
-                    "bg-primary text-primary-foreground shadow-[inset_0_1px_0_rgba(255,255,255,0.2),0_8px_24px_-8px_color-mix(in_srgb,var(--accent)_70%,transparent)] hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.2),0_12px_28px_-8px_color-mix(in_srgb,var(--accent)_80%,transparent)]",
-                outline: "bg-card text-foreground border-border-strong hover:bg-accent",
-                ghost: "text-muted-foreground hover:bg-accent hover:text-foreground",
+                default: "liquid-glass-primary text-primary-foreground",
+                outline: "liquid-glass-pill text-foreground hover:brightness-[1.03] dark:hover:brightness-110",
+                ghost: "text-muted-foreground hover:bg-foreground/[0.06] hover:text-foreground dark:hover:bg-white/[0.08]",
             },
             size: {
                 default: "h-11 px-[22px] text-[15px] [&_svg]:size-[18px]",

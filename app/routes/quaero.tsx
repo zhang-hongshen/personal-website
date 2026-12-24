@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { QuaeroSafetyPreview } from "~/components/feature-widgets";
 import { QuaeroDemo, type QuaeroStop } from "~/components/quaero-demo";
 import {
     DownloadButton, Hero, Points, ProductMeta, Section, Statement,
@@ -40,7 +41,10 @@ export default function Quaero() {
                 </FeatureTour>
             </Hero>
 
-            <Statement className="pb-8" eyebrow="quaero.security" title="quaero.careful_with_your_credentials" />
+            <Statement className="pb-6" eyebrow="quaero.security" title="quaero.careful_with_your_credentials" />
+            <Section className="pt-0 pb-10">
+                <QuaeroSafetyPreview />
+            </Section>
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>

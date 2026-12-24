@@ -1,5 +1,7 @@
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { StemMixerPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { TuneStudioDemo } from "~/components/tunestudio-demo";
 import {
@@ -7,6 +9,7 @@ import {
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
+import { cn } from "~/lib/utils";
 
 export const handle: AccentHandle = { accent: getProduct("tunestudio").accent };
 
@@ -19,11 +22,19 @@ const FEATURES: Feature[] = [
     { icon: <Glyph><path d="M12 15V3m0 12-5-5m5 5 5-5M5 21h14" /></Glyph>, title: "tunestudio.export", body: "tunestudio.wav_for_best_quality_or" },
 ];
 
-const STYLES = [
-    { name: "tunestudio.natural", body: "tunestudio.gently_nudges_notes_toward_pitch" },
-    { name: "tunestudio.balanced", body: "tunestudio.puts_every_held_note_on" },
-    { name: "tunestudio.robotic", body: "tunestudio.snaps_notes_flat_onto_pitch" },
+type TuneStyle = "natural" | "balanced" | "robotic";
+
+const STYLES: { id: TuneStyle; name: string; body: string }[] = [
+    { id: "natural", name: "tunestudio.natural", body: "tunestudio.gently_nudges_notes_toward_pitch" },
+    { id: "balanced", name: "tunestudio.balanced", body: "tunestudio.puts_every_held_note_on" },
+    { id: "robotic", name: "tunestudio.robotic", body: "tunestudio.snaps_notes_flat_onto_pitch" },
 ];
+
+const CURVES: Record<TuneStyle, string> = {
+    natural: "M40 169 C70 161 100 171 130 163 S150 156 165 142 C185 109 210 107 240 111 S300 103 330 109 C345 126 365 137 390 133 S430 138 445 149 C460 178 490 192 520 197 S560 193 570 195",
+    balanced: "M40 165 C70 164 100 166 160 165 C170 150 175 110 185 105 L330 105 C340 120 345 135 355 135 L440 135 C450 150 455 190 465 195 L570 195",
+    robotic: "M40 165 L162 165 L178 105 L332 105 L348 135 L442 135 L458 195 L570 195",
+};
 
 const STEPS = [
     { title: "tunestudio.open", body: "tunestudio.choose_a_recording_of_a" },
@@ -33,7 +44,7 @@ const STEPS = [
 ];
 
 // A sung line (dashed) and the tuned result snapped onto the notes, over a piano roll.
-function PianoRoll() {
+function PianoRoll({ style }: { style: TuneStyle }) {
     return (
         <div className="roll overflow-hidden rounded-2xl border border-border bg-card" aria-hidden="true">
             <svg className="block h-auto w-full" viewBox="0 0 600 300">
@@ -49,7 +60,7 @@ function PianoRoll() {
                 <rect className="note" x="350" y="120" width="90" height="30" rx="6" />
                 <rect className="note" x="460" y="180" width="110" height="30" rx="6" />
                 <path className="raw" d="M40 172 C70 158 100 176 130 160 S150 150 165 140 C185 110 210 112 240 118 S300 100 330 112 C345 128 365 140 390 132 S430 140 445 150 C460 175 490 186 520 200 S560 190 570 196" />
-                <path className="tuned" d="M40 165 C70 164 100 166 160 165 C170 150 175 110 185 105 L330 105 C340 120 345 135 355 135 L440 135 C450 150 455 190 465 195 L570 195" />
+                <path className="tuned transition-all duration-300" d={CURVES[style]} />
                 <line className="playhead" x1="250" y1="0" x2="250" y2="300" />
             </svg>
         </div>
@@ -58,6 +69,7 @@ function PianoRoll() {
 
 export default function TuneStudio() {
     const { t } = useTranslation();
+    const [style, setStyle] = useState<TuneStyle>("balanced");
     return (
         <main className="pb-12">
             <ProductMeta id="tunestudio" />
@@ -82,19 +94,36 @@ export default function TuneStudio() {
                     <div>
                         <Eyebrow>{t("tunestudio.auto_tune")}</Eyebrow>
                         <h3>{t("tunestudio.three_styles_one_click")}</h3>
-                        <ul className="list-none !pl-0 [&>li]:!my-3">
-                            {STYLES.map((s) => (
-                                <li key={s.name}>
-                                    <strong className="text-foreground">{t(s.name)}</strong> — {t(s.body)}
-                                </li>
-                            ))}
-                        </ul>
+                        <div className="mt-4 space-y-2" role="group" aria-label={t("tunestudio.auto_tune")}>
+                            {STYLES.map((st) => {
+                                const active = style === st.id;
+                                return (
+                                    <button
+                                        key={st.id}
+                                        type="button"
+                                        aria-pressed={active}
+                                        onClick={() => setStyle(st.id)}
+                                        className={cn(
+                                            "w-full cursor-pointer rounded-2xl border p-3.5 text-left transition-colors",
+                                            active
+                                                ? "border-primary/40 bg-primary/10 text-foreground"
+                                                : "border-transparent bg-transparent text-muted-foreground hover:border-border hover:bg-muted/50",
+                                        )}
+                                    >
+                                        <strong className="text-foreground">{t(st.name)}</strong> — {t(st.body)}
+                                    </button>
+                                );
+                            })}
+                        </div>
                     </div>
-                    <PianoRoll />
+                    <PianoRoll style={style} />
                 </Split>
             </Section>
 
-            <Statement eyebrow="tunestudio.stems_eyebrow" title="tunestudio.stems_title" body="tunestudio.stems_body" />
+            <Statement className="pb-6" eyebrow="tunestudio.stems_eyebrow" title="tunestudio.stems_title" body="tunestudio.stems_body" />
+            <Section className="pt-0">
+                <StemMixerPreview />
+            </Section>
 
             <Statement className="pb-8" eyebrow="tunestudio.simple_by_default" title="tunestudio.open_tune_listen_export" />
             <Section className="pt-6">

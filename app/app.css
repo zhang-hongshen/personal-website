@@ -18,6 +18,7 @@
    or when the visitor picked dark. Pages tint the accent with --accent-l / --accent-d
    (set on <html> from the route's handle, see root.tsx). */
 :root {
+    --in-oklab: ;
     --bg: #fafafa;
     --surface: #ffffff;
     --surface-2: #f4f4f5;
@@ -29,13 +30,41 @@
     --border-strong: rgba(9, 9, 11, 0.14);
     --accent: var(--accent-l, #2563eb);
     --accent-ink: #ffffff;
-    --glow: color-mix(in srgb, var(--accent) 16%, transparent);
+    --glow: color-mix(in oklab, var(--accent) 18%, transparent);
     --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.05);
     --shadow: 0 1px 2px rgba(9, 9, 11, 0.04), 0 12px 32px -12px rgba(9, 9, 11, 0.12);
     --shadow-lg: 0 2px 4px rgba(9, 9, 11, 0.04), 0 32px 64px -24px rgba(9, 9, 11, 0.24);
+    --glass-bg: linear-gradient(180deg var(--in-oklab), rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.48));
+    --glass-bg-strong: linear-gradient(180deg var(--in-oklab), rgba(255, 255, 255, 0.84), rgba(255, 255, 255, 0.64));
+    --glass-bg-active: linear-gradient(180deg var(--in-oklab), rgba(255, 255, 255, 0.94), rgba(244, 244, 245, 0.78));
+    --glass-shadow:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.92),
+        inset 0 -1px 1px rgba(9, 9, 11, 0.04),
+        inset 0 0 0 0.5px rgba(255, 255, 255, 0.55),
+        0 0 0 1px rgba(9, 9, 11, 0.08),
+        0 4px 12px -2px rgba(9, 9, 11, 0.06),
+        0 16px 36px -12px rgba(9, 9, 11, 0.14);
+    --glass-shadow-sm:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.9),
+        inset 0 -1px 0.5px rgba(9, 9, 11, 0.04),
+        0 0 0 1px rgba(9, 9, 11, 0.08),
+        0 2px 8px -2px rgba(9, 9, 11, 0.06),
+        0 8px 20px -10px rgba(9, 9, 11, 0.1);
+    --glass-shadow-active:
+        inset 0 1px 0.5px rgba(255, 255, 255, 1),
+        0 1px 3px rgba(9, 9, 11, 0.08),
+        0 0 0 0.5px rgba(9, 9, 11, 0.06);
+    --glass-filter: blur(22px) saturate(190%) brightness(1.03);
+    --glass-filter-strong: blur(28px) saturate(200%) brightness(1.04);
     --font: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
     --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     color-scheme: light;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+    :root {
+        --in-oklab: in oklab;
+    }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -51,10 +80,31 @@
         --border-strong: rgba(255, 255, 255, 0.16);
         --accent: var(--accent-d, #60a5fa);
         --accent-ink: #09090b;
-        --glow: color-mix(in srgb, var(--accent) 22%, transparent);
+        --glow: color-mix(in oklab, var(--accent) 24%, transparent);
         --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
         --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -12px rgba(0, 0, 0, 0.6);
         --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 32px 64px -24px rgba(0, 0, 0, 0.8);
+        --glass-bg: linear-gradient(180deg var(--in-oklab), rgba(38, 38, 45, 0.64), rgba(20, 20, 24, 0.48));
+        --glass-bg-strong: linear-gradient(180deg var(--in-oklab), rgba(38, 38, 45, 0.8), rgba(20, 20, 24, 0.7));
+        --glass-bg-active: linear-gradient(180deg var(--in-oklab), rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.08));
+        --glass-shadow:
+            inset 0 1px 0.5px rgba(255, 255, 255, 0.28),
+            inset 0 -1px 1px rgba(255, 255, 255, 0.06),
+            inset 0 0 0 0.5px rgba(255, 255, 255, 0.08),
+            0 0 0 1px rgba(0, 0, 0, 0.45),
+            0 8px 24px -6px rgba(0, 0, 0, 0.55),
+            0 24px 48px -16px rgba(0, 0, 0, 0.72);
+        --glass-shadow-sm:
+            inset 0 1px 0.5px rgba(255, 255, 255, 0.24),
+            inset 0 -1px 0.5px rgba(255, 255, 255, 0.05),
+            0 0 0 1px rgba(0, 0, 0, 0.35),
+            0 4px 14px -4px rgba(0, 0, 0, 0.45);
+        --glass-shadow-active:
+            inset 0 1px 0.5px rgba(255, 255, 255, 0.26),
+            inset 0 -1px 0.5px rgba(255, 255, 255, 0.05),
+            0 2px 8px rgba(0, 0, 0, 0.3);
+        --glass-filter: blur(24px) saturate(185%) brightness(1.06);
+        --glass-filter-strong: blur(30px) saturate(195%) brightness(1.08);
         color-scheme: dark;
     }
 }
@@ -71,10 +121,31 @@
     --border-strong: rgba(255, 255, 255, 0.16);
     --accent: var(--accent-d, #60a5fa);
     --accent-ink: #09090b;
-    --glow: color-mix(in srgb, var(--accent) 22%, transparent);
+    --glow: color-mix(in oklab, var(--accent) 24%, transparent);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -12px rgba(0, 0, 0, 0.6);
     --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.3), 0 32px 64px -24px rgba(0, 0, 0, 0.8);
+    --glass-bg: linear-gradient(180deg var(--in-oklab), rgba(38, 38, 45, 0.64), rgba(20, 20, 24, 0.48));
+    --glass-bg-strong: linear-gradient(180deg var(--in-oklab), rgba(38, 38, 45, 0.8), rgba(20, 20, 24, 0.7));
+    --glass-bg-active: linear-gradient(180deg var(--in-oklab), rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.08));
+    --glass-shadow:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.28),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.06),
+        inset 0 0 0 0.5px rgba(255, 255, 255, 0.08),
+        0 0 0 1px rgba(0, 0, 0, 0.45),
+        0 8px 24px -6px rgba(0, 0, 0, 0.55),
+        0 24px 48px -16px rgba(0, 0, 0, 0.72);
+    --glass-shadow-sm:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.24),
+        inset 0 -1px 0.5px rgba(255, 255, 255, 0.05),
+        0 0 0 1px rgba(0, 0, 0, 0.35),
+        0 4px 14px -4px rgba(0, 0, 0, 0.45);
+    --glass-shadow-active:
+        inset 0 1px 0.5px rgba(255, 255, 255, 0.26),
+        inset 0 -1px 0.5px rgba(255, 255, 255, 0.05),
+        0 2px 8px rgba(0, 0, 0, 0.3);
+    --glass-filter: blur(24px) saturate(185%) brightness(1.06);
+    --glass-filter-strong: blur(30px) saturate(195%) brightness(1.08);
     color-scheme: dark;
 }
 
@@ -164,6 +235,66 @@
 :root[data-theme="dark"] .only-dark { display: block !important; }
 
 @layer components {
+    /* ---------- Liquid Glass (navigation & controls layer per Apple HIG) ---------- */
+    .scroll-edge-top {
+        background: linear-gradient(
+            180deg var(--in-oklab),
+            color-mix(in oklab, var(--bg) 74%, transparent) 0%,
+            color-mix(in oklab, var(--bg) 28%, transparent) 55%,
+            transparent 100%
+        );
+    }
+    .liquid-glass {
+        background: var(--glass-bg);
+        box-shadow: var(--glass-shadow);
+        -webkit-backdrop-filter: var(--glass-filter);
+        backdrop-filter: var(--glass-filter);
+    }
+    .liquid-glass-menu {
+        background: var(--glass-bg-strong);
+        box-shadow: var(--glass-shadow);
+        -webkit-backdrop-filter: var(--glass-filter-strong);
+        backdrop-filter: var(--glass-filter-strong);
+    }
+    .liquid-glass-pill {
+        background: var(--glass-bg);
+        box-shadow: var(--glass-shadow-sm);
+        -webkit-backdrop-filter: blur(16px) saturate(180%);
+        backdrop-filter: blur(16px) saturate(180%);
+    }
+    .liquid-glass-active,
+    .liquid-glass [data-state="open"] {
+        background: var(--glass-bg-active);
+        box-shadow: var(--glass-shadow-active);
+    }
+    .liquid-glass-primary {
+        background: linear-gradient(
+            180deg var(--in-oklab),
+            color-mix(in oklab, var(--accent) 95%, #ffffff 5%),
+            color-mix(in oklab, var(--accent) 92%, #000000 8%)
+        );
+        box-shadow:
+            inset 0 1px 0.5px rgba(255, 255, 255, 0.42),
+            inset 0 -1px 1px rgba(0, 0, 0, 0.14),
+            0 1px 2px rgba(0, 0, 0, 0.12),
+            0 10px 26px -8px color-mix(in oklab, var(--accent) 68%, transparent);
+    }
+    .liquid-glass-primary:hover {
+        box-shadow:
+            inset 0 1px 0.5px rgba(255, 255, 255, 0.52),
+            inset 0 -1px 1px rgba(0, 0, 0, 0.12),
+            0 2px 4px rgba(0, 0, 0, 0.14),
+            0 14px 32px -8px color-mix(in oklab, var(--accent) 78%, transparent);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .liquid-glass-menu[data-state="open"] {
+            animation-timing-function: ease-out;
+            animation-timing-function: linear(0, 0.45 15%, 1.06 38%, 0.98 60%, 1.005 80%, 1);
+            animation-duration: 240ms;
+        }
+    }
+
     /* Brand glow in the corner of each product card on the home page. */
     .product-card::before {
         content: "";
@@ -172,7 +303,7 @@
         width: 360px;
         height: 360px;
         border-radius: 50%;
-        background: radial-gradient(circle, color-mix(in srgb, var(--brand) 28%, transparent), transparent 65%);
+        background: radial-gradient(circle, color-mix(in oklab, var(--brand) 28%, transparent), transparent 65%);
         pointer-events: none;
         transition: opacity 0.25s;
         opacity: 0.7;
@@ -204,11 +335,11 @@
 .product-ring::before {
     content: "";
     position: absolute;
-    inset: 16%;
+    inset: 14%;
     border-radius: 50%;
     background:
-        radial-gradient(circle at 38% 50%, color-mix(in srgb, var(--ring) 20%, transparent), transparent 64%),
-        radial-gradient(circle at 62% 50%, color-mix(in srgb, var(--ring-2) 20%, transparent), transparent 64%);
+        radial-gradient(circle at 42% 50%, color-mix(in srgb, var(--ring) 16%, transparent), transparent 60%),
+        radial-gradient(circle at 58% 50%, color-mix(in srgb, var(--ring-2) 16%, transparent), transparent 60%);
     pointer-events: none;
 }
 .product-ring svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
@@ -219,7 +350,9 @@
     stroke-dasharray: 0.8 1.6;
     animation: ring-orbit 60s linear infinite;
 }
-.ring-link { stroke: var(--border-strong); stroke-width: 0.3; }
+.ring-hub-orbit { animation-direction: reverse; }
+.ring-link { stroke: var(--border-strong); stroke-width: 0.3; transition: stroke 0.2s, stroke-width 0.2s; }
+.ring-link-active { stroke-width: 0.55; stroke-opacity: 0.55; }
 .ring-flow {
     stroke: var(--flow-color, var(--ring));
     stroke-width: 0.6;
@@ -227,6 +360,7 @@
     stroke-dasharray: 14 86;
     animation: ring-flow 2.7s linear infinite;
 }
+.ring-flow-active { stroke-width: 1.05; }
 /* A Dock icon bouncing while its app is being used (ModelCraft demo). */
 .dock-bounce { animation: dock-bounce 0.7s ease-out 2; }
 @keyframes dock-bounce {
@@ -264,16 +398,12 @@
     animation-delay: -1.8s;
 }
 .ring-hub-multi {
-    width: 41%;
+    width: 44%;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 2%;
-    padding: 0 7%;
-    border: 1px solid var(--border-strong);
-    background: color-mix(in srgb, var(--surface) 84%, transparent);
-    backdrop-filter: blur(12px);
-    box-shadow: var(--shadow);
+    gap: 3%;
+    padding: 0 4%;
 }
 .ring-hub-multi::before, .ring-hub-multi::after {
     inset: 0;
@@ -293,8 +423,8 @@
     to { transform: scale(1.9); opacity: 0; }
 }
 @keyframes ring-pulse-multi {
-    from { transform: scale(1); opacity: 0.85; }
-    to { transform: scale(1.55); opacity: 0; }
+    from { transform: scale(1); opacity: 0.7; }
+    to { transform: scale(1.65); opacity: 0; }
 }
 .ring-node { width: 19%; aspect-ratio: 1; }
 .ring-node img { width: 100%; height: 100%; transition: transform 0.2s; }
@@ -315,16 +445,17 @@
     position: absolute;
     inset-block-end: calc(100% + 8px);
     inset-inline-end: 0;
-    padding: 3px 9px;
+    padding: 3px 10px;
     border-radius: 999px;
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
+    background: var(--glass-bg-strong);
+    box-shadow: var(--glass-shadow-sm);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    backdrop-filter: blur(16px) saturate(180%);
     color: var(--text);
     font-size: 12px;
     font-weight: 500;
     line-height: 1.4;
     white-space: nowrap;
-    box-shadow: var(--shadow-sm);
     pointer-events: none;
     opacity: 0;
     transform: translateY(4px);
@@ -348,6 +479,17 @@
 .roll .tuned { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .roll .playhead { stroke: var(--text); stroke-width: 1.5; opacity: .6; }
 
+@media (prefers-reduced-transparency: reduce) {
+    .liquid-glass,
+    .liquid-glass-menu,
+    .liquid-glass-pill,
+    .copy-tip {
+        background: var(--surface);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; }
     .product-ring *, .product-ring *::before, .product-ring *::after { animation: none !important; }
@@ -358,6 +500,12 @@
     @page { margin: 14mm; }
     :root { --bg: #fff; --surface: #fff; --text: #000; --text-2: #222; --text-3: #555; --border: #ddd; }
     body::before, .no-print { display: none !important; }
+    .liquid-glass, .liquid-glass-menu, .liquid-glass-pill, .liquid-glass-active, .liquid-glass-primary {
+        background: #fff !important;
+        box-shadow: none !important;
+        -webkit-backdrop-filter: none !important;
+        backdrop-filter: none !important;
+    }
     .wrap { padding: 0; }
     a { color: inherit; }
 }

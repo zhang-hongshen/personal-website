@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { ArthubDemo, type ArthubStop } from "~/components/arthub-demo";
+import { ArthubDialogueSearch } from "~/components/feature-widgets";
 import {
     DownloadButton, Eyebrow, FileTree, Hero, Points, ProductMeta, Section, Split, Statement, type FileNode,
 } from "~/components/sections";
@@ -89,7 +90,10 @@ export default function Arthub() {
                 </Split>
             </Section>
 
-            <Statement eyebrow="arthub.dialogue_search" title="arthub.jump_to_the_scene" body="arthub.search_dialogue_and_versions" />
+            <Statement className="pb-6" eyebrow="arthub.dialogue_search" title="arthub.jump_to_the_scene" body="arthub.search_dialogue_and_versions" />
+            <Section className="pt-0">
+                <ArthubDialogueSearch />
+            </Section>
 
             <Statement className="pb-8" eyebrow="arthub.library" title="arthub.always_in_sync" />
             <Section className="pt-6">

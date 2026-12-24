@@ -35,6 +35,8 @@
   },
   "home": {
     "made_for_every_day": "為日常而生",
+    "all_categories": "全部",
+    "filter_by_category": "依分類篩選應用",
     "learn_more": "進一步了解",
     "better_together": "連動",
     "one_conversation_every_app": "一次對話，調動所有 App",
@@ -42,7 +44,7 @@
     "coming_soon": "即將推出",
     "meta": {
       "title": "首頁",
-      "description": "探索適用於 Mac 的本機 AI、聽寫、影音、開發與日常效率工具。"
+      "description": "探索適用於 Mac 的本機 AI、即時語音桌面助理、影音、開發與日常效率工具。"
     },
     "on_device_ai_assistant": "本機 AI 助理",
     "media_library": "影音資料庫",
@@ -54,7 +56,7 @@
     "trackpad_scale": "觸控式軌跡板秤",
     "scrolling_screenshots": "捲動截圖",
     "file_transfer": "檔案傳輸",
-    "local_dictation": "本機聽寫"
+    "local_dictation": "即時語音桌面助理"
   },
   "modelcraft": {
     "download_for_macos": "下載 macOS 版",
@@ -519,23 +521,23 @@
   "vox": {
     "meta": {
       "title": "Vox",
-      "description": "本機選單列聽寫工具，開口即成潤飾後的文字，直接輸入到你正在工作的地方。"
+      "description": "本機即時桌面 AI 助理：看得見螢幕、聽得懂你的聲音，全程離線替你操控桌面、看螢幕問答與潤飾寫作。"
     },
     "requirements": "Apple 晶片 · macOS 15 或以上版本",
     "demo_label": "語音波形流入 Vox，轉寫的文字沿曲線流出。",
     "phrases": [
-      "傍晚，河邊見。",
-      "帶上你的速寫本。",
-      "我們一起畫日落。"
+      "幫我釘選這則筆記。",
+      "螢幕上的報錯是什麼意思？",
+      "明天下午四點半，河邊見。"
     ],
-    "dictate_anywhere": "隨處聽寫",
-    "dictate_anywhere_body": "透過選單列或全域快速鍵啟動，支援按住說話或單擊切換模式。",
-    "hundred_languages": "本機支援 100 種語言",
-    "hundred_languages_body": "邊說邊在 Mac 本機即時轉寫，音訊零上傳。",
-    "automatic_polish": "自動潤飾",
-    "automatic_polish_body": "貼上前自動整理標點、空格、語氣詞與口誤自我更正。",
-    "voice_editing": "語音改寫與記錄",
-    "voice_editing_body": "選取已有文字即可用語音指令直接修改，也可隨時回看近期錄音。",
-    "tagline": "開口成文，聲音留在本機。"
+    "dictate_anywhere": "隨時呼出，全程離線",
+    "dictate_anywhere_body": "透過選單列或全域快速鍵啟動即時對話，支援按住說話或單擊切換，畫面與音訊零上傳。",
+    "desktop_actions": "動手操作，不搶游標",
+    "desktop_actions_body": "替你點擊、輸入、切換 App 與觸發快速鍵，不搶佔滑鼠；涉及敏感操作前主動確認。",
+    "screen_answers": "看螢幕問答，即問即答",
+    "screen_answers_body": "對著螢幕上正在看的內容隨時開口提問，答案在精巧浮動面板中即時呈現。",
+    "voice_editing": "潤飾聽寫與語音改寫",
+    "voice_editing_body": "跨語言自然開口即成潤飾文字，也可選取既有段落，用一句話原地改寫。",
+    "tagline": "看得見螢幕、聽得懂聲音，在本機直接替你操作、回答與寫作。"
   }
 }

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
+import { KeelPatternDeletePreview } from "~/components/feature-widgets";
 import { KeelDemo, type KeelStop } from "~/components/keel-demo";
 import {
     DownloadButton, Hero, Points, ProductMeta, Section, Statement,
@@ -42,7 +43,10 @@ export default function Keel() {
 
             <Statement eyebrow="keel.connections" title="keel.tls_acl_and_ssh_tunnels" body="keel.connect_with_a_username_pick" />
 
-            <Statement className="pb-8" eyebrow="keel.safety" title="keel.careful_by_default" />
+            <Statement className="pb-6" eyebrow="keel.safety" title="keel.careful_by_default" />
+            <Section className="pt-0 pb-10">
+                <KeelPatternDeletePreview />
+            </Section>
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>

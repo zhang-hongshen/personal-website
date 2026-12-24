@@ -49,7 +49,7 @@ function Dictation({ phrases, language }: { phrases: string[]; language: string 
     const [playing, setPlaying] = useState(false);
     const elapsed = useRef(0);
     const phase = useRef(0);
-    const separator = language === "en" ? "  " : "　";
+    const separator = language.startsWith("zh") || language === "ja" ? "　" : "  ";
     const cycleText = phrases.join(separator) + separator;
     const center = width / 2;
     const inlet = center - CAPSULE_WIDTH / 2;
@@ -126,8 +126,8 @@ function Dictation({ phrases, language }: { phrases: string[]; language: string 
 
 const POINTS = [
     { title: "vox.dictate_anywhere", body: "vox.dictate_anywhere_body" },
-    { title: "vox.hundred_languages", body: "vox.hundred_languages_body" },
-    { title: "vox.automatic_polish", body: "vox.automatic_polish_body" },
+    { title: "vox.desktop_actions", body: "vox.desktop_actions_body" },
+    { title: "vox.screen_answers", body: "vox.screen_answers_body" },
     { title: "vox.voice_editing", body: "vox.voice_editing_body" },
 ];
 

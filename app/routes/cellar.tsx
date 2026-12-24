@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { CellarDemo } from "~/components/cellar-demo";
+import { CellarViewsPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import {
     DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
@@ -46,7 +47,10 @@ export default function Cellar() {
                 <FeatureGrid features={FEATURES} />
             </Section>
 
-            <Statement eyebrow="cellar.databases" title="cellar.structure_when_you_need_it" body="cellar.turn_any_page_into_a" />
+            <Statement className="pb-6" eyebrow="cellar.databases" title="cellar.structure_when_you_need_it" body="cellar.turn_any_page_into_a" />
+            <Section className="pt-0">
+                <CellarViewsPreview />
+            </Section>
 
             <Statement className="pb-8" eyebrow="cellar.privacy" title="cellar.local_first_by_design" />
             <Section className="pt-6">
