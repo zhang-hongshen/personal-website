@@ -20,8 +20,10 @@ import screenshotIconDark from "~/assets/screenshot/icon-dark.png";
 import ferryIconLight from "~/assets/ferry/icon-light.png";
 import ferryIconDark from "~/assets/ferry/icon-dark.png";
 
-import voxIconLight from "~/assets/vox/icon-light.svg";
-import voxIconDark from "~/assets/vox/icon-dark.svg";
+import voxIconLight from "~/assets/vox/icon-light.png";
+import voxIconDark from "~/assets/vox/icon-dark.png";
+import stenoIconLight from "~/assets/steno/icon-light.svg";
+import stenoIconDark from "~/assets/steno/icon-dark.svg";
 
 /** Groups on the home page and in the Products menu, in display order. */
 export const CATEGORIES = ["ai", "developer", "media", "productivity"] as const;
@@ -49,8 +51,13 @@ export const PRODUCTS: Product[] = [
         accent: { light: "#b85a24", dark: "#f0a06a" },
     },
     {
-        id: "vox", name: "Vox", category: "ai", brand: "#246ff0",
+        id: "vox", name: "Vox", category: "ai", brand: "#4f46e5",
         icon: { light: voxIconLight, dark: voxIconDark },
+        accent: { light: "#4338ca", dark: "#8b7cff" },
+    },
+    {
+        id: "steno", name: "Steno", category: "ai", brand: "#246ff0", ring: false,
+        icon: { light: stenoIconLight, dark: stenoIconDark },
         accent: { light: "#2143c7", dark: "#63bbff" },
     },
     {

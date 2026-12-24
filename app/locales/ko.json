@@ -56,7 +56,8 @@
     "trackpad_scale": "트랙패드 저울",
     "scrolling_screenshots": "스크롤 스크린샷",
     "file_transfer": "파일 전송",
-    "local_dictation": "실시간 음성 데스크톱 어시스턴트"
+    "local_dictation": "로컬 받아쓰기",
+    "voice_desktop_assistant": "실시간 음성 데스크톱 어시스턴트"
   },
   "modelcraft": {
     "download_for_macos": "macOS용 다운로드",
@@ -515,12 +516,6 @@
       "description": "화면을 보고 목소리를 들어, 작업 중인 바로 그 자리에서 실행하고 답하고 작성해 주는 로컬 실시간 데스크톱 AI 어시스턴트."
     },
     "requirements": "Apple Silicon · macOS 15 이상",
-    "demo_label": "음성 파형이 Vox로 들어가고, 말한 내용이 텍스트로 흘러나옵니다.",
-    "phrases": [
-      "이 메모를 상단에 고정해 줘.",
-      "이 오류는 무슨 뜻이야?",
-      "4시 30분에 강가에서 만나자."
-    ],
     "dictate_anywhere": "언제나 손 닿는 곳에",
     "dictate_anywhere_body": "메뉴 막대나 전역 단축키(눌러서 말하기 또는 토글)로 실시간 세션을 시작하세요. 클라우드 업로드는 전혀 없습니다.",
     "desktop_actions": "커서를 뺏지 않고 직접 실행",
@@ -530,5 +525,27 @@
     "voice_editing": "음성으로 받아쓰고 다듬기",
     "voice_editing_body": "여러 언어로 자연스럽고 매끄러운 문장을 받아쓰거나, 기존 텍스트를 선택한 뒤 말로 수정 지시를 내릴 수 있습니다.",
     "tagline": "화면을 보고 목소리를 들어, 기기 안에서 직접 실행하고 답하고 씁니다."
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "말한 생각을 작업 중인 곳에 바로 매끄러운 문장으로 입력해 주는 로컬 메뉴 막대 받아쓰기 앱입니다."
+    },
+    "requirements": "Apple Silicon · macOS 15 이상",
+    "demo_label": "음성 파형이 Steno로 들어가고 받아쓴 문장이 흘러나옵니다.",
+    "phrases": [
+      "저녁에 강가에서 만나요.",
+      "스케치북 챙겨 와요.",
+      "같이 노을을 그려요."
+    ],
+    "dictate_anywhere": "어디서나 받아쓰기",
+    "dictate_anywhere_body": "메뉴 막대나 전역 단축키로 길게 눌러 말하기 또는 토글 모드로 바로 시작합니다.",
+    "hundred_languages": "100개 언어 로컬 지원",
+    "hundred_languages_body": "말하는 즉시 Mac에서 실시간으로 받아쓰며 오디오는 클라우드로 전송되지 않습니다.",
+    "automatic_polish": "자동 다듬기",
+    "automatic_polish_body": "붙여넣기 전에 문장부호, 띄어쓰기, 군말과 말실수 정정을 자동으로 정리합니다.",
+    "voice_editing": "음성으로 수정 및 기록 확인",
+    "voice_editing_body": "기존 텍스트를 선택해 말로 바로 다듬거나 최근 녹음 기록을 다시 볼 수 있습니다.",
+    "tagline": "말하는 즉시 글이 됩니다. 모든 처리는 기기 안에서."
   }
 }

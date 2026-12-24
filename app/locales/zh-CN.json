@@ -56,7 +56,8 @@
     "trackpad_scale": "触控板秤",
     "scrolling_screenshots": "滚动截图",
     "file_transfer": "文件传输",
-    "local_dictation": "实时语音桌面助手"
+    "local_dictation": "本地听写",
+    "voice_desktop_assistant": "实时语音桌面助手"
   },
   "modelcraft": {
     "download_for_macos": "下载 macOS 版",
@@ -524,12 +525,6 @@
       "description": "本地实时桌面 AI 助手：看得见屏幕、听得懂你的声音，全程离线替你操控桌面、看屏问答与润色写作。"
     },
     "requirements": "Apple 芯片 · macOS 15 或更高版本",
-    "demo_label": "语音波形流入 Vox，转写的文字沿曲线流出。",
-    "phrases": [
-      "帮我置顶这条笔记。",
-      "屏幕上的报错是什么意思？",
-      "明天下午四点半，河边见。"
-    ],
     "dictate_anywhere": "随时呼出，全程离线",
     "dictate_anywhere_body": "通过菜单栏或全局快捷键启动实时会话，支持按住说话或单击切换，画面与音频零上传。",
     "desktop_actions": "动手操作，不抢光标",
@@ -539,5 +534,27 @@
     "voice_editing": "润色听写与语音改写",
     "voice_editing_body": "跨语言自然开口即成润色文字，也可选中已有段落，用一句话原地改写。",
     "tagline": "看得见屏幕、听得懂声音，在本地直接替你操作、回答与写作。"
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "本地菜单栏听写工具，开口即成润色后的文字，直接输入到你正在工作的地方。"
+    },
+    "requirements": "Apple 芯片 · macOS 15 或更高版本",
+    "demo_label": "语音波形流入 Steno，转写的文字沿曲线流出。",
+    "phrases": [
+      "傍晚，河边见。",
+      "带上你的速写本。",
+      "我们一起画日落。"
+    ],
+    "dictate_anywhere": "随处听写",
+    "dictate_anywhere_body": "通过菜单栏或全局快捷键启动，支持按住说话或单击切换模式。",
+    "hundred_languages": "本地支持 100 种语言",
+    "hundred_languages_body": "边说边在 Mac 本地实时转写，音频零上传。",
+    "automatic_polish": "自动润色",
+    "automatic_polish_body": "粘贴前自动整理标点、空格、语气词与口误自我更正。",
+    "voice_editing": "语音改写与记录",
+    "voice_editing_body": "选中已有文字即可用语音指令直接修改，也可随时回看近期录音。",
+    "tagline": "开口成文，声音留在本机。"
   }
 }

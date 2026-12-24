@@ -56,7 +56,8 @@
     "trackpad_scale": "Báscula en el trackpad",
     "scrolling_screenshots": "Capturas con desplazamiento",
     "file_transfer": "Transferencia de archivos",
-    "local_dictation": "Asistente de escritorio por voz en tiempo real"
+    "local_dictation": "Dictado local",
+    "voice_desktop_assistant": "Asistente de escritorio por voz en tiempo real"
   },
   "modelcraft": {
     "download_for_macos": "Descargar para macOS",
@@ -515,12 +516,6 @@
       "description": "Un asistente de IA local de escritorio en tiempo real que ve tu pantalla y escucha tu voz para actuar, responder y escribir justo donde trabajas."
     },
     "requirements": "Apple Silicon · macOS 15 o posterior",
-    "demo_label": "Una onda de voz entra en Vox y las palabras habladas salen escritas.",
-    "phrases": [
-      "Fija esta nota por mí.",
-      "¿Qué significa este error?",
-      "Quedamos a las 4:30 junto al río."
-    ],
     "dictate_anywhere": "Siempre a tu alcance",
     "dictate_anywhere_body": "Inicia una sesión en directo desde la barra de menús o con un atajo global — Pulsar para hablar o Alternar — sin subir nada a la nube.",
     "desktop_actions": "Actúa sin quitarte el cursor",
@@ -530,5 +525,27 @@
     "voice_editing": "Dicta y edita con la voz",
     "voice_editing_body": "Dicta textos bien redactados en varios idiomas, o selecciona texto existente y reescríbelo con instrucciones habladas.",
     "tagline": "Ve tu pantalla, escucha tu voz: actúa, responde y escribe en local."
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "Dictado local en la barra de menús que convierte tus ideas habladas en texto pulido justo donde trabajas."
+    },
+    "requirements": "Apple Silicon · macOS 15 o posterior",
+    "demo_label": "Una onda de voz entra en Steno y las palabras transcritas fluyen hacia afuera.",
+    "phrases": [
+      "Nos vemos junto al río.",
+      "Trae tu cuaderno de dibujo.",
+      "Podemos dibujar el atardecer."
+    ],
+    "dictate_anywhere": "Dicta en cualquier lugar",
+    "dictate_anywhere_body": "Actívalo desde la barra de menús o con un atajo global, manteniendo pulsado o con un toque.",
+    "hundred_languages": "100 idiomas en local",
+    "hundred_languages_body": "Transcribe al instante directamente en tu Mac, sin subir ningún audio a la nube.",
+    "automatic_polish": "Pulido automático",
+    "automatic_polish_body": "Limpia puntuación, espacios, muletillas y autocorrecciones antes de pegar.",
+    "voice_editing": "Edita con tu voz",
+    "voice_editing_body": "Selecciona texto y modifícalo con instrucciones habladas, o revisa grabaciones recientes.",
+    "tagline": "Convierte tu voz en texto, todo en el dispositivo."
   }
 }

@@ -56,7 +56,8 @@
     "trackpad_scale": "トラックパッドはかり",
     "scrolling_screenshots": "スクロールスクリーンショット",
     "file_transfer": "ファイル転送",
-    "local_dictation": "リアルタイム音声デスクトップアシスタント"
+    "local_dictation": "ローカル音声入力",
+    "voice_desktop_assistant": "リアルタイム音声デスクトップアシスタント"
   },
   "modelcraft": {
     "download_for_macos": "macOS版をダウンロード",
@@ -515,12 +516,6 @@
       "description": "画面を見て、声に耳を傾けるローカルリアルタイムデスクトップAIアシスタント。作業中のその場で操作・回答・文章作成まで完結します。"
     },
     "requirements": "Appleシリコン · macOS 15以降",
-    "demo_label": "音声波形がVoxに入り、話した言葉が文字になって流れ出します。",
-    "phrases": [
-      "このメモをピン留めして。",
-      "このエラーはどういう意味？",
-      "4時半に川辺で待ち合わせしよう。"
-    ],
     "dictate_anywhere": "いつでも、すぐそばに",
     "dictate_anywhere_body": "メニューバーやグローバルショートカットから、プッシュトゥトークまたはトグルでライブセッションを開始。クラウドへのアップロードは一切ありません。",
     "desktop_actions": "カーソルを奪わずに操作",
@@ -530,5 +525,27 @@
     "voice_editing": "声で書き、声で直す",
     "voice_editing_body": "言語をまたいで自然な文章を音声入力できるほか、選択したテキストを声の指示だけで書き直せます。",
     "tagline": "画面を見て、声を聴き、デバイス上で操作・回答・執筆まで。"
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "話した言葉をその場で自然な文章に整えて入力する、ローカル動作のメニューバー音声入力アプリ。"
+    },
+    "requirements": "Apple シリコン · macOS 15 以降",
+    "demo_label": "音声波形が Steno に入り、文字起こしされた文章が流れ出ます。",
+    "phrases": [
+      "夕方に川辺で会いましょう。",
+      "スケッチブックを持ってきて。",
+      "一緒に夕日を描こう。"
+    ],
+    "dictate_anywhere": "どこでも音声入力",
+    "dictate_anywhere_body": "メニューバーまたはグローバルショートカットから、長押しまたはトグルで起動できます。",
+    "hundred_languages": "100言語をローカルで認識",
+    "hundred_languages_body": "話しながら Mac 上でリアルタイム文字起こし。音声はクラウドへ一切送信されません。",
+    "automatic_polish": "自動で文章を整える",
+    "automatic_polish_body": "貼り付ける前に句読点やスペース、言いよどみや言い直しを自動で整えます。",
+    "voice_editing": "声で編集・履歴も確認",
+    "voice_editing_body": "選択したテキストを声の指示で書き換えたり、最近の録音を振り返ったりできます。",
+    "tagline": "話すだけで文章に。すべてデバイス上で完結。"
   }
 }

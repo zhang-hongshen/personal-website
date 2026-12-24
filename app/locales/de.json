@@ -56,7 +56,8 @@
     "trackpad_scale": "Trackpad-Waage",
     "scrolling_screenshots": "Scroll-Screenshots",
     "file_transfer": "Dateiübertragung",
-    "local_dictation": "Echtzeit-Sprachassistent für den Desktop"
+    "local_dictation": "Lokales Diktat",
+    "voice_desktop_assistant": "Echtzeit-Sprachassistent für den Desktop"
   },
   "modelcraft": {
     "download_for_macos": "Für macOS laden",
@@ -515,12 +516,6 @@
       "description": "Ein lokaler Echtzeit-Desktop-KI-Assistent, der deinen Bildschirm sieht und auf deine Stimme hört – um direkt dort zu handeln, zu antworten und zu schreiben, wo du arbeitest."
     },
     "requirements": "Apple Chips · macOS 15 oder neuer",
-    "demo_label": "Eine Sprachwellenform fließt in Vox hinein, und die gesprochenen Worte strömen heraus.",
-    "phrases": [
-      "Hefte diese Notiz für mich an.",
-      "Was bedeutet dieser Fehler?",
-      "Treffen um 16:30 Uhr am Fluss."
-    ],
     "dictate_anywhere": "Immer griffbereit",
     "dictate_anywhere_body": "Starte eine Live-Sitzung über die Menüleiste oder ein globales Tastaturkürzel – per Push-to-Talk oder Umschalten – ganz ohne Cloud-Uploads.",
     "desktop_actions": "Handelt, ohne dir den Cursor wegzunehmen",
@@ -530,5 +525,27 @@
     "voice_editing": "Per Stimme diktieren und überarbeiten",
     "voice_editing_body": "Diktiere druckreife Texte in mehreren Sprachen oder markiere vorhandenen Text und formuliere ihn per Sprachanweisung um.",
     "tagline": "Sieht deinen Bildschirm, hört deine Stimme – handelt, antwortet und schreibt direkt auf dem Gerät."
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "Lokales Menüleisten-Diktat, das gesprochene Gedanken direkt dort in geschliffenen Text verwandelt, wo du arbeitest."
+    },
+    "requirements": "Apple Silicon · macOS 15 oder neuer",
+    "demo_label": "Eine Sprachwellenform fließt in Steno ein und der geschriebene Text strömt heraus.",
+    "phrases": [
+      "Triff mich am Fluss.",
+      "Bring dein Skizzenbuch mit.",
+      "Wir zeichnen den Sonnenuntergang."
+    ],
+    "dictate_anywhere": "Überall diktieren",
+    "dictate_anywhere_body": "Über die Menüleiste oder ein globales Tastenkürzel starten — per Push-to-Talk oder Umschalten.",
+    "hundred_languages": "100 Sprachen lokal",
+    "hundred_languages_body": "Transkribiert Sprache live direkt auf deinem Mac, ganz ohne Cloud-Uploads.",
+    "automatic_polish": "Automatischer Feinschliff",
+    "automatic_polish_body": "Bereinigt Zeichensetzung, Abstände, Füllwörter und Selbstkorrekturen vor dem Einfügen.",
+    "voice_editing": "Per Sprache bearbeiten",
+    "voice_editing_body": "Markiere Text und überarbeite ihn per Sprachbefehl oder greife auf letzte Aufnahmen zurück.",
+    "tagline": "Aus Sprache wird Text — komplett auf deinem Mac."
   }
 }

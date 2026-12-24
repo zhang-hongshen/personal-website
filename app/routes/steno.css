@@ -1,12 +1,12 @@
-.vox-flow {
+.steno-flow {
     position: relative;
     overflow: hidden;
     margin: 1.5rem auto 0;
 }
-.vox-flow svg {
+.steno-flow svg {
     display: block;
 }
-.vox-signal {
+.steno-signal {
     fill: none;
     stroke: var(--accent);
     stroke-width: 2.5;
@@ -14,13 +14,13 @@
     stroke-linecap: round;
     opacity: .65;
 }
-.vox-transcript {
+.steno-transcript {
     fill: var(--text);
     white-space: pre;
     font-size: clamp(16px, 2vw, 23px);
     font-weight: 500;
 }
-.vox-capsule {
+.steno-capsule {
     color: var(--text);
     fill: none;
     stroke: currentColor;
@@ -28,12 +28,12 @@
     stroke-linecap: round;
     stroke-linejoin: round;
 }
-.vox-capsule-shell {
+.steno-capsule-shell {
     fill: var(--surface);
     stroke: var(--border-strong);
     stroke-width: .5;
 }
-.vox-capsule-meter {
+.steno-capsule-meter {
     stroke-width: 3;
     opacity: .8;
 }

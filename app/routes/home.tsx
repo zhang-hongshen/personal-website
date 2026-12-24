@@ -20,7 +20,8 @@ const PRODUCT_LABELS: Record<string, string> = {
     pinch: "home.trackpad_scale",
     screenshot: "home.scrolling_screenshots",
     ferry: "home.file_transfer",
-    vox: "home.local_dictation",
+    vox: "home.voice_desktop_assistant",
+    steno: "home.local_dictation",
 };
 
 type Filter = "all" | Category;

@@ -17,6 +17,7 @@ export default {
         "/products/screenshot",
         "/products/ferry",
         "/products/vox",
+        "/products/steno",
         "/resume",
         "/404",
     ],

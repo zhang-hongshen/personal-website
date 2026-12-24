@@ -56,7 +56,8 @@
     "trackpad_scale": "Balança no trackpad",
     "scrolling_screenshots": "Capturas com rolagem",
     "file_transfer": "Transferência de arquivos",
-    "local_dictation": "Assistente de voz em tempo real"
+    "local_dictation": "Ditado local",
+    "voice_desktop_assistant": "Assistente de voz em tempo real"
   },
   "modelcraft": {
     "download_for_macos": "Baixar para macOS",
@@ -515,12 +516,6 @@
       "description": "Um assistente de IA local em tempo real para desktop que vê sua tela e ouve sua voz para agir, responder e escrever onde você já trabalha."
     },
     "requirements": "Apple Silicon · macOS 15 ou posterior",
-    "demo_label": "Uma onda de voz entra no Vox e as palavras faladas saem em texto.",
-    "phrases": [
-      "Fixe esta nota para mim.",
-      "O que significa este erro?",
-      "Encontro às 16h30 perto do rio."
-    ],
     "dictate_anywhere": "Sempre ao alcance",
     "dictate_anywhere_body": "Inicie uma sessão ao vivo pela barra de menus ou por um atalho global — Pressionar para Falar ou Alternar — sem nenhum envio à nuvem.",
     "desktop_actions": "Aja sem perder o cursor",
@@ -530,5 +525,27 @@
     "voice_editing": "Dite e revise por voz",
     "voice_editing_body": "Dite textos bem escritos em vários idiomas ou selecione um trecho existente e peça revisões falando.",
     "tagline": "Vê sua tela, ouve sua voz — age, responde e escreve no seu Mac."
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "Ditado local na barra de menus que transforma pensamentos falados em texto bem escrito direto onde você trabalha."
+    },
+    "requirements": "Apple Silicon · macOS 15 ou posterior",
+    "demo_label": "Uma onda sonora entra no Steno e as palavras transcritas fluem para fora.",
+    "phrases": [
+      "Me encontre perto do rio.",
+      "Traga seu caderno de desenho.",
+      "Podemos desenhar o pôr do sol."
+    ],
+    "dictate_anywhere": "Dite em qualquer lugar",
+    "dictate_anywhere_body": "Acione pela barra de menus ou por um atalho global, nos modos segurar para falar ou alternar.",
+    "hundred_languages": "100 idiomas localmente",
+    "hundred_languages_body": "Transcreve sua fala em tempo real direto no Mac, sem enviar nenhum áudio para a nuvem.",
+    "automatic_polish": "Polimento automático",
+    "automatic_polish_body": "Ajusta pontuação, espaçamento, vícios de linguagem e autocorreções antes de colar.",
+    "voice_editing": "Edite por voz",
+    "voice_editing_body": "Selecione um texto e revise-o com comandos falados, ou revisite gravações recentes.",
+    "tagline": "Transforme fala em texto, tudo no dispositivo."
   }
 }

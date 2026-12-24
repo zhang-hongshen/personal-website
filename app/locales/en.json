@@ -56,7 +56,8 @@
     "trackpad_scale": "Trackpad scale",
     "scrolling_screenshots": "Scrolling screenshots",
     "file_transfer": "File transfer",
-    "local_dictation": "Real-time voice desktop assistant"
+    "local_dictation": "Local dictation",
+    "voice_desktop_assistant": "Real-time voice desktop assistant"
   },
   "modelcraft": {
     "download_for_macos": "Download for macOS",
@@ -515,12 +516,6 @@
       "description": "A local real-time desktop AI assistant that sees your screen and listens to your voice to act, answer, and write right where you work."
     },
     "requirements": "Apple silicon · macOS 15 or later",
-    "demo_label": "A voice waveform enters Vox and the spoken words flow out.",
-    "phrases": [
-      "Pin this note for me.",
-      "What does this error mean?",
-      "Meet at 4:30 by the river."
-    ],
     "dictate_anywhere": "Always within reach",
     "dictate_anywhere_body": "Trigger a live session from the menu bar or a global shortcut — Push to Talk or Toggle — with zero cloud uploads.",
     "desktop_actions": "Act without stealing your cursor",
@@ -530,5 +525,27 @@
     "voice_editing": "Dictate and revise by voice",
     "voice_editing_body": "Dictate polished prose across languages, or select existing text and rewrite it with spoken instructions.",
     "tagline": "Sees your screen, listens to your voice — acts, answers and writes on device."
+  },
+  "steno": {
+    "meta": {
+      "title": "Steno",
+      "description": "Local menu bar dictation that turns spoken thoughts into polished writing right where you work."
+    },
+    "requirements": "Apple silicon · macOS 15 or later",
+    "demo_label": "A voice waveform enters Steno and the spoken words flow out.",
+    "phrases": [
+      "Meet me by the river.",
+      "Bring your sketchbook.",
+      "We can draw the sunset."
+    ],
+    "dictate_anywhere": "Dictate anywhere",
+    "dictate_anywhere_body": "Trigger from the menu bar or a global shortcut, in Push to Talk or Toggle mode.",
+    "hundred_languages": "100 languages locally",
+    "hundred_languages_body": "Transcribes speech as you speak right on your Mac, with zero cloud uploads.",
+    "automatic_polish": "Automatic polish",
+    "automatic_polish_body": "Cleans up punctuation, spacing, fillers and self-corrections before pasting.",
+    "voice_editing": "Edit by voice",
+    "voice_editing_body": "Select existing text and revise it with spoken instructions, or revisit recent recordings.",
+    "tagline": "Turn speech into writing, all on device."
   }
 }
