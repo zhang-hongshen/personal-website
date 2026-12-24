@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { CellarDemo } from "~/components/cellar-demo";
 import { Glyph } from "~/components/glyph";
 import {
-    ComingSoonButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -34,7 +34,7 @@ export default function Cellar() {
             <Hero
                 id="cellar"
                 tint="#ee9a3a 18%"
-                action={<ComingSoonButton label={t("cellar.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Cellar" />}
                 note={t("cellar.requirements")}
             >
                 <CellarDemo className="mt-16" />

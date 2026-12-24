@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { QuaeroDemo, type QuaeroStop } from "~/components/quaero-demo";
 import {
-    ComingSoonButton, Hero, Points, ProductMeta, Section, Statement,
+    DownloadButton, Hero, Points, ProductMeta, Section, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -32,7 +32,7 @@ export default function Quaero() {
             <Hero
                 id="quaero"
                 tint="#5b62d6 18%"
-                action={<ComingSoonButton label={t("quaero.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Quaero" />}
                 note={t("quaero.requirements")}
             >
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>

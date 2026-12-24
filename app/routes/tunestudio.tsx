@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Glyph } from "~/components/glyph";
 import { TuneStudioDemo } from "~/components/tunestudio-demo";
 import {
-    ComingSoonButton, Eyebrow, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Split, Statement,
+    DownloadButton, Eyebrow, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Split, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -64,7 +64,7 @@ export default function TuneStudio() {
             <Hero
                 id="tunestudio"
                 tint="#6a5cf0 18%"
-                action={<ComingSoonButton label={t("tunestudio.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/TuneStudio" />}
                 note={t("tunestudio.requirements")}
             >
                 <TuneStudioDemo className="mt-16" />
@@ -93,6 +93,8 @@ export default function TuneStudio() {
                     <PianoRoll />
                 </Split>
             </Section>
+
+            <Statement eyebrow="tunestudio.stems_eyebrow" title="tunestudio.stems_title" body="tunestudio.stems_body" />
 
             <Statement className="pb-8" eyebrow="tunestudio.simple_by_default" title="tunestudio.open_tune_listen_export" />
             <Section className="pt-6">

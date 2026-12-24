@@ -36,7 +36,7 @@ export function Navbar() {
     const themeLabel = t("common.theme.label", { current: t(`common.theme.${theme}`), next: t(`common.theme.${next}`) });
 
     return (
-        <nav className="no-print sticky top-0 z-[100] h-16 border-b border-border bg-glass backdrop-blur-[16px] backdrop-saturate-[180%]">
+        <nav className="no-print sticky top-0 z-[100] h-16 shrink-0 border-b border-border bg-glass backdrop-blur-[16px] backdrop-saturate-[180%]">
             <div className="wrap flex h-full items-center justify-between gap-3 max-sm:px-2.5">
                 <div className="flex items-center gap-1 max-sm:gap-0">
                     <NavLink to="/" end className={({ isActive }) => cn(tab, isActive && activeTab)}>
@@ -71,9 +71,6 @@ export function Navbar() {
                 </div>
 
                 <div className="flex items-center gap-1.5 max-sm:gap-1">
-                    <NavLink to="/resume/" className={({ isActive }) => cn(tab, isActive && activeTab)}>
-                        {t("common.nav.about")}
-                    </NavLink>
                     <DropdownMenu modal={false}>
                         <DropdownMenuTrigger asChild>
                             <Button variant="ghost" size="icon" lift={false} className={cn(iconButton, "w-auto px-2.5 max-sm:w-9 max-sm:px-0")} aria-label={t("common.nav.language")}>

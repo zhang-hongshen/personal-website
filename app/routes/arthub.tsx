@@ -89,6 +89,8 @@ export default function Arthub() {
                 </Split>
             </Section>
 
+            <Statement eyebrow="arthub.dialogue_search" title="arthub.jump_to_the_scene" body="arthub.search_dialogue_and_versions" />
+
             <Statement className="pb-8" eyebrow="arthub.library" title="arthub.always_in_sync" />
             <Section className="pt-6">
                 <Points points={POINTS} />

@@ -21,6 +21,16 @@
       "developer": "開發者工具",
       "media": "影音與創作",
       "productivity": "效率與工具"
+    },
+    "install": {
+      "copy_label": "複製 {name} 安裝指令",
+      "copied": "已複製",
+      "copy_failed": "複製失敗"
+    },
+    "footer": {
+      "copyright": "Copyright © 2026 Hongshen Zhang。保留一切權利。",
+      "contact": "聯絡",
+      "links": "頁尾連結"
     }
   },
   "home": {
@@ -28,7 +38,7 @@
     "learn_more": "進一步了解",
     "better_together": "連動",
     "one_conversation_every_app": "一次對話，調動所有 App",
-    "tell_modelcraft_what_you_need": "告訴 ModelCraft 你想做什麼，它會替你操作其他 App：在 Arthub 裡播放電影、在 Keel 裡查找 Key、在 TuneStudio 裡修音，或啟動一個容器。",
+    "tell_modelcraft_what_you_need": "告訴 ModelCraft 或向 Vox 開口，它們會替你操作其他 App：在 Arthub 裡播放電影、在 Keel 裡查找 Key、在 TuneStudio 裡修音，或啟動一個容器。",
     "coming_soon": "即將推出",
     "meta": {
       "title": "首頁",
@@ -54,15 +64,21 @@
     "on_device_models": "本機模型",
     "download_a_model_and_start": "下載即用，無需任何設定。",
     "gets_things_done": "動手幫忙",
-    "organizes_files_looks_things_up": "整理檔案、上網查找資料，把一件事從頭做到尾。",
+    "organizes_files_looks_things_up": "內建 Agent 工具，自動處理檔案、終端機指令、已連接 App 與螢幕操作。",
     "images_video_music": "圖像、影片與音樂",
-    "generated_on_device_right_in": "在本機生成，直接呈現在對話中。",
+    "generated_on_device_right_in": "在本機生成圖像、影片與音訊，以網格直接呈現在對話中。",
     "projects": "專案",
-    "conversations_and_files_kept_together": "對話與檔案集中存放，回答以專案中的文件為依據。",
+    "conversations_and_files_kept_together": "對話、參考檔案與持久記憶集中在同一個專案裡，隨時取用。",
+    "quick_entry": "快速輸入",
+    "summon_quick_entry_anywhere": "隨時隨地呼出，直接處理選取的文字、檔案、網頁或截圖。",
     "multimodal_voice": "多模態與語音",
     "text_images_documents_and_audio": "文字、圖片、文件、音訊，或者直接開口。",
     "long_conversations": "長對話",
-    "long_conversations_stay_fast_with": "長對話依然流暢，用量一目了然。",
+    "long_conversations_stay_fast_with": "回覆過程中隨時排隊傳送後續訊息，長對話依然流暢，用量一目了然。",
+    "cli_eyebrow": "終端機",
+    "cli_title": "也在你的終端機裡",
+    "cli_body": "ModelCraft CLI（mc）將相同的本機模型、技能與連接器帶進終端機，支援檔案修改、沙盒指令執行與語音輸入。",
+    "cli_github": "在 GitHub 查看 ModelCraft CLI",
     "model_store": "模型商店",
     "pick_a_model_download_in": "挑選模型，一鍵下載",
     "browse_popular_open_models_downloads": "瀏覽熱門開源模型，下載與儲存統一管理。",
@@ -100,6 +116,9 @@
     "file_track_1": "第 1 首",
     "file_lyrics": "同步歌詞",
     "resolution_and_source_tags_are": "自動忽略解析度、片源等標記；季資料夾寫作 Season 01、S01 或「第一季」皆可。手動更正一次，即會記住。",
+    "dialogue_search": "台詞搜尋",
+    "jump_to_the_scene": "搜一句台詞，直達那一幕",
+    "search_dialogue_and_versions": "搜尋字幕中的台詞，直接跳轉到對應的畫面；自動歸類同一部影片或影集的多個版本，並支援本機資料夾、SMB 與 WebDAV 播放。",
     "library": "資料庫",
     "always_in_sync": "始終保持同步",
     "automatic": "自動更新",
@@ -125,7 +144,7 @@
   },
   "keel": {
     "coming_soon": "即將推出",
-    "requirements": "macOS 26 或更新版本 · iOS 26 或更新版本",
+    "requirements": "macOS 26 或更新版本",
     "connections": "連線",
     "tls_acl_and_ssh_tunnels": "TLS、ACL 與 SSH 通道",
     "connect_with_a_username_pick": "支援 ACL 使用者名稱、資料庫編號與顏色標籤。SSH 通道支援密碼與私鑰登入，密碼存放在系統鑰匙圈中。",
@@ -148,14 +167,14 @@
     "demo_insights_title": "看清記憶體用在哪裡",
     "demo_insights_body": "「洞察」依類型和 Key 前綴拆分記憶體，列出最大的 Key，並顯示伺服器的用戶端、指令和慢查詢日誌。",
     "demo_console_title": "獨立的指令主控台",
-    "demo_console_body": "在 Key 旁邊的主控台裡執行任何 Redis 指令。它使用獨立的連線，阻塞指令也不會卡住瀏覽器。",
+    "demo_console_body": "在 Key 旁邊的主控台裡執行任何 Redis 指令、即時訂閱 Pub/Sub 頻道，或匯入匯出鍵。它使用獨立的連線，阻塞指令也不會卡住瀏覽器。",
     "tagline": "十萬個 Redis 鍵，直達你要的那一個。"
   },
   "tunestudio": {
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本 · 音軌分離需要 Apple 晶片",
     "one_click_or_every_note": "一鍵修音，或逐個音符",
-    "made_for_beginners_with_room": "分離人聲，只調整需要修正的音符。",
+    "made_for_beginners_with_room": "本機分軌、逐音微調，輕鬆完成整首混音。",
     "open_any_recording": "開啟任意錄音",
     "wav_mp3_and_m4a": "支援 WAV、MP3 與 M4A，開啟檔案或直接拖進視窗。",
     "see_your_singing": "看見你的演唱",
@@ -176,6 +195,9 @@
     "puts_every_held_note_on": "每個長音都修到準確音高，保留顫音。",
     "robotic": "電音",
     "snaps_notes_flat_onto_pitch": "把音高完全拉直，得到經典的電音效果。",
+    "stems_eyebrow": "分軌與取樣",
+    "stems_title": "六條音軌，一個專案",
+    "stems_body": "在本機將錄音分離為六條獨立音軌，逐軌修音、獨奏與混音；還能在取樣器工作區編排片段，並將全部內容儲存為專案檔案。",
     "simple_by_default": "預設就很簡單",
     "open_tune_listen_export": "開啟、修音、試聽、匯出",
     "open": "開啟",
@@ -233,11 +255,11 @@
       "description": "Cellar 是一款筆記與資料庫 App，所有內容都保存在本機。書寫、整理、連結你的想法，無需連網。"
     },
     "coming_soon": "即將推出",
-    "requirements": "macOS 15.0 或更新版本 · 本機 AI 擷取需要 Apple 晶片",
+    "requirements": "macOS 15 或更新版本 · 本機 AI 功能需要 Apple 晶片",
     "everything_is_a_block": "一切皆是區塊",
-    "write_notes_build_databases_and": "在本機把筆記整理成可編輯的資料庫。",
+    "write_notes_build_databases_and": "借助本機 AI 將筆記整理為表格、潤飾文字，並完成智慧計算。",
     "pages_and_blocks": "頁面與區塊",
-    "headings_lists_to_dos_code": "標題、清單、待辦、程式碼、圖片、流程圖和心智圖——輸入「/」即可加入。",
+    "headings_lists_to_dos_code": "標題、清單、待辦、公式、程式碼、圖片、流程圖和心智圖——輸入「/」即可加入。",
     "databases": "資料庫",
     "custom_properties_relations_rollups_and": "自訂欄位，把資料庫互相連結，統計自動完成。任何頁面都能放一個。",
     "saved_views": "儲存的檢視",
@@ -283,7 +305,7 @@
     "sql_null_shows_as_a": "SQL NULL 顯示為標記，不會和文字「NULL」混淆。",
     "demo_sql_title": "PostgreSQL、MySQL 和 SQLite",
     "demo_sql_body": "打開一張表格瀏覽資料，用條件篩選列，按兩下儲存格即可編輯。「表格資訊」顯示欄位和 CREATE 陳述式。",
-    "demo_console_body": "主控台在表格旁邊打開。執行 SQL，結果就顯示在下方；連到向量資料庫時，它改為傳送 REST 請求。",
+    "demo_console_body": "主控台在表格旁邊打開，提供 SQL 語法高亮、智慧自動補全以及支援完整匯出的分頁結果；連到向量資料庫時，它改為傳送 REST 請求。",
     "demo_vector_title": "也支援 Qdrant 和 Milvus",
     "demo_vector_body": "集合像表格一樣打開，每個向量都顯示成一條色帶，一眼就能看懂。按右鍵點向量即可尋找最相似的列。",
     "tagline": "敲下查詢，看見答案。"
@@ -294,7 +316,7 @@
       "description": "用 Pinch 在 MacBook 的力度觸控式軌跡板上秤量小物件。"
     },
     "coming_soon": "即將推出",
-    "requirements": "macOS 27 或以上版本 · 配備壓感觸控式軌跡板的 Mac",
+    "requirements": "macOS 15 或以上版本 · 配備壓感觸控式軌跡板的 MacBook",
     "a_real_scale_on_your": "桌上的一台真秤",
     "the_force_touch_trackpad_already": "壓感觸控式軌跡板本來就能感知你按得多用力。Pinch 讀取這份壓力並換算成重量，還配上了廚房秤上的那幾個按鍵。",
     "lcd_readout": "液晶讀數",
@@ -327,22 +349,22 @@
   "screenshot": {
     "meta": {
       "title": "Screenshot",
-      "description": "Screenshot 將捲動視窗擷取成一張長圖，擷取後即可標註。"
+      "description": "Screenshot 支援捲動長截圖、原地標註、文字擷取與懸浮貼圖。"
     },
-    "requirements": "macOS 26 或以上版本 · 免費開源",
+    "requirements": "macOS 26 或以上版本",
     "demo_hint": "捲動截圖得到的整窗長圖。可以自己捲動，或點按右側縮圖跳轉。",
     "everything_from_the_menu_bar": "一切都在選單列",
     "screenshot_lives_in_the_menu": "擷取整個視窗，用馬賽克遮住私人資訊。",
     "capture": "截圖",
     "click_a_window_or_drag": "點按視窗或拖出區域，截圖前還能移動、縮放選取範圍；支援多部顯示器。",
     "markup_in_place": "原地標註",
-    "the_overlay_turns_into_an": "選好區域後，遮罩本身就變成標註編輯器：畫筆、形狀、文字、模糊，不用離開目前的螢幕。",
+    "the_overlay_turns_into_an": "選好區域後直接在畫面上標註：畫筆、形狀、文字、馬賽克打碼，以及即時修補背景的文字擦除。",
     "scrolling_capture": "捲動截圖",
     "scroll_the_way_you_always": "照常捲動視窗或區域，每個捲動區域都會完整展開、並排擺放。",
-    "preview_and_edit": "預覽與編輯",
-    "a_thumbnail_floats_in_the": "完成後角落浮出縮圖，點開即可在標註視窗裡繼續編輯。",
-    "combine": "拼圖",
-    "drag_several_screenshots_together_edges": "多張截圖堆在角落預覽裡，點「拼圖」拖動拼接，邊緣自動吸附，輸出為一張圖。",
+    "preview_and_edit": "文字擷取與編輯",
+    "a_thumbnail_floats_in_the": "一鍵辨識並複製任意截圖中的文字，或點按角落縮圖在標註視窗裡繼續編輯。",
+    "combine": "貼圖與拼圖",
+    "drag_several_screenshots_together_edges": "把截圖釘在其他視窗上方隨時對照，或將多張貼圖與截圖無縫拼成一張長圖。",
     "memory_only": "只留在記憶體裡",
     "no_history_no_cloud_sync": "沒有歷史記錄、雲端同步或螢幕錄影。截圖只會去你儲存的地方。",
     "like_an_endless_screen": "就像視窗放在一塊無限長的螢幕上",
@@ -497,7 +519,7 @@
   "vox": {
     "meta": {
       "title": "Vox",
-      "description": "Vox 使用 Whisper 在本機將語音轉成文字。"
+      "description": "本機選單列聽寫工具，開口即成潤飾後的文字，直接輸入到你正在工作的地方。"
     },
     "requirements": "Apple 晶片 · macOS 15 或以上版本",
     "demo_label": "語音波形流入 Vox，轉寫的文字沿曲線流出。",
@@ -506,6 +528,14 @@
       "帶上你的速寫本。",
       "我們一起畫日落。"
     ],
+    "dictate_anywhere": "隨處聽寫",
+    "dictate_anywhere_body": "透過選單列或全域快速鍵啟動，支援按住說話或單擊切換模式。",
+    "hundred_languages": "本機支援 100 種語言",
+    "hundred_languages_body": "邊說邊在 Mac 本機即時轉寫，音訊零上傳。",
+    "automatic_polish": "自動潤飾",
+    "automatic_polish_body": "貼上前自動整理標點、空格、語氣詞與口誤自我更正。",
+    "voice_editing": "語音改寫與記錄",
+    "voice_editing_body": "選取已有文字即可用語音指令直接修改，也可隨時回看近期錄音。",
     "tagline": "開口成文，聲音留在本機。"
   }
 }

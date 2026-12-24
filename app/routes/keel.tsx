@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { KeelDemo, type KeelStop } from "~/components/keel-demo";
 import {
-    ComingSoonButton, Hero, Points, ProductMeta, Section, Statement,
+    DownloadButton, Hero, Points, ProductMeta, Section, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -32,7 +32,7 @@ export default function Keel() {
             <Hero
                 id="keel"
                 tint="#d6293e 18%"
-                action={<ComingSoonButton label={t("keel.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Keel" />}
                 note={t("keel.requirements")}
             >
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>

@@ -38,7 +38,7 @@ export type Product = {
     accent: { light: string; dark: string };
     /** Sits at the top of the product ring; otherwise two products sit left and right. */
     ringTop?: boolean;
-    /** false: doesn't work with the hub yet, so it stays off the ring. */
+    /** false: doesn't connect with the AI hubs yet, so it stays off the ring. */
     ring?: boolean;
 };
 
@@ -49,7 +49,7 @@ export const PRODUCTS: Product[] = [
         accent: { light: "#b85a24", dark: "#f0a06a" },
     },
     {
-        id: "vox", name: "Vox", category: "ai", brand: "#246ff0", ring: false,
+        id: "vox", name: "Vox", category: "ai", brand: "#246ff0",
         icon: { light: voxIconLight, dark: voxIconDark },
         accent: { light: "#2143c7", dark: "#63bbff" },
     },

@@ -3,6 +3,7 @@ import { isRouteErrorResponse, Links, Meta, Outlet, Scripts, ScrollRestoration, 
 import { useTranslation } from "react-i18next";
 
 import "./app.css";
+import { Footer } from "~/components/footer";
 import { Navbar } from "~/components/navbar";
 import { detectLanguage, FALLBACK, LANGUAGE_KEY, LANGUAGES } from "~/lib/i18n";
 import type { AccentHandle } from "~/lib/products";
@@ -44,9 +45,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <Meta />
                 <Links />
             </head>
-            <body>
+            <body className="flex min-h-dvh flex-col print:block print:min-h-0">
                 <Navbar />
                 {children}
+                <Footer />
                 <ScrollRestoration />
                 <Scripts />
             </body>

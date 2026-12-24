@@ -21,6 +21,16 @@
       "developer": "Developer tools",
       "media": "Media & creativity",
       "productivity": "Productivity & utilities"
+    },
+    "install": {
+      "copy_label": "Copy {name} install command",
+      "copied": "Copied",
+      "copy_failed": "Copy failed"
+    },
+    "footer": {
+      "copyright": "Copyright © 2026 Hongshen Zhang. All rights reserved.",
+      "contact": "Contact",
+      "links": "Footer"
     }
   },
   "home": {
@@ -28,7 +38,7 @@
     "learn_more": "Learn more",
     "better_together": "Better together",
     "one_conversation_every_app": "One conversation, every app",
-    "tell_modelcraft_what_you_need": "Tell ModelCraft what you need, and it works your other apps for you — playing a film in Arthub, looking up keys in Keel, tuning a vocal in TuneStudio or starting a container.",
+    "tell_modelcraft_what_you_need": "Ask ModelCraft or speak through Vox, and they work your other apps for you — playing a film in Arthub, looking up keys in Keel, tuning a vocal in TuneStudio or starting a container.",
     "coming_soon": "Coming soon",
     "meta": {
       "title": "Home",
@@ -54,15 +64,21 @@
     "on_device_models": "Local models",
     "download_a_model_and_start": "Download a model and start. Nothing to configure.",
     "gets_things_done": "Gets things done",
-    "organizes_files_looks_things_up": "Organizes files, looks things up online and sees a task through from start to finish.",
+    "organizes_files_looks_things_up": "Automates files, terminal commands, connected apps and screen workflows with built-in agent tools.",
     "images_video_music": "Images, video & music",
-    "generated_on_device_right_in": "Generated locally, right in the conversation.",
+    "generated_on_device_right_in": "Generate images, video and audio locally in inline grids, right inside the conversation.",
     "projects": "Projects",
-    "conversations_and_files_kept_together": "Conversations and files kept together. Answers draw on the documents in each project.",
+    "conversations_and_files_kept_together": "Keep conversations, reference files and persistent memory together inside each project.",
+    "quick_entry": "Quick Entry",
+    "summon_quick_entry_anywhere": "Summon it anywhere to act on selected text, files, web pages or screenshots.",
     "multimodal_voice": "Multimodal & voice",
     "text_images_documents_and_audio": "Text, images, documents and audio — or just speak.",
     "long_conversations": "Long conversations",
-    "long_conversations_stay_fast_with": "Long conversations stay fast, with usage visible at a glance.",
+    "long_conversations_stay_fast_with": "Queue follow-up messages mid-reply while long conversations stay fast and usage stays visible.",
+    "cli_eyebrow": "Terminal",
+    "cli_title": "Also in your terminal",
+    "cli_body": "ModelCraft CLI (mc) brings the same local models, skills and connectors straight to your terminal, with file patching, sandboxed commands and voice input.",
+    "cli_github": "View ModelCraft CLI on GitHub",
     "model_store": "Model Store",
     "pick_a_model_download_in": "Pick a model. Download in one click",
     "browse_popular_open_models_downloads": "Browse popular open models. Downloads and storage are handled automatically.",
@@ -100,6 +116,9 @@
     "file_track_1": "Track 1",
     "file_lyrics": "Synced lyrics",
     "resolution_and_source_tags_are": "Resolution and source tags are ignored, and season folders can be named Season 01, S01 or 第一季. A corrected match is remembered.",
+    "dialogue_search": "Dialogue search",
+    "jump_to_the_scene": "Search a line, play the scene",
+    "search_dialogue_and_versions": "Search dialogue inside subtitles to jump straight to the matching moment. Group multiple versions of a movie or episode, and play from local folders, SMB or WebDAV.",
     "library": "Library",
     "always_in_sync": "Always in sync",
     "automatic": "Automatic",
@@ -125,7 +144,7 @@
   },
   "keel": {
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 26 or later · iOS 26 or later",
+    "requirements": "macOS 26 or later",
     "connections": "Connections",
     "tls_acl_and_ssh_tunnels": "TLS, ACL and SSH tunnels",
     "connect_with_a_username_pick": "Connect with an ACL username, pick a database and tag it with a color. SSH tunnels sign in with a password or private key, and passwords live in the Keychain.",
@@ -148,14 +167,14 @@
     "demo_insights_title": "See where the memory goes",
     "demo_insights_body": "Insights breaks memory down by type and key prefix, lists the largest keys, and shows the server’s clients, commands and slow log.",
     "demo_console_title": "A console of its own",
-    "demo_console_body": "Run any Redis command in the console beside your keys. It uses its own connection, so blocking commands never stall the browser.",
+    "demo_console_body": "Run any Redis command in the console beside your keys, subscribe to Pub/Sub channels in real time, or import and export keys — on its own connection so blocking commands never stall the browser.",
     "tagline": "Find your Redis key in a hundred thousand."
   },
   "tunestudio": {
     "coming_soon": "Coming Soon",
     "requirements": "macOS 15 or later · Apple silicon for stem separation",
     "one_click_or_every_note": "One click, or every note",
-    "made_for_beginners_with_room": "Isolate the vocal and tune the notes that need it.",
+    "made_for_beginners_with_room": "Separate stems locally, tune individual notes, or polish the whole mix.",
     "open_any_recording": "Open any recording",
     "wav_mp3_and_m4a": "WAV, MP3 and M4A — open a file or drop it on the window.",
     "see_your_singing": "See your singing",
@@ -176,6 +195,9 @@
     "puts_every_held_note_on": "puts every held note on pitch and keeps your vibrato.",
     "robotic": "Robotic",
     "snaps_notes_flat_onto_pitch": "snaps notes flat onto pitch for the classic electronic sound.",
+    "stems_eyebrow": "Stems & sampler",
+    "stems_title": "Six tracks, one project",
+    "stems_body": "Separate recordings locally into six independent tracks for per-track tuning, soloing and mixing. Build arrangements in the sampler workspace and save everything as a project file.",
     "simple_by_default": "Simple by default",
     "open_tune_listen_export": "Open, tune, listen, export",
     "open": "Open",
@@ -233,11 +255,11 @@
       "description": "Cellar is a notes and databases app that keeps everything local. Write, organize and link your ideas, no internet needed."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15.0 or later · Apple silicon for local AI extraction",
+    "requirements": "macOS 15 or later · Apple silicon for local AI features",
     "everything_is_a_block": "Everything is a block",
-    "write_notes_build_databases_and": "Turn notes into an editable database, all on device.",
+    "write_notes_build_databases_and": "Extract notes into tables, polish writing and run smart calculations with local AI.",
     "pages_and_blocks": "Pages and blocks",
-    "headings_lists_to_dos_code": "Headings, lists, to-dos, code, images, diagrams and mind maps — type “/” to add any of them.",
+    "headings_lists_to_dos_code": "Headings, lists, to-dos, formulas, code, images, diagrams and mind maps — type “/” to add any of them.",
     "databases": "Databases",
     "custom_properties_relations_rollups_and": "Add your own fields, link databases together and let totals add up on their own. Any page can hold one.",
     "saved_views": "Saved views",
@@ -283,7 +305,7 @@
     "sql_null_shows_as_a": "SQL NULL shows as a badge, so it never looks like the text “NULL”.",
     "demo_sql_title": "PostgreSQL, MySQL and SQLite",
     "demo_sql_body": "Open a table to browse its rows, filter them with conditions, and double-click a cell to edit it. Table Info shows its columns and CREATE statement.",
-    "demo_console_body": "The console opens beside the table. Run SQL and the results appear under it; on a vector database it sends REST requests instead.",
+    "demo_console_body": "The console opens beside the table with SQL syntax highlighting, smart autocompletion and paginated results you can export cleanly; on a vector database it sends REST requests instead.",
     "demo_vector_title": "Qdrant and Milvus, too",
     "demo_vector_body": "Collections open like tables, and each vector shows as a color strip you can read at a glance. Right-click one to find the most similar rows.",
     "tagline": "Turn a query into a clear answer."
@@ -294,7 +316,7 @@
       "description": "Weigh small objects on your MacBook’s Force Touch trackpad with Pinch."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 27 or later · a Mac with a Force Touch trackpad",
+    "requirements": "macOS 15 or later · MacBook with a Force Touch trackpad",
     "a_real_scale_on_your": "A real scale on your desk",
     "the_force_touch_trackpad_already": "The Force Touch trackpad already feels how hard you press. Pinch reads that pressure and shows it as weight, with the keys you'd find on a kitchen scale.",
     "lcd_readout": "LCD readout",
@@ -327,22 +349,22 @@
   "screenshot": {
     "meta": {
       "title": "Screenshot",
-      "description": "Screenshot captures an entire scrolling window in one image and lets you mark it up in place."
+      "description": "Screenshot captures scrolling windows in one image with in-place markup, text extraction and floating pins."
     },
-    "requirements": "macOS 26 or later · free and open source",
+    "requirements": "macOS 26 or later",
     "demo_hint": "A whole window in one picture, made with scrolling capture. Scroll it yourself, or click the overview to jump.",
     "everything_from_the_menu_bar": "Everything from the menu bar",
     "screenshot_lives_in_the_menu": "Capture the whole window, then brush over details you want to keep private.",
     "capture": "Capture",
     "click_a_window_or_drag": "Click a window or drag out a region. Move or resize the selection before you take it, on any display.",
     "markup_in_place": "Markup in place",
-    "the_overlay_turns_into_an": "Once you've picked a region, the overlay itself becomes a markup editor: pen, shapes, text and blur, without leaving the screen.",
+    "the_overlay_turns_into_an": "Once you've picked a region, mark it up right in place: pen, shapes, text, mosaic blur and an instant text eraser with background repair.",
     "scrolling_capture": "Scrolling capture",
     "scroll_the_way_you_always": "Scroll a window or region as usual, and every scroll area comes out in full, side by side.",
-    "preview_and_edit": "Preview and edit",
-    "a_thumbnail_floats_in_the": "When you're done, a thumbnail floats in the corner. Click it to keep editing in the markup window.",
-    "combine": "Combine",
-    "drag_several_screenshots_together_edges": "Pile up a few screenshots, click Combine and drag them together. Edges snap, and they export as one picture.",
+    "preview_and_edit": "Extract text & edit",
+    "a_thumbnail_floats_in_the": "Extract and copy text from any capture in one click, or click the corner thumbnail to keep editing in the markup window.",
+    "combine": "Pin & combine",
+    "drag_several_screenshots_together_edges": "Pin captures above other windows for reference, or combine selected pins and screenshots into one seamless collage.",
     "memory_only": "Kept in memory only",
     "no_history_no_cloud_sync": "No history, no cloud sync and no screen recording. Your screenshots go only where you save them.",
     "like_an_endless_screen": "As if the window sat on an endless screen",
@@ -488,7 +510,7 @@
   "vox": {
     "meta": {
       "title": "Vox",
-      "description": "Vox turns speech into text locally with Whisper."
+      "description": "Local menu bar dictation that turns spoken thoughts into polished writing right where you work."
     },
     "requirements": "Apple silicon · macOS 15 or later",
     "demo_label": "A voice waveform enters Vox and the spoken words flow out.",
@@ -497,6 +519,14 @@
       "Bring your sketchbook.",
       "We can draw the sunset."
     ],
+    "dictate_anywhere": "Dictate anywhere",
+    "dictate_anywhere_body": "Trigger from the menu bar or a global shortcut, in Push to Talk or Toggle mode.",
+    "hundred_languages": "100 languages locally",
+    "hundred_languages_body": "Transcribes speech as you speak right on your Mac, with zero cloud uploads.",
+    "automatic_polish": "Automatic polish",
+    "automatic_polish_body": "Cleans up punctuation, spacing, fillers and self-corrections before pasting.",
+    "voice_editing": "Edit by voice",
+    "voice_editing_body": "Select existing text and revise it with spoken instructions, or revisit recent recordings.",
     "tagline": "Turn speech into writing, all on device."
   }
 }

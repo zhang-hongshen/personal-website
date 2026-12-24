@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Glyph } from "~/components/glyph";
 import { PinchDemo } from "~/components/pinch-demo";
 import {
-    ComingSoonButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -34,7 +34,7 @@ export default function Pinch() {
             <Hero
                 id="pinch"
                 tint="#ff6b4a 16%"
-                action={<ComingSoonButton label={t("pinch.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Pinch" />}
                 note={t("pinch.requirements")}
             >
                 <PinchDemo className="mt-16" />

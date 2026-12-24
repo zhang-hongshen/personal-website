@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { ContainerDemo, type ContainerStop } from "~/components/container-demo";
 import {
-    ComingSoonButton, Eyebrow, Hero, Points, ProductMeta, Section, Split, Statement,
+    DownloadButton, Eyebrow, Hero, Points, ProductMeta, Section, Split, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -46,7 +46,7 @@ export default function Container() {
             <Hero
                 id="container"
                 tint="#339eff 18%"
-                action={<ComingSoonButton label={t("container.coming_soon")} />}
+                action={<DownloadButton repo="zhang-hongshen/Container" />}
                 note={t("container.requirements")}
             >
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>

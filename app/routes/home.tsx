@@ -77,7 +77,7 @@ export default function Home() {
                     <h2 className="mb-3.5 text-[clamp(28px,4vw,40px)] font-bold">{t("home.one_conversation_every_app")}</h2>
                     <p className="mx-auto mb-4 max-w-[640px] text-[17px] text-muted-foreground">{t("home.tell_modelcraft_what_you_need")}</p>
                     <Badge>{t("home.coming_soon")}</Badge>
-                    <ProductRing hub="modelcraft" className="mt-10" />
+                    <ProductRing hubs={["modelcraft", "vox"]} className="mt-10" />
                 </div>
             </section>
         </main>

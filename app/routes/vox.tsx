@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import { ComingSoonButton, ProductMeta } from "~/components/sections";
+import { DownloadButton, Points, ProductMeta, Section } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
 import "./vox.css";
 
@@ -124,20 +124,32 @@ function Dictation({ phrases, language }: { phrases: string[]; language: string 
     );
 }
 
+const POINTS = [
+    { title: "vox.dictate_anywhere", body: "vox.dictate_anywhere_body" },
+    { title: "vox.hundred_languages", body: "vox.hundred_languages_body" },
+    { title: "vox.automatic_polish", body: "vox.automatic_polish_body" },
+    { title: "vox.voice_editing", body: "vox.voice_editing_body" },
+];
+
 export default function Vox() {
     const { t, i18n } = useTranslation();
     const language = i18n.resolvedLanguage ?? "en";
     const phrases = i18n.getResource(language, "translation", "vox.phrases") as string[];
     return (
-        <main className="py-24 text-center">
+        <main className="pb-12">
             <ProductMeta id="vox" />
-            <h1 className="text-[clamp(44px,8vw,76px)] leading-tight font-extrabold tracking-tight">Vox</h1>
-            <p className="mx-auto mt-4 max-w-[680px] px-6 text-[clamp(18px,2.6vw,22px)] text-balance text-muted-foreground">{t("vox.tagline")}</p>
-            <Dictation language={language} phrases={phrases} />
-            <div className="mt-6 flex justify-center">
-                <ComingSoonButton label={t("home.coming_soon")} />
-            </div>
-            <p className="mt-3.5 text-[13px] text-faint">{t("vox.requirements")}</p>
+            <section className="pt-24 pb-16 text-center">
+                <h1 className="text-[clamp(44px,8vw,76px)] leading-tight font-extrabold tracking-tight">Vox</h1>
+                <p className="mx-auto mt-4 max-w-[680px] px-6 text-[clamp(18px,2.6vw,22px)] text-balance text-muted-foreground">{t("vox.tagline")}</p>
+                <Dictation language={language} phrases={phrases} />
+                <div className="mt-6 flex justify-center">
+                    <DownloadButton repo="zhang-hongshen/Vox" />
+                </div>
+                <p className="mt-3.5 text-[13px] text-faint">{t("vox.requirements")}</p>
+            </section>
+            <Section className="pt-8">
+                <Points points={POINTS} />
+            </Section>
         </main>
     );
 }
