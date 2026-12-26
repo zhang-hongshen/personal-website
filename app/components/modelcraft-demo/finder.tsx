@@ -144,7 +144,7 @@ export function FinderWindow({ goTo, onOpenApp }: {
                             <SFSymbol name="chevron.right" className="size-3.5" />
                         </button>
                     </div>
-                    <h4 className="mr-auto min-w-0 truncate pl-1 text-[15px] font-semibold">{s(FOLDERS[folder].title)}</h4>
+                    <p className="mr-auto min-w-0 truncate pl-1 text-[15px] font-semibold">{s(FOLDERS[folder].title)}</p>
                     <div role="radiogroup" aria-label={s(["View", "显示", "顯示方式"])} className={cn(CAPSULE, "gap-0.5 px-0.5")}>
                         {([["icons", "square.grid.2x2", ["as Icons", "图标", "圖像"]], ["list", "list.bullet", ["as List", "列表", "列表"]]] as [typeof view, SymbolName, L][]).map(([id, icon, label]) => (
                             <button

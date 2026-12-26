@@ -31,7 +31,7 @@ const PROTOCOLS = [
 export default function Ferry() {
     const { t } = useTranslation();
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="ferry" />
             <Hero
                 id="ferry"

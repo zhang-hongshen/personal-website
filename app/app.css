@@ -218,6 +218,34 @@
     /* Hidden until the page text is in the visitor's language (see root.tsx). */
     html.i18n-pending body { visibility: hidden; }
 
+    /* Skip link: visually hidden until keyboard focus. */
+    .skip-link:where(:not(:focus-within, :active)) {
+        position: absolute !important;
+        clip-path: inset(50%) !important;
+        overflow: hidden !important;
+        width: 1px !important;
+        height: 1px !important;
+        margin: -1px !important;
+        padding: 0 !important;
+        border: 0 !important;
+        white-space: nowrap !important;
+    }
+    .skip-link:focus-visible {
+        position: fixed;
+        top: 14px;
+        left: 16px;
+        z-index: 200;
+        padding: 8px 16px;
+        border-radius: 9999px;
+        background: var(--surface);
+        color: var(--text);
+        font-size: 13.5px;
+        font-weight: 600;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--border-strong);
+        text-decoration: none;
+    }
+
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; text-underline-offset: 3px; }
     code { font-family: var(--mono); font-size: 0.9em; }

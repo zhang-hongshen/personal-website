@@ -4,7 +4,9 @@
       "home": "Home",
       "products": "Products",
       "about": "About me",
-      "language": "Language"
+      "language": "Language",
+      "primary": "Primary",
+      "skip_to_content": "Skip to main content"
     },
     "theme": {
       "system": "System",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "Ask ModelCraft or speak through Vox, and they work your other apps for you — playing a film in Arthub, looking up keys in Keel, tuning a vocal in TuneStudio or starting a container.",
     "coming_soon": "Coming soon",
     "meta": {
-      "title": "Home",
+      "title": "Native macOS Apps for Local AI & Developers",
       "description": "Mac apps for local AI, real-time voice desktop control, media, development and everyday work."
     },
     "on_device_ai_assistant": "Local AI assistant",
@@ -477,7 +479,8 @@
     "languages_certificates": "Languages & Certificates",
     "last_updated_19_sep_2026": "Last updated: 19 Sep 2026",
     "meta": {
-      "title": "About me"
+      "title": "Software Engineer & macOS Developer",
+      "description": "Resume and profile of Hongshen Zhang — Software Engineer specializing in distributed backend systems, LLM agents, and native macOS apps. M.Sc. Machine Learning at NTU; former ByteDance Backend Engineer and Amazon SDE Intern."
     },
     "bullets": {
       "rednote": [

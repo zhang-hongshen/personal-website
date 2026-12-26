@@ -3,7 +3,9 @@ import { useTranslation } from "react-i18next";
 
 import { Glyph } from "~/components/glyph";
 import { ProductIcon } from "~/components/product-icon";
+import { PageMeta } from "~/components/seo";
 import { Badge } from "~/components/ui/badge";
+import { AUTHOR, buildResumeJsonLd, SITE_NAME } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 // Lucide-style strokes.
@@ -148,14 +150,22 @@ export default function Resume() {
         "liquid-glass-pill inline-flex h-[34px] items-center gap-[7px] rounded-full px-3.5 text-[13.5px] font-medium text-muted-foreground transition-[color,transform,filter] duration-150 hover:text-foreground hover:brightness-[1.03] hover:no-underline active:scale-[0.97] dark:hover:brightness-110 print:border print:border-border print:shadow-none [&>svg]:size-[15px] [&>svg]:flex-none";
 
     return (
-        <main className="pt-14 pb-[72px] print:p-0">
-            <title>{t("about.meta.title")}</title>
+        <main id="main-content" tabIndex={-1} className="pt-14 pb-[72px] print:p-0">
+            <PageMeta
+                title={`${AUTHOR.name} — ${t("about.meta.title")}`}
+                description={t("about.meta.description")}
+                path="/resume/"
+                type="profile"
+                keywords={[AUTHOR.name, AUTHOR.alternateName, "Software Engineer", "Backend Engineer", "AI Agents", "macOS Developer", "ModelCraft", "ByteDance", "Amazon", "Nanyang Technological University"]}
+                imageAlt={`${SITE_NAME} — ${t("about.software_engineer_backend_ai_agents")}`}
+                jsonLd={buildResumeJsonLd()}
+            />
             <div className="wrap">
                 <header className="mb-10 flex flex-wrap items-center gap-x-7 gap-y-6 border-b border-border pb-10 print:mb-5 print:pb-5">
                     <div className="min-w-0 flex-[1_1_320px]">
-                        <p className="mb-4 text-[clamp(20px,2.6vw,24px)] font-semibold tracking-[-0.01em] text-foreground">
+                        <h1 className="mb-4 text-[clamp(20px,2.6vw,24px)] leading-[1.6] font-semibold tracking-[-0.01em] text-foreground">
                             {t("about.software_engineer_backend_ai_agents")}
-                        </p>
+                        </h1>
                         <div className="flex flex-wrap gap-2">
                             <a className={chip} href="mailto:zhanghongshen716@gmail.com"><Mail />zhanghongshen716@gmail.com</a>
                             <a className={chip} href="https://github.com/zhang-hongshen"><GitHub />zhang-hongshen</a>
@@ -250,7 +260,7 @@ export default function Resume() {
                             <div className="flex flex-col gap-4">
                                 {SKILLS.map((g) => (
                                     <div key={g.title}>
-                                        <h4 className="mb-2 text-xs font-semibold tracking-[0.04em] text-faint uppercase">{t(g.title)}</h4>
+                                        <h3 className="mb-2 text-xs leading-[1.6] font-semibold tracking-[0.04em] text-faint uppercase">{t(g.title)}</h3>
                                         <Stack items={g.items} />
                                     </div>
                                 ))}

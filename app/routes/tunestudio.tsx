@@ -71,7 +71,7 @@ export default function TuneStudio() {
     const { t } = useTranslation();
     const [style, setStyle] = useState<TuneStyle>("balanced");
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="tunestudio" />
             <Hero
                 id="tunestudio"
@@ -93,7 +93,7 @@ export default function TuneStudio() {
                 <Split>
                     <div>
                         <Eyebrow>{t("tunestudio.auto_tune")}</Eyebrow>
-                        <h3>{t("tunestudio.three_styles_one_click")}</h3>
+                        <h2>{t("tunestudio.three_styles_one_click")}</h2>
                         <div className="mt-4 space-y-2" role="group" aria-label={t("tunestudio.auto_tune")}>
                             {STYLES.map((st) => {
                                 const active = style === st.id;

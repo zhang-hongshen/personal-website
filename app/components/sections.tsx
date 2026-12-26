@@ -1,10 +1,12 @@
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 
+import { PageMeta } from "~/components/seo";
 import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
-import { getProduct } from "~/lib/products";
+import { getProduct, PRODUCT_LABEL_KEYS } from "~/lib/products";
 import { useLatestRelease } from "~/lib/release";
+import { buildProductJsonLd, getProductSeo, SITE_NAME } from "~/lib/site";
 import { cn } from "~/lib/utils";
 import { Glyph } from "./glyph";
 import { ProductIcon } from "./product-icon";
@@ -32,14 +34,25 @@ export function SectionLead({ className, children }: { className?: string; child
     return <p className={cn("mb-11 max-w-[640px] text-[17px] text-muted-foreground", className)}>{children}</p>;
 }
 
-/** Page title and description for a product page. */
+/** Page title, description, Open Graph, canonical, Markdown alternate, and JSON-LD for a product page. */
 export function ProductMeta({ id }: { id: string }) {
     const { t } = useTranslation();
+    const seo = getProductSeo(id);
+    const roleKey = PRODUCT_LABEL_KEYS[id];
+    const name = t(`${id}.meta.title`);
+    const role = roleKey ? t(roleKey) : seo.role;
+    const title = `${name} — ${role} · ${SITE_NAME}`;
+    const description = t(`${id}.meta.description`);
+
     return (
-        <>
-            <title>{t(`${id}.meta.title`)}</title>
-            <meta name="description" content={t(`${id}.meta.description`)} />
-        </>
+        <PageMeta
+            title={title}
+            description={description}
+            path={`/products/${id}/`}
+            keywords={seo.keywords}
+            imageAlt={`${name} — ${role}`}
+            jsonLd={buildProductJsonLd(id)}
+        />
     );
 }
 
@@ -98,7 +111,7 @@ export function Hero({ id, tint, visual, action, note, children }: {
             style={{ background: `radial-gradient(800px 380px at 50% 0%, color-mix(in srgb, ${tint}, transparent), transparent 65%)` }}
         >
             <div className="wrap">
-                {visual ?? <ProductIcon id={id} className="mx-auto mb-5 size-40" width={160} height={160} />}
+                {visual ?? <ProductIcon id={id} className="mx-auto mb-5 size-40" width={160} height={160} fetchPriority="high" />}
                 <h1 className="text-[clamp(44px,8vw,76px)] font-extrabold tracking-[-0.04em]">{name}</h1>
                 <p className="mx-auto mt-4 mb-9 max-w-[680px] text-[clamp(18px,2.6vw,22px)] text-muted-foreground">{t(`${id}.tagline`)}</p>
                 <div className="flex flex-wrap items-center justify-center gap-3">{action}</div>
@@ -133,7 +146,7 @@ export function Split({ reverse, children }: { reverse?: boolean; children: Reac
             className={cn(
                 "grid grid-cols-1 items-center gap-12 min-[900px]:grid-cols-[5fr_7fr]",
                 reverse && "min-[900px]:[&>:first-child]:order-2",
-                "[&_h3]:mb-3.5 [&_h3]:text-[clamp(24px,3vw,30px)] [&_h3]:font-bold [&_p]:text-base [&_p]:text-muted-foreground [&_ul]:pl-5 [&_ul]:text-muted-foreground [&_li]:my-2",
+                "[&_h2]:mb-3.5 [&_h2]:text-[clamp(24px,3vw,30px)] [&_h2]:font-bold [&_h3]:mb-3.5 [&_h3]:text-[clamp(24px,3vw,30px)] [&_h3]:font-bold [&_p]:text-base [&_p]:text-muted-foreground [&_ul]:pl-5 [&_ul]:text-muted-foreground [&_li]:my-2",
             )}
         >
             {children}
@@ -147,7 +160,15 @@ export function Shot({ light, dark, alt, width, height, className, eager }: {
 }) {
     return (
         <div className={className}>
-            <img className="only-light h-auto w-full" src={light} alt={alt} width={width} height={height} loading={eager ? undefined : "lazy"} />
+            <img
+                className="only-light h-auto w-full"
+                src={light}
+                alt={alt}
+                width={width}
+                height={height}
+                loading={eager ? undefined : "lazy"}
+                fetchPriority={eager ? "high" : undefined}
+            />
             <img className="only-dark h-auto w-full" src={dark} alt={alt} width={width} height={height} loading="lazy" />
         </div>
     );
@@ -235,8 +256,14 @@ export function Statement({ eyebrow, title, body, className }: { eyebrow: string
 }
 
 /** Short titled points (numbered when `steps`), four or three to a row. */
-export function Points({ points, steps, columns = 4 }: { points: { title: string; body: string }[]; steps?: boolean; columns?: 3 | 4 }) {
+export function Points({ points, steps, columns = 4, headingAs = "h3" }: {
+    points: { title: string; body: string }[];
+    steps?: boolean;
+    columns?: 3 | 4;
+    headingAs?: "h2" | "h3";
+}) {
     const { t } = useTranslation();
+    const Heading = headingAs;
     return (
         <div
             className={cn(
@@ -247,7 +274,7 @@ export function Points({ points, steps, columns = 4 }: { points: { title: string
             {points.map((p, i) => (
                 <div key={p.title}>
                     {steps && <span className="mb-1.5 block text-[13px] font-semibold text-primary">{i + 1}</span>}
-                    <h3 className="mb-1.5 text-[17px] font-semibold">{t(p.title)}</h3>
+                    <Heading className="mb-1.5 text-[17px] font-semibold">{t(p.title)}</Heading>
                     <p className="text-[15px] text-muted-foreground">{t(p.body)}</p>
                 </div>
             ))}

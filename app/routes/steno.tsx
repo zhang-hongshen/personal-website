@@ -136,7 +136,7 @@ export default function Steno() {
     const language = i18n.resolvedLanguage ?? "en";
     const phrases = i18n.getResource(language, "translation", "steno.phrases") as string[];
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="steno" />
             <section className="pt-24 pb-16 text-center">
                 <h1 className="text-[clamp(44px,8vw,76px)] leading-tight font-extrabold tracking-tight">Steno</h1>
@@ -148,7 +148,7 @@ export default function Steno() {
                 <p className="mt-3.5 text-[13px] text-faint">{t("steno.requirements")}</p>
             </section>
             <Section className="pt-8">
-                <Points points={POINTS} />
+                <Points points={POINTS} headingAs="h2" />
             </Section>
         </main>
     );

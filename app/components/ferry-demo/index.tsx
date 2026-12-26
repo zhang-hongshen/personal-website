@@ -432,7 +432,7 @@ export function FerryDemo({ className }: { className?: string }) {
                             ]} />
                             {selectedItem.meta && (
                                 <section>
-                                    <h5 className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{s(["Metadata", "元数据", "中繼資料"])}</h5>
+                                    <p className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{s(["Metadata", "元数据", "中繼資料"])}</p>
                                     {(["type", "cache"] as const).map((field) => (
                                         <label key={field} className="mb-1.5 flex items-center gap-2">
                                             <span className={cn("w-24 shrink-0 text-[12px]", MAC.muted)}>{field === "type" ? "Content-Type" : "Cache-Control"}</span>
@@ -443,7 +443,7 @@ export function FerryDemo({ className }: { className?: string }) {
                             )}
                             {conn.protocol === "s3" && !selectedItem.children && (
                                 <section>
-                                    <h5 className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{s(["Share Link", "分享链接", "分享連結"])}</h5>
+                                    <p className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{s(["Share Link", "分享链接", "分享連結"])}</p>
                                     <Segmented options={EXPIRIES.map((x) => ({ value: x.value, label: s(x.label) }))} value={expiry} onChange={(v) => { setExpiry(v); setLink(null); }} className="w-full" />
                                     {link ? (
                                         <button type="button" className={cn("mt-2 block w-full truncate px-2 py-1.5 text-left font-mono text-[11px]", MAC.field)} title={link} onClick={() => void navigator.clipboard?.writeText(link)}>
@@ -473,7 +473,7 @@ export function FerryDemo({ className }: { className?: string }) {
 function Info({ title, rows }: { title: string; rows: [string, string][] }) {
     return (
         <section>
-            <h5 className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{title}</h5>
+            <p className={cn("mb-1.5 text-[11px] font-semibold", MAC.muted)}>{title}</p>
             <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[12px]">
                 {rows.map(([label, value]) => (
                     <Fragment key={label}>

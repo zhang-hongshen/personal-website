@@ -38,7 +38,10 @@ export function Navbar() {
     return (
         <header className="scroll-edge-top no-print pointer-events-none sticky top-0 z-[100] shrink-0 pt-3.5 pb-3">
             <div className="wrap flex items-center justify-between gap-3 max-sm:px-3">
-                <nav className="liquid-glass pointer-events-auto flex items-center gap-0.5 rounded-full p-1">
+                <nav
+                    aria-label={t("common.nav.primary")}
+                    className="liquid-glass pointer-events-auto flex items-center gap-0.5 rounded-full p-1"
+                >
                     <NavLink to="/" end className={({ isActive }) => cn(tab, isActive && activeTab)}>
                         {t("common.nav.home")}
                     </NavLink>

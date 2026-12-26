@@ -4,7 +4,9 @@
       "home": "ホーム",
       "products": "プロダクト",
       "about": "プロフィール",
-      "language": "言語"
+      "language": "言語",
+      "primary": "メイン",
+      "skip_to_content": "メインコンテンツへスキップ"
     },
     "theme": {
       "system": "システム",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "ModelCraftに頼むか、Voxに話しかけるだけ。Arthubで映画を再生したり、Keelでキーを探したり、TuneStudioでボーカルを整えたり、コンテナを起動したり——ほかのアプリまで代わりに動かします。",
     "coming_soon": "近日公開",
     "meta": {
-      "title": "ホーム",
+      "title": "ローカル AI と開発者向けネイティブ macOS アプリ",
       "description": "ローカルAI、リアルタイム音声デスクトップ操作、メディア、開発、日々の仕事のためのMacアプリ。"
     },
     "on_device_ai_assistant": "ローカルAIアシスタント",
@@ -477,7 +479,8 @@
     "languages_certificates": "語学＆資格",
     "last_updated_19_sep_2026": "最終更新：2026年9月19日",
     "meta": {
-      "title": "プロフィール"
+      "title": "ソフトウェアエンジニア・macOS 開発者",
+      "description": "Hongshen Zhang の経歴とプロフィール。分散バックエンド、AI エージェント、ネイティブ macOS アプリを専門とするソフトウェアエンジニア。南洋理工大学 機械学習修士、元 ByteDance・Amazon。"
     },
     "bullets": {
       "rednote": [

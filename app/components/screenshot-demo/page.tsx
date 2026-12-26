@@ -53,7 +53,7 @@ function Code({ lines }: { lines: string[] }) {
 }
 
 function H2({ children }: { children: string }) {
-    return <h2 className={cn("mt-8 mb-3 border-b pb-1.5 text-[18px] font-bold", MAC.line)}>{children}</h2>;
+    return <p className={cn("mt-8 mb-3 border-b pb-1.5 text-[18px] font-bold", MAC.line)}>{children}</p>;
 }
 
 /** The page inside the window, at full length. */
@@ -61,7 +61,7 @@ export const Doc = memo(function Doc() {
     const s = useText();
     return (
         <div className="overflow-hidden px-9 pt-7" style={{ height: DOC_H, width: WIN.w }}>
-            <h1 className="text-[28px] font-bold tracking-tight">Screenshot</h1>
+            <p className="text-[28px] font-bold tracking-tight">Screenshot</p>
             <p className="mt-2 text-[14px]">{s(["A native macOS menu bar screenshot tool, built for scrolling capture.", "一款原生 SwiftUI 编写的 macOS 菜单栏截图工具，主打滚动截图。", "一款原生 SwiftUI 編寫的 macOS 選單列截圖工具，主打捲動截圖。"])}</p>
 
             <div className="mt-5 flex h-[170px] items-end gap-3 rounded-xl bg-linear-to-br from-[#6aa8ff] to-[#3b3fd8] p-4">

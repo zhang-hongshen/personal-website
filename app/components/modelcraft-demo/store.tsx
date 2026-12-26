@@ -39,7 +39,7 @@ export function StoreView({ downloads, sidebarButton, onDownload }: {
         <div className="flex h-full flex-col">
             <header className={cn(BAR, "flex-wrap gap-y-2")}>
                 {sidebarButton}
-                <h4 className={cn("mr-auto", TITLE)}>{s(["Model Store", "模型商店", "模型商店"])}</h4>
+                <p className={cn("mr-auto", TITLE)}>{s(["Model Store", "模型商店", "模型商店"])}</p>
                 <div className={cn(CAPSULE, "p-0.5 text-[13px]")}>
                     {(["Text", "Vision", "Omni"] as Category[]).map((c) => (
                         <button
@@ -94,7 +94,7 @@ function ModelCard({ model, grid, download, onDownload }: { model: Model; grid: 
             <span className="flex items-center gap-1"><SFSymbol name="arrow.down.circle" className="size-3" />{model.downloads}</span>
         </p>
     );
-    const name = <h5 className={cn("text-[13px] font-semibold break-all", grid ? "line-clamp-2 min-h-[2lh]" : "truncate")} title={model.name}>{model.name}</h5>;
+    const name = <p className={cn("text-[13px] font-semibold break-all", grid ? "line-clamp-2 min-h-[2lh]" : "truncate")} title={model.name}>{model.name}</p>;
     return (
         <article
             className={cn(
@@ -169,16 +169,16 @@ export function ConnectorsView({ installed, sidebarButton, onToggle }: {
         <div className="flex h-full flex-col">
             <header className={BAR}>
                 {sidebarButton}
-                <h4 className={TITLE}>{s(["Connectors", "连接器", "連接器"])}</h4>
+                <p className={TITLE}>{s(["Connectors", "连接器", "連接器"])}</p>
             </header>
             <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-3 pb-4">
                 {CONNECTORS.map((c) => (
                     <article key={c.name} className={cn("flex items-center gap-3 rounded-xl p-4", CARD)}>
                         <ProductIcon id={c.id} className="size-11 shrink-0" width={44} height={44} />
                         <div className="min-w-0 flex-1">
-                            <h5 className="text-[17px] font-semibold" style={{ fontFamily: "ui-rounded, -apple-system, system-ui, sans-serif" }}>
+                            <p className="text-[17px] font-semibold" style={{ fontFamily: "ui-rounded, -apple-system, system-ui, sans-serif" }}>
                                 <Link to={`/products/${c.id}/`} className="hover:underline">{c.name}</Link>
-                            </h5>
+                            </p>
                             <p className={cn("text-[13px]", MUTED)}>{s(c.summary)}</p>
                         </div>
                         {installing === c.name ? (
@@ -212,7 +212,7 @@ export function DownloadedView({ models, current, sidebarButton, onPick, onDelet
         <div className="flex h-full flex-col">
             <header className={BAR}>
                 {sidebarButton}
-                <h4 className={TITLE}>{s(["Downloaded Models", "已下载的模型", "已下載的模型"])}</h4>
+                <p className={TITLE}>{s(["Downloaded Models", "已下载的模型", "已下載的模型"])}</p>
             </header>
             <div className={cn("mx-3 mb-4 min-h-0 overflow-y-auto rounded-xl", CARD)}>
                 {models.map((m, i) => (

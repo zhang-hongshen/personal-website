@@ -66,7 +66,7 @@ export default function Arthub() {
     const { t } = useTranslation();
     const [stop, setStop] = useState<ArthubStop>("movies");
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="arthub" />
             <Hero
                 id="arthub"
@@ -83,7 +83,7 @@ export default function Arthub() {
                 <Split>
                     <div>
                         <Eyebrow>{t("arthub.recognition")}</Eyebrow>
-                        <h3>{t("arthub.understands_real_world_file_names")}</h3>
+                        <h2>{t("arthub.understands_real_world_file_names")}</h2>
                         <p>{t("arthub.resolution_and_source_tags_are")}</p>
                     </div>
                     <FileTree nodes={TREE} />

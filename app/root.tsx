@@ -7,6 +7,7 @@ import { Footer } from "~/components/footer";
 import { Navbar } from "~/components/navbar";
 import { detectLanguage, FALLBACK, LANGUAGE_KEY, LANGUAGES } from "~/lib/i18n";
 import type { AccentHandle } from "~/lib/products";
+import { AUTHOR } from "~/lib/site";
 import { applyStoredTheme, THEME_KEY } from "~/lib/theme";
 import type { Route } from "./+types/root";
 
@@ -22,13 +23,14 @@ export const links: Route.LinksFunction = () => [
     { rel: "icon", href: "/assets/site/icon.svg", type: "image/svg+xml" },
     { rel: "alternate icon", href: "/assets/site/icon-32.png", type: "image/png" },
     { rel: "apple-touch-icon", href: "/assets/site/apple-touch-icon.png" },
+    { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLMs.txt" },
     { rel: "preconnect", href: "https://fonts.googleapis.com" },
     { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
     { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
-    const { i18n } = useTranslation();
+    const { t, i18n } = useTranslation();
     // The deepest route with an accent in its handle tints the whole page.
     const accent = useMatches()
         .map((m) => (m.handle as AccentHandle | undefined)?.accent)
@@ -41,11 +43,17 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <head>
                 <meta charSet="utf-8" />
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
+                <meta name="author" content={AUTHOR.name} />
+                <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+                <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
                 <script dangerouslySetInnerHTML={{ __html: headScript }} />
                 <Meta />
                 <Links />
             </head>
             <body className="flex min-h-dvh flex-col print:block print:min-h-0">
+                <a href="#main-content" className="skip-link no-print">
+                    {t("common.nav.skip_to_content")}
+                </a>
                 <Navbar />
                 {children}
                 <Footer />

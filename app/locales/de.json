@@ -4,7 +4,9 @@
       "home": "Startseite",
       "products": "Produkte",
       "about": "Über mich",
-      "language": "Sprache"
+      "language": "Sprache",
+      "primary": "Hauptmenü",
+      "skip_to_content": "Zum Hauptinhalt springen"
     },
     "theme": {
       "system": "System",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "Frag ModelCraft oder sprich über Vox, und sie steuern deine anderen Apps für dich – spielen einen Film in Arthub ab, schlagen Schlüssel in Keel nach, stimmen eine Gesangsspur in TuneStudio oder starten einen Container.",
     "coming_soon": "Demnächst",
     "meta": {
-      "title": "Startseite",
+      "title": "Native macOS-Apps für lokale KI & Entwickler",
       "description": "Mac-Apps für lokale KI, Echtzeit-Sprachsteuerung auf dem Desktop, Medien, Entwicklung und den Alltag."
     },
     "on_device_ai_assistant": "Lokaler KI-Assistent",
@@ -477,7 +479,8 @@
     "languages_certificates": "Sprachen & Zertifikate",
     "last_updated_19_sep_2026": "Zuletzt aktualisiert: 19. Sep. 2026",
     "meta": {
-      "title": "Über mich"
+      "title": "Software-Ingenieur & macOS-Entwickler",
+      "description": "Lebenslauf und Profil von Hongshen Zhang — Software-Ingenieur für verteilte Backends, KI-Agenten und native macOS-Apps. M.Sc. Machine Learning (NTU), ehemals ByteDance und Amazon."
     },
     "bullets": {
       "rednote": [

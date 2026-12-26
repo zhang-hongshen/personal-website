@@ -163,7 +163,7 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
                         <IconButton label={s.back} disabled={history.at === 0} onClick={() => go(-1)}><SFSymbol name="chevron.left" className="size-3.5" /></IconButton>
                         <IconButton label={s.forward} disabled={history.at === history.list.length - 1} onClick={() => go(1)}><SFSymbol name="chevron.right" className="size-3.5" /></IconButton>
                     </span>
-                    <h4 className="ml-1.5 min-w-0 truncate text-[15px] font-semibold text-[#1d1d1f] dark:text-[#ececec]">{doc.title || s.untitled}</h4>
+                    <p className="ml-1.5 min-w-0 truncate text-[15px] font-semibold text-[#1d1d1f] dark:text-[#ececec]">{doc.title || s.untitled}</p>
                     {doc.kind === "database" && (
                         <div className="ml-auto flex items-center gap-2">
                             <div className={cn(CAPSULE, "p-0.5 text-[12px]")}>

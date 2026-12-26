@@ -4,27 +4,33 @@ import { useTranslation } from "react-i18next";
 
 import { ProductIcon } from "~/components/product-icon";
 import { ProductRing } from "~/components/product-ring";
+import { PageMeta } from "~/components/seo";
 import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
-import { CATEGORIES, PRODUCT_GROUPS, type Category } from "~/lib/products";
+import { CATEGORIES, PRODUCT_GROUPS, PRODUCT_LABEL_KEYS, type Category } from "~/lib/products";
+import { buildHomeJsonLd, SITE_NAME } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
-const PRODUCT_LABELS: Record<string, string> = {
-    modelcraft: "home.on_device_ai_assistant",
-    arthub: "home.media_library",
-    keel: "home.redis_client",
-    tunestudio: "home.vocal_pitch_correction",
-    container: "home.linux_containers",
-    cellar: "home.notes_and_databases",
-    quaero: "home.database_client",
-    pinch: "home.trackpad_scale",
-    screenshot: "home.scrolling_screenshots",
-    ferry: "home.file_transfer",
-    vox: "home.voice_desktop_assistant",
-    steno: "home.local_dictation",
-};
-
 type Filter = "all" | Category;
+
+const HOME_KEYWORDS = [
+    "Hongshen Zhang",
+    "macOS apps",
+    "local AI macOS",
+    "Apple Silicon apps",
+    "ModelCraft",
+    "Vox",
+    "Steno",
+    "Keel",
+    "Quaero",
+    "Container",
+    "Arthub",
+    "TuneStudio",
+    "Cellar",
+    "Ferry",
+    "Pinch",
+    "Screenshot",
+];
 
 export default function Home() {
     const { t } = useTranslation();
@@ -32,16 +38,21 @@ export default function Home() {
     const visibleGroups = filter === "all" ? PRODUCT_GROUPS : PRODUCT_GROUPS.filter((g) => g.category === filter);
 
     return (
-        <main className="pb-12">
-            <title>{t("home.meta.title")}</title>
-            <meta name="description" content={t("home.meta.description")} />
+        <main id="main-content" tabIndex={-1} className="pb-12">
+            <PageMeta
+                title={`${SITE_NAME} — ${t("home.meta.title")}`}
+                description={t("home.meta.description")}
+                path="/"
+                keywords={HOME_KEYWORDS}
+                jsonLd={buildHomeJsonLd()}
+            />
 
             <section className="pt-[88px] pb-12 text-center">
                 <div className="wrap">
                     <h1 className="text-[clamp(36px,6vw,64px)] leading-[1.1] font-bold tracking-[-0.025em] text-balance">
                         {t("home.made_for_every_day")}
                     </h1>
-                    <div className="mt-7 flex justify-center">
+                    <search className="mt-7 flex justify-center" aria-label={t("home.filter_by_category")}>
                         <div
                             role="group"
                             aria-label={t("home.filter_by_category")}
@@ -67,7 +78,7 @@ export default function Home() {
                                 );
                             })}
                         </div>
-                    </div>
+                    </search>
                 </div>
             </section>
 
@@ -88,13 +99,16 @@ export default function Home() {
                                             <ProductIcon id={p.id} className="-m-1 size-[80px] sm:size-[88px]" width={80} height={80} />
                                             <div>
                                                 <h3 className="text-2xl font-bold">{p.name}</h3>
-                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(PRODUCT_LABELS[p.id])}</p>
+                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(PRODUCT_LABEL_KEYS[p.id])}</p>
                                             </div>
                                         </Link>
                                         <p className="text-muted-foreground">{t(`${p.id}.tagline`)}</p>
                                         <div className="mt-auto flex flex-wrap items-center gap-3">
                                             <Button asChild variant="outline">
-                                                <Link to={href}>{t("home.learn_more")}</Link>
+                                                <Link to={href}>
+                                                    {t("home.learn_more")}
+                                                    <span className="sr-only"> — {p.name}</span>
+                                                </Link>
                                             </Button>
                                         </div>
                                     </Card>

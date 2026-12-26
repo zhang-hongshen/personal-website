@@ -119,5 +119,21 @@ export function getProduct(id: string): Product {
     return product;
 }
 
+/** Translation key for each product's short role label (used in cards, page titles, and related links). */
+export const PRODUCT_LABEL_KEYS: Record<string, string> = {
+    modelcraft: "home.on_device_ai_assistant",
+    arthub: "home.media_library",
+    keel: "home.redis_client",
+    tunestudio: "home.vocal_pitch_correction",
+    container: "home.linux_containers",
+    cellar: "home.notes_and_databases",
+    quaero: "home.database_client",
+    pinch: "home.trackpad_scale",
+    screenshot: "home.scrolling_screenshots",
+    ferry: "home.file_transfer",
+    vox: "home.voice_desktop_assistant",
+    steno: "home.local_dictation",
+};
+
 /** Route handle that tints the page accent (read by root.tsx). */
 export type AccentHandle = { accent?: { light: string; dark: string } };

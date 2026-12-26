@@ -158,7 +158,7 @@ export function TitleBar({ leading, title, subtitle, children, className }: { le
         <header className={cn("flex h-[52px] shrink-0 items-center gap-2 px-3", className)}>
             {leading}
             <div className="mr-auto min-w-0 pl-1 leading-tight">
-                <h4 className="truncate text-[15px] font-semibold">{title}</h4>
+                <p className="truncate text-[15px] font-semibold">{title}</p>
                 {subtitle && <p className={cn("truncate text-[11px]", MAC.muted)}>{subtitle}</p>}
             </div>
             {children}

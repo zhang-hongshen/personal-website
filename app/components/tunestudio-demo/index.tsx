@@ -197,7 +197,7 @@ export function TuneStudioDemo({ className }: { className?: string }) {
                                 ))}
                             </Popover>
                         </span>
-                        <h4 className="mr-auto min-w-0 truncate pl-1 text-[15px] font-semibold">{s(take.recording.name)}</h4>
+                        <p className="mr-auto min-w-0 truncate pl-1 text-[15px] font-semibold">{s(take.recording.name)}</p>
 
                         <div className={CAPSULE}>
                             <button

@@ -536,7 +536,7 @@ function AboutDialog({ dialog }: { dialog: Dialog }) {
                 <rect x="18" y="6" width="84" height="52" rx="2" fill="#f2b98a" />
                 <path d="M2 64h116l-4 8a6 6 0 0 1-5 3H11a6 6 0 0 1-5-3z" fill="#c9c9ce" />
             </svg>
-            <h3 className="mt-3 text-[20px] font-bold">MacBook Pro</h3>
+            <p className="mt-3 text-[20px] font-bold">MacBook Pro</p>
             <p className="text-[11px] opacity-60">{s(["14-inch, 2026", "14 英寸，2026 年", "14 吋，2026 年"])}</p>
             <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-left text-[12px]">
                 {([
@@ -555,7 +555,7 @@ function AboutDialog({ dialog }: { dialog: Dialog }) {
     ) : (
         <>
             <AppIcon app={dialog.app} className="mx-auto mt-2 size-20" />
-            <h3 className="mt-3 text-[20px] font-bold">{s(appLabel(dialog.app))}</h3>
+            <p className="mt-3 text-[20px] font-bold">{s(appLabel(dialog.app))}</p>
             <p className="text-[11px] opacity-60">{s(["Version", "版本", "版本"])} {dialog.app === "modelcraft" ? "0.9.0" : dialog.app === "Finder" ? "27.1" : "1.0"}</p>
             <p className="mt-3 text-[12px] opacity-80">
                 {s(dialog.app === "modelcraft"

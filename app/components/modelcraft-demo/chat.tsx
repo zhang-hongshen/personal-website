@@ -47,7 +47,7 @@ export function ChatView({ chat, pending, model, models, focus, sidebarButton, o
         <div className="flex h-full flex-col">
             <header className={BAR}>
                 {sidebarButton}
-                <h4 className={cn("min-w-0 flex-1 truncate", TITLE)}>{chat ? s(chat.title) : s(NEW_CHAT)}</h4>
+                <p className={cn("min-w-0 flex-1 truncate", TITLE)}>{chat ? s(chat.title) : s(NEW_CHAT)}</p>
                 <div className={cn(CAPSULE, "gap-1 px-1")}>
                     <button type="button" aria-label={s(NEW_CHAT)} title={s(NEW_CHAT)} className={TOOL_ITEM} onClick={onNewChat}>
                         <SFSymbol name="square.and.pencil" className="size-4" />
@@ -58,7 +58,7 @@ export function ChatView({ chat, pending, model, models, focus, sidebarButton, o
 
             {chat === null ? (
                 <div className="flex flex-1 flex-col items-center justify-center px-6 pb-16">
-                    <h3 className="mb-6 text-center text-[26px] font-bold tracking-[-0.01em]">{s(["How can I help you today?", "今天想让我帮你做什么？", "今天想讓我幫你做什麼？"])}</h3>
+                    <p className="mb-6 text-center text-[26px] font-bold tracking-[-0.01em]">{s(["How can I help you today?", "今天想让我帮你做什么？", "今天想讓我幫你做什麼？"])}</p>
                     <div className="w-full max-w-[640px]">{composer}</div>
                     <div className="mt-4 flex max-w-[640px] flex-wrap justify-center gap-2">
                         {SUGGESTIONS.map((suggestion) => (

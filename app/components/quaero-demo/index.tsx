@@ -464,7 +464,7 @@ function InspectorHeader({ title, onClose, children }: { title: string; onClose:
     const s = useText();
     return (
         <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
-            <h4 className="mr-auto truncate text-[13px] font-semibold">{title}</h4>
+            <p className="mr-auto truncate text-[13px] font-semibold">{title}</p>
             {children}
         </header>
     );

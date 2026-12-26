@@ -45,7 +45,7 @@ export default function Container() {
     );
     const toggle = (name: string) => setRunning((r) => ({ ...r, [name]: !r[name] }));
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="container" />
             <Hero
                 id="container"
@@ -62,7 +62,7 @@ export default function Container() {
                 <Split>
                     <div>
                         <Eyebrow>{t("container.setup")}</Eyebrow>
-                        <h3>{t("container.everything_in_one_form")}</h3>
+                        <h2>{t("container.everything_in_one_form")}</h2>
                         <ul className="list-none !pl-0 [&>li]:!my-3">
                             {SETUP.map((s) => (
                                 <li key={s.name}>

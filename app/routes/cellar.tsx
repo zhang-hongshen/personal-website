@@ -30,7 +30,7 @@ const POINTS = [
 export default function Cellar() {
     const { t } = useTranslation();
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="cellar" />
             <Hero
                 id="cellar"

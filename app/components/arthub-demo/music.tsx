@@ -140,7 +140,7 @@ export function AlbumDetail({ album, now, controls }: { album: Album; now: NowPl
             <div className="flex items-end gap-4 px-5 pt-1 pb-4">
                 <Artwork art={album.art} className="aspect-square w-40 shrink-0 rounded-lg shadow-[0_6px_20px_rgb(0_0_0/0.25)]" />
                 <div className="flex flex-col gap-1">
-                    <h3 className="text-[24px] leading-tight font-bold">{album.title}</h3>
+                    <p className="text-[24px] leading-tight font-bold">{album.title}</p>
                     <p className={cn("text-[17px]", ACCENT.text)}>{album.artist}</p>
                     <p className={cn("text-[12px]", MAC.muted)}>{album.year} · {s([`${tracks.length} songs, ${minutes} minutes`, `${tracks.length} 首歌曲，${minutes} 分钟`, `${tracks.length} 首歌曲，${minutes} 分鐘`])} · FLAC</p>
                     <div className="mt-2 flex gap-2">

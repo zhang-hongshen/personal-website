@@ -35,7 +35,7 @@ export function TasksView({ tasks, canAdd, running, ran, sidebarButton, onAdd, o
         <div className="flex h-full flex-col">
             <header className={BAR}>
                 {sidebarButton}
-                <h4 className={cn("flex-1", TITLE)}>{s(["Scheduled Tasks", "定时任务", "排程任務"])}</h4>
+                <p className={cn("flex-1", TITLE)}>{s(["Scheduled Tasks", "定时任务", "排程任務"])}</p>
                 <div className={cn(CAPSULE, "gap-1 px-1")}>
                     <span className="flex size-7 items-center justify-center"><SFSymbol name="calendar.badge.clock" className="size-4" /></span>
                     <button
@@ -60,7 +60,7 @@ export function TasksView({ tasks, canAdd, running, ran, sidebarButton, onAdd, o
                     return (
                         <article key={task.id} className={cn("flex shrink-0 flex-wrap gap-x-4 gap-y-3 rounded-xl p-4 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2", CARD)}>
                             <div className="min-w-[220px] flex-1">
-                                <h5 className={TITLE}>{s(task.title)}</h5>
+                                <p className={TITLE}>{s(task.title)}</p>
                                 <p className={cn("mt-0.5", SMALL, MUTED)}>{s(task.schedule)}</p>
                                 <p className={cn("mt-2", BODY)}>{s(task.prompt)}</p>
                                 <p className={cn("mt-2 flex flex-wrap items-center gap-x-2", SMALL, MUTED)}>

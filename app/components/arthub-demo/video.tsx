@@ -38,7 +38,7 @@ const matches = (title: L, q: string) => title.some((t) => t.toLowerCase().inclu
 function SectionTitle({ children, trailing }: { children: ReactNode; trailing?: ReactNode }) {
     return (
         <div className="mb-2.5 flex items-baseline justify-between px-5">
-            <h5 className="text-[20px] font-bold">{children}</h5>
+            <p className="text-[20px] font-bold">{children}</p>
             {trailing}
         </div>
     );
@@ -150,7 +150,7 @@ export function MovieDetail({ movie, progress, onPlay }: { movie: Movie; progres
     return (
         <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
             <Hero art={movie.art}>
-                <h3 className="text-[28px] leading-tight font-bold">{s(movie.title)}</h3>
+                <p className="text-[28px] leading-tight font-bold">{s(movie.title)}</p>
                 <p className="mt-1 flex flex-wrap items-center gap-x-1.5 text-[13px] text-white/80">
                     <span>{movie.year}</span>·<span>{runtime(movie.minutes, s)}</span>·<span>{movie.genres.map((g) => s(GENRES[g])).join(s([", ", "、", "、"]))}</span>·
                     <span className="flex items-center gap-0.5"><SFSymbol name="star.fill" className="size-3 text-[#ffcc00]" />{movie.rating.toFixed(1)}</span>
@@ -163,7 +163,7 @@ export function MovieDetail({ movie, progress, onPlay }: { movie: Movie; progres
             <div className="flex flex-col gap-5 px-5 py-4">
                 <p className="max-w-[560px] leading-relaxed">{s(movie.overview)}</p>
                 <section>
-                    <h5 className="mb-2 text-[15px] font-semibold">{s(["Cast", "演员", "演員"])}</h5>
+                    <p className="mb-2 text-[15px] font-semibold">{s(["Cast", "演员", "演員"])}</p>
                     <div className="flex flex-wrap gap-4">
                         {movie.cast.map((name, i) => (
                             <div key={name} className="flex w-16 flex-col items-center gap-1 text-center">
@@ -176,7 +176,7 @@ export function MovieDetail({ movie, progress, onPlay }: { movie: Movie; progres
                     </div>
                 </section>
                 <section>
-                    <h5 className="mb-2 text-[15px] font-semibold">{s(["File", "文件", "檔案"])}</h5>
+                    <p className="mb-2 text-[15px] font-semibold">{s(["File", "文件", "檔案"])}</p>
                     <div className={cn("flex flex-col gap-1.5 rounded-lg border p-3 text-[12px]", MAC.line)}>
                         <p className="flex items-center gap-1.5 font-mono text-[11.5px]"><SFSymbol name="doc" className={cn("size-3.5 shrink-0", MAC.muted)} /><span className="truncate">Movies/{movie.file}</span></p>
                         <p className="flex flex-wrap gap-1">
@@ -226,7 +226,7 @@ export function ShowDetail({ show, progress, onPlay }: { show: Show; progress: P
     return (
         <div className="flex min-h-0 flex-1 flex-col overflow-y-auto">
             <Hero art={show.art}>
-                <h3 className="text-[28px] leading-tight font-bold">{s(show.title)}</h3>
+                <p className="text-[28px] leading-tight font-bold">{s(show.title)}</p>
                 <p className="mt-1 text-[13px] text-white/80">{show.years} · {seasons(show.seasons.length, s)}</p>
                 <p className="mt-1.5 max-w-[520px] text-[13px] text-white/85">{s(show.overview)}</p>
                 <div className="mt-3 flex items-center gap-3">

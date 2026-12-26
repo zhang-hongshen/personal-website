@@ -4,7 +4,9 @@
       "home": "首页",
       "products": "产品",
       "about": "关于我",
-      "language": "语言"
+      "language": "语言",
+      "primary": "主菜单",
+      "skip_to_content": "跳至主要内容"
     },
     "theme": {
       "system": "跟随系统",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "告诉 ModelCraft 或向 Vox 开口，它们会替你操作其他 App：在 Arthub 里播放电影、在 Keel 里查找 Key、在 TuneStudio 里修音，或启动一个容器。",
     "coming_soon": "即将推出",
     "meta": {
-      "title": "首页",
+      "title": "本地 AI 与开发者原生 macOS 应用",
       "description": "探索适用于 Mac 的本地 AI、实时语音桌面助手、影音、开发和日常效率工具。"
     },
     "on_device_ai_assistant": "本地 AI 助手",
@@ -485,7 +487,8 @@
     "languages_certificates": "语言与证书",
     "last_updated_19_sep_2026": "上次更新：2026 年 9 月 19 日",
     "meta": {
-      "title": "关于我"
+      "title": "软件工程师与 macOS 开发者",
+      "description": "张洪申（Hongshen Zhang）的个人简历与履历：专注于分布式后端、AI Agent 与原生 macOS 应用开发。南洋理工大学机器学习硕士，曾任字节跳动后端工程师及亚马逊软件开发实习生。"
     },
     "bullets": {
       "rednote": [

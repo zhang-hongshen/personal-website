@@ -32,5 +32,6 @@ Hosted on Cloudflare Pages:
 | Build command | `npm run build` |
 | Build output directory | `build/client` |
 | Node version | from `.nvmrc` (or `NODE_VERSION` = `24`) |
+| `SITE_URL` (optional) | Production origin (defaults to `https://zhanghongshen.com` in `app/lib/site-data.json`) |
 
-`public/_redirects` sends `/products/` to the home page, and `404.html` is served for unknown paths.
+`public/_redirects` sends `/products/` to the home page, `public/_headers` sets content types for Markdown/SEO files, `404.html` is served for unknown paths, and `scripts/postbuild.mjs` generates `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and per-page `.md` mirrors.

@@ -4,7 +4,9 @@
       "home": "首頁",
       "products": "產品",
       "about": "關於我",
-      "language": "語言"
+      "language": "語言",
+      "primary": "主選單",
+      "skip_to_content": "跳至主要內容"
     },
     "theme": {
       "system": "跟隨系統",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "告訴 ModelCraft 或向 Vox 開口，它們會替你操作其他 App：在 Arthub 裡播放電影、在 Keel 裡查找 Key、在 TuneStudio 裡修音，或啟動一個容器。",
     "coming_soon": "即將推出",
     "meta": {
-      "title": "首頁",
+      "title": "本機 AI 與開發者原生 macOS 應用",
       "description": "探索適用於 Mac 的本機 AI、即時語音桌面助理、影音、開發與日常效率工具。"
     },
     "on_device_ai_assistant": "本機 AI 助理",
@@ -485,7 +487,8 @@
     "languages_certificates": "語言與證照",
     "last_updated_19_sep_2026": "最後更新：2026 年 9 月 19 日",
     "meta": {
-      "title": "關於我"
+      "title": "軟體工程師與 macOS 開發者",
+      "description": "張洪申（Hongshen Zhang）的個人履歷與簡介：專注於分散式後端、AI Agent 與原生 macOS 應用開發。南洋理工大學機器學習碩士，曾任字節跳動後端工程師與亞馬遜軟體開發實習生。"
     },
     "bullets": {
       "rednote": [

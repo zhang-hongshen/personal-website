@@ -28,7 +28,7 @@ export default function Quaero() {
     const { t } = useTranslation();
     const [stop, setStop] = useState<QuaeroStop>("sql");
     return (
-        <main className="pb-12">
+        <main id="main-content" tabIndex={-1} className="pb-12">
             <ProductMeta id="quaero" />
             <Hero
                 id="quaero"

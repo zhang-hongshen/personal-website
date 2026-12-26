@@ -4,7 +4,9 @@
       "home": "Inicio",
       "products": "Productos",
       "about": "Sobre mí",
-      "language": "Idioma"
+      "language": "Idioma",
+      "primary": "Principal",
+      "skip_to_content": "Ir al contenido principal"
     },
     "theme": {
       "system": "Sistema",
@@ -43,7 +45,7 @@
     "tell_modelcraft_what_you_need": "Pídeselo a ModelCraft o háblale a Vox, y manejarán tus otras apps por ti: reproducir una película en Arthub, consultar claves en Keel, afinar una voz en TuneStudio o iniciar un contenedor.",
     "coming_soon": "Próximamente",
     "meta": {
-      "title": "Inicio",
+      "title": "Apps nativas de macOS para IA local y desarrolladores",
       "description": "Apps para Mac de IA local, control del escritorio por voz en tiempo real, multimedia, desarrollo y trabajo diario."
     },
     "on_device_ai_assistant": "Asistente de IA local",
@@ -477,7 +479,8 @@
     "languages_certificates": "Idiomas y certificados",
     "last_updated_19_sep_2026": "Última actualización: 19 sep 2026",
     "meta": {
-      "title": "Sobre mí"
+      "title": "Ingeniero de software y desarrollador macOS",
+      "description": "Currículum y perfil de Hongshen Zhang — ingeniero de software especializado en backend distribuido, agentes de IA y apps nativas de macOS. M.Sc. en Machine Learning (NTU), ex-ByteDance y Amazon."
     },
     "bullets": {
       "rednote": [

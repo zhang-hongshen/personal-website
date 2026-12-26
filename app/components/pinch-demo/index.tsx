@@ -237,7 +237,7 @@ function Calibration({ scale, unit, onClose }: { scale: Scale; unit: Unit; onClo
     return (
         <div className="absolute inset-0 z-10 flex items-start justify-center bg-black/10 px-3 pt-3 dark:bg-black/30">
             <div role="dialog" aria-label={s(["Calibrate", "校准", "校正"])} className={cn("flex w-full max-w-[420px] flex-col gap-4 rounded-2xl p-5 shadow-[0_12px_40px_rgb(0_0_0/0.3)] motion-safe:animate-in motion-safe:slide-in-from-top-4", MAC.window)}>
-                <h4 className="text-[20px] font-semibold">{s(["Calibrate", "校准", "校正"])}</h4>
+                <p className="text-[20px] font-semibold">{s(["Calibrate", "校准", "校正"])}</p>
                 <Step number={1} done={baseline !== null}>
                     <p>{s(["Rest a finger lightly on the trackpad, then press Set Zero.", "一根手指轻轻搭在触控板上，然后按“设为零点”。", "一根手指輕輕搭在軌跡板上，然後按「設為零點」。"])}</p>
                     <PushButton disabled={!scale.hasContact} onClick={() => { setBaseline(scale.rawPressure); setFailed(false); }}>{s(["Set Zero", "设为零点", "設為零點"])}</PushButton>
