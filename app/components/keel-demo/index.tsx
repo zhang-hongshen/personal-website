@@ -86,7 +86,7 @@ export function KeelDemo({ className, tour }: { className?: string; tour?: Tour<
         <MacWindow className={className}>
             <MacSidebar sidebar={sidebar} toolbar={<ToolButton icon="plus" label={t(["New Connection", "新建连接", "新增連線"])} onClick={addServer} />}>
                 <SidebarHeader>{t(["Connections", "连接", "連線"])}</SidebarHeader>
-                <nav className="flex flex-col gap-0.5 overflow-y-auto pb-3">
+                <div className="flex flex-col gap-0.5 overflow-y-auto pb-3">
                     {servers.map((s) => (
                         <button
                             key={s.id}
@@ -103,7 +103,7 @@ export function KeelDemo({ className, tour }: { className?: string; tour?: Tour<
                             {s.id === serverId && <span className="size-2 shrink-0 rounded-full bg-[#34c759] ring-2 ring-white/70" aria-label={t(["Connected", "已连接", "已連線"])} />}
                         </button>
                     ))}
-                </nav>
+                </div>
             </MacSidebar>
 
             <section className={cn("flex w-[300px] shrink-0 flex-col border-r", MAC.line)}>
@@ -123,7 +123,7 @@ export function KeelDemo({ className, tour }: { className?: string; tour?: Tour<
                 {mode === "browse" ? (
                     <KeyBrowser db={db} selected={keyName} now={now} type={type} asTree={asTree} onType={setType} onAsTree={setAsTree} onSelect={selectKey} />
                 ) : (
-                    <nav className="flex flex-col gap-0.5 overflow-y-auto pb-3">
+                    <div className="flex flex-col gap-0.5 overflow-y-auto pb-3">
                         {PAGES.map((group) => (
                             <div key={group.section[0]} className="flex flex-col gap-0.5">
                                 <SidebarHeader>{t(group.section)}</SidebarHeader>
@@ -132,11 +132,11 @@ export function KeelDemo({ className, tour }: { className?: string; tour?: Tour<
                                 ))}
                             </div>
                         ))}
-                    </nav>
+                    </div>
                 )}
             </section>
 
-            <main className="flex min-w-0 flex-1 flex-col">
+            <div className="flex min-w-0 flex-1 flex-col">
                 {mode === "insights" ? (
                     <>
                         <TitleBar title={t(PAGES.flatMap((g) => g.pages).find((p) => p.id === page)!.title)} subtitle={t(server.name)}>
@@ -181,7 +181,7 @@ export function KeelDemo({ className, tour }: { className?: string; tour?: Tour<
                         </Unavailable>
                     </>
                 )}
-            </main>
+            </div>
 
             <Inspector open={consoleOpen} width={360}>
                 <Console

@@ -138,10 +138,10 @@ function BoardColumn({ label, count, newLabel, onDrop, onAdd, children }: {
                 if (id) onDrop(id);
             }}
         >
-            <header className="flex items-center gap-2 px-1 pt-0.5 text-[12px]">
+            <div className="flex items-center gap-2 px-1 pt-0.5 text-[12px]">
                 {label}
                 <span className="text-(--cellar-muted)">{count}</span>
-            </header>
+            </div>
             {children}
             <button type="button" className="flex items-center gap-1.5 rounded-md px-1.5 py-1 text-[12px] text-(--cellar-muted) hover:bg-black/5 hover:text-current dark:hover:bg-white/7" onClick={onAdd}>
                 <SFSymbol name="plus" className="size-3" /> {newLabel}

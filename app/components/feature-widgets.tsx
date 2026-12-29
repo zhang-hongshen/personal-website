@@ -43,7 +43,7 @@ export function ModelCraftCliPreview() {
     ];
     const cur = cmds[idx];
     return (
-        <div className="mx-auto mt-8 max-w-[640px] text-left">
+        <div data-nosnippet="" className="mx-auto mt-8 max-w-[640px] text-left">
             <div className="mb-3 flex flex-wrap justify-center gap-1.5">
                 {cmds.map((c, i) => (
                     <button key={i} type="button" aria-pressed={idx === i} onClick={() => setIdx(i)} className={cn(pill, idx === i && pillOn)}>
@@ -96,7 +96,7 @@ export function ArthubDialogueSearch() {
     const [idx, setIdx] = useState(0);
     const cur = scenes[idx];
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="flex flex-wrap items-center gap-1.5">
                 <span className="mr-1 text-xs font-medium text-faint">{s(["Search subtitle:", "点一句台词定位：", "點一句台詞定位："])}</span>
                 {scenes.map((sc, i) => (
@@ -140,7 +140,7 @@ export function StemMixerPreview() {
     const activeCount = STEMS.filter((st) => (solo ? st.id === solo : !muted[st.id])).length;
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs font-semibold text-muted-foreground">
                     {solo
@@ -240,7 +240,7 @@ export function CellarViewsPreview() {
                 : "bg-muted text-muted-foreground";
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
                 <div className="flex gap-1.5">
                     {(["table", "board", "list"] as const).map((v) => (
@@ -331,7 +331,7 @@ export function FerryTransferPreview() {
     };
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className="font-mono font-semibold text-foreground">AWS S3 → {target}</span>
                 <div className="flex gap-1.5">
@@ -378,7 +378,7 @@ export function KeelPatternDeletePreview() {
     const cur = PATTERNS[idx];
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap gap-1.5">
                     {PATTERNS.map((p, i) => (
@@ -438,7 +438,7 @@ export function PinchCounterPreview() {
     const total = (cur.grams * count).toFixed(2);
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="flex flex-wrap gap-1.5">
                 {pieces.map((p, i) => (
                     <button key={i} type="button" aria-pressed={pieceIdx === i} onClick={() => setPieceIdx(i)} className={cn(pill, pieceIdx === i && pillOn)}>
@@ -480,7 +480,7 @@ export function ScreenshotStitchPreview() {
     const [frames, setFrames] = useState(3);
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex gap-1.5">
                     <button type="button" aria-pressed={dir === "vertical"} onClick={() => setDir("vertical")} className={cn(pill, dir === "vertical" && pillOn)}>
@@ -537,7 +537,7 @@ export function QuaeroSafetyPreview() {
     ];
 
     return (
-        <div className={card}>
+        <div data-nosnippet="" className={card}>
             <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap gap-1.5">
                     <button type="button" aria-pressed={tls} onClick={() => setTls((v) => !v)} className={cn(pill, tls && pillOn)}>

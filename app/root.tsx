@@ -24,6 +24,8 @@ export const links: Route.LinksFunction = () => [
     { rel: "alternate icon", href: "/assets/site/icon-32.png", type: "image/png" },
     { rel: "apple-touch-icon", href: "/assets/site/apple-touch-icon.png" },
     { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLMs.txt" },
+    { rel: "alternate", type: "text/plain", href: "/llms-full.txt", title: "LLMs Full Knowledge Base" },
+    { rel: "sitemap", type: "application/xml", href: "/sitemap.xml", title: "Sitemap" },
     { rel: "preconnect", href: "https://fonts.googleapis.com" },
     { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
     { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" },

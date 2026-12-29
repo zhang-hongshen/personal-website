@@ -77,7 +77,7 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
             )}
         >
             {/* Sidebar. */}
-            <aside
+            <div
                 className={cn(
                     "flex w-[230px] shrink-0 flex-col border-r border-(--cellar-line) bg-[#f2f0ee] text-[13px] dark:bg-[#2a2827]",
                     !sidebar && "hidden",
@@ -122,7 +122,7 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
                     )}
                 </div>
 
-                <nav className="flex-1 overflow-y-auto px-2.5 py-1">
+                <div className="flex-1 overflow-y-auto px-2.5 py-1">
                     {docs.map((d) => (
                         <div
                             key={d.id}
@@ -149,11 +149,11 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
                             )}
                         </div>
                     ))}
-                </nav>
-            </aside>
+                </div>
+            </div>
 
-            <main className="relative flex min-w-0 flex-1 flex-col bg-(--cellar-window)" style={{ fontFamily: MAC_FONT }}>
-                <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
+            <div className="relative flex min-w-0 flex-1 flex-col bg-(--cellar-window)" style={{ fontFamily: MAC_FONT }}>
+                <div className="flex h-[52px] shrink-0 items-center gap-2 px-3">
                     {!sidebar && (
                         <span className={cn(CAPSULE, "px-0.5")}>
                             <IconButton label={s.showPanel} onClick={() => setSidebar(true)}><SFSymbol name="sidebar.left" className="h-3.5 w-[18px]" /></IconButton>
@@ -180,7 +180,7 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
                             </div>
                         </div>
                     )}
-                </header>
+                </div>
 
                 <div data-scroller className="min-h-0 flex-1 overflow-y-auto text-[#1d1d1f] dark:text-[#ececec]">
                     {doc.kind === "page" ? (
@@ -201,7 +201,7 @@ export function CellarDemo({ className, embedded }: { className?: string; /** In
                         <DatabaseView key={doc.id} db={doc} layout={layout} strings={s} onChange={(rows: Row[]) => change(doc.id, { rows })} />
                     )}
                 </div>
-            </main>
+            </div>
         </div>
     );
 

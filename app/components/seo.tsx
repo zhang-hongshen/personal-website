@@ -47,6 +47,7 @@ export function PageMeta({
     const canonical = path ? absoluteUrl(path) : undefined;
     const markdownAlternate = path && !noIndex ? markdownUrlFor(path) : undefined;
     const ogLocale = OG_LOCALES[i18n.language] ?? "en_US";
+    const alternateOgLocales = Object.values(OG_LOCALES).filter((loc) => loc !== ogLocale);
     const resolvedImageAlt = imageAlt ?? title;
 
     return (
@@ -71,10 +72,20 @@ export function PageMeta({
                 <>
                     <meta property="og:type" content={type} />
                     <meta property="og:site_name" content={SITE_NAME} />
+                    {type === "profile" && (
+                        <>
+                            <meta property="profile:first_name" content="Hongshen" />
+                            <meta property="profile:last_name" content="Zhang" />
+                            <meta property="profile:username" content="zhang-hongshen" />
+                        </>
+                    )}
                     <meta property="og:title" content={title} />
                     {description && <meta property="og:description" content={description} />}
                     {canonical && <meta property="og:url" content={canonical} />}
                     <meta property="og:locale" content={ogLocale} />
+                    {alternateOgLocales.map((loc) => (
+                        <meta key={loc} property="og:locale:alternate" content={loc} />
+                    ))}
                     <meta property="og:image" content={OG_IMAGE.url} />
                     <meta property="og:image:width" content={String(OG_IMAGE.width)} />
                     <meta property="og:image:height" content={String(OG_IMAGE.height)} />

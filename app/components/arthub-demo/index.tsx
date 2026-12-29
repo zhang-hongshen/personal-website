@@ -172,7 +172,7 @@ export function ArthubDemo({ className, tour }: { className?: string; tour?: Tou
         <MacWindow className={className}>
             <MacSidebar sidebar={sidebar}>
                 <p className="px-5 pt-1 pb-1 text-[26px] font-semibold">Arthub</p>
-                <nav className="flex flex-col gap-0.5 overflow-y-auto pb-3">
+                <div className="flex flex-col gap-0.5 overflow-y-auto pb-3">
                     <SidebarHeader>{s(["Home", "主页", "首頁"])}</SidebarHeader>
                     {TABS.map((t) => (
                         <SidebarRow key={t.id} icon={t.icon} iconClass={ACCENT.text} label={s(t.label)} selected={tab === t.id} className={tab === t.id ? SELECTED : undefined} onClick={() => open(t.id)} />
@@ -180,7 +180,7 @@ export function ArthubDemo({ className, tour }: { className?: string; tour?: Tou
                     <SidebarHeader>{s(["Library", "资料库", "資料庫"])}</SidebarHeader>
                     <SidebarRow icon="folder" iconClass={ACCENT.text} label={s(MEDIA)} selected={tab === "media"} className={tab === "media" ? SELECTED : undefined} onClick={() => open("media")} />
                     <SidebarRow icon="externaldrive.badge.exclamationmark" iconClass={MAC.muted} label={s(BACKUP)} detail={s(["Offline", "离线", "離線"])} selected={tab === "backup"} className={tab === "backup" ? SELECTED : undefined} onClick={() => open("backup")} />
-                </nav>
+                </div>
             </MacSidebar>
 
             <section className="relative flex min-w-0 flex-1 flex-col">

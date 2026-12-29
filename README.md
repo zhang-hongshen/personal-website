@@ -34,4 +34,4 @@ Hosted on Cloudflare Pages:
 | Node version | from `.nvmrc` (or `NODE_VERSION` = `24`) |
 | `SITE_URL` (optional) | Production origin (defaults to `https://zhanghongshen.com` in `app/lib/site-data.json`) |
 
-`public/_redirects` sends `/products/` to the home page, `public/_headers` sets content types for Markdown/SEO files, `404.html` is served for unknown paths, and `scripts/postbuild.mjs` generates `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, and per-page `.md` mirrors.
+`public/_redirects` sends `/products/` to the home page, `functions/[[path]].ts` serves Markdown mirrors when AI agents send `Accept: text/markdown`, `404.html` is served for unknown paths, and `scripts/postbuild.mjs` generates `robots.txt` (with `Content-Signal`), `sitemap.xml`, `_headers` (with RFC 8288 `Link` discovery headers), `llms.txt`, `llms-full.txt`, and per-page `.md` mirrors.

@@ -91,6 +91,7 @@ export default function Home() {
                                 const href = `/products/${p.id}/`;
                                 return (
                                     <Card
+                                        as="article"
                                         key={p.id}
                                         className="product-card relative flex flex-col gap-[16px] overflow-hidden p-7 transition-[transform,box-shadow,border-color] duration-250 hover:-translate-y-1 hover:border-border-strong hover:shadow-float sm:p-8"
                                         style={{ "--brand": p.brand } as React.CSSProperties}

@@ -100,9 +100,9 @@ export function VectorDetail({ column, row, value, onClose }: { column: string; 
     const [hover, setHover] = useState<number | null>(null);
     return (
         <>
-            <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
+            <div className="flex h-[52px] shrink-0 items-center gap-2 px-3">
                 <p className="mr-auto truncate text-[13px] font-semibold">{s(["Vector", "向量", "向量"])}</p>
-            </header>
+            </div>
             {!v ? (
                 <p className={cn("m-auto px-6 text-center text-[12px]", MAC.muted)}>
                     {s(["No Vector Selected", "未选择向量", "未選擇向量"])}<br />{s(["Click a vector cell to see it here.", "点按一个向量单元格，在这里查看。", "按一下向量儲存格，在這裡查看。"])}

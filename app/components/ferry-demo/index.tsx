@@ -205,7 +205,7 @@ export function FerryDemo({ className }: { className?: string }) {
             <MacWindow>
                 <MacSidebar sidebar={sidebar}>
                     <SidebarHeader>{s(["Connections", "连接", "連線"])}</SidebarHeader>
-                    <nav className="flex flex-col gap-0.5 overflow-y-auto pb-3">
+                    <div className="flex flex-col gap-0.5 overflow-y-auto pb-3">
                         {conns.map((c) => {
                             const current = c.id === place.conn && (c.protocol !== "s3" || !place.path.length);
                             return (
@@ -241,10 +241,10 @@ export function FerryDemo({ className }: { className?: string }) {
                                 </Fragment>
                             );
                         })}
-                    </nav>
+                    </div>
                 </MacSidebar>
 
-                <main className="relative flex min-w-0 flex-1 flex-col">
+                <div className="relative flex min-w-0 flex-1 flex-col">
                     <TitleBar
                         leading={
                             <>
@@ -400,7 +400,7 @@ export function FerryDemo({ className }: { className?: string }) {
                         )}
                     </div>
 
-                    <nav className={cn("flex h-7 shrink-0 items-center gap-1 overflow-x-auto border-t px-3 text-[11px] whitespace-nowrap", MAC.line, MAC.muted)} aria-label={s(["Path", "路径", "路徑"])}>
+                    <div className={cn("flex h-7 shrink-0 items-center gap-1 overflow-x-auto border-t px-3 text-[11px] whitespace-nowrap", MAC.line, MAC.muted)}>
                         <button type="button" className="flex items-center gap-1 hover:underline" onClick={() => go({ conn: conn.id, path: [] })}>
                             <SFSymbol name={PROTOCOLS[conn.protocol].icon} className="size-3" />{s(conn.name)}
                         </button>
@@ -410,8 +410,8 @@ export function FerryDemo({ className }: { className?: string }) {
                                 <button type="button" className="hover:underline" onClick={() => go({ conn: conn.id, path: place.path.slice(0, i + 1) })}>{name}</button>
                             </Fragment>
                         ))}
-                    </nav>
-                </main>
+                    </div>
+                </div>
 
                 <Inspector open={inspector} width={280}>
                     <TitleBar title={s(["Inspector", "检查器", "檢閱器"])}>

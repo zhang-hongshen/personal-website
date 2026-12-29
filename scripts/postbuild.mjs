@@ -1,8 +1,9 @@
 // Post-build step for Cloudflare Pages static output (build/client):
 // 1. Moves prerendered /404/index.html to /404.html and removes SPA fallback.
-// 2. Generates robots.txt, sitemap.xml, llms.txt, llms-full.txt, and clean per-page
-//    Markdown mirrors (/index.md, /resume.md, /products/<id>.md) from app/lib/site-data.json
-//    and app/locales/en.json so SEO and AI search artifacts never drift from site content.
+// 2. Generates robots.txt, sitemap.xml, _headers (with per-page Link & Content-Signal headers),
+//    llms.txt, llms-full.txt, and clean per-page Markdown mirrors (/index.md, /resume.md,
+//    /products/<id>.md) from app/lib/site-data.json and app/locales/en.json so SEO and GEO
+//    artifacts never drift from visible site content.
 import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url);
@@ -18,7 +19,9 @@ const siteData = JSON.parse(readFileSync(new URL("app/lib/site-data.json", root)
 const en = JSON.parse(readFileSync(new URL("app/locales/en.json", root), "utf8"));
 
 const SITE_URL = (process.env.SITE_URL || process.env.VITE_SITE_URL || siteData.defaultSiteUrl).replace(/\/+$/, "");
-const TODAY = new Date().toISOString().slice(0, 10);
+const LAST_UPDATED = siteData.lastUpdated || new Date().toISOString().slice(0, 10);
+const RESUME_UPDATED = "2026-09-19";
+const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=yes";
 
 const CATEGORY_ORDER = ["ai", "developer", "media", "productivity"];
 const CATEGORY_LABELS = {
@@ -55,6 +58,10 @@ function mdUrl(path) {
     return `${SITE_URL}/${clean}.md`;
 }
 
+function escapeTableCell(str) {
+    return String(str).replace(/\|/g, "\\|").replace(/\n/g, " ").trim();
+}
+
 const products = Object.entries(siteData.products).map(([id, meta]) => {
     const tagline = getEn(`${id}.tagline`) || "";
     const description = getEn(`${id}.meta.description`) || "";
@@ -65,6 +72,13 @@ const products = Object.entries(siteData.products).map(([id, meta]) => {
             body: getEn(bodyKey) || "",
         }))
         .filter((f) => f.title || f.body);
+    const stepsTitle = meta.stepsTitleKey ? getEn(meta.stepsTitleKey) || "" : "";
+    const steps = (meta.stepsKeys || [])
+        .map(([titleKey, bodyKey]) => ({
+            title: getEn(titleKey) || "",
+            body: getEn(bodyKey) || "",
+        }))
+        .filter((s) => s.title || s.body);
 
     return {
         id,
@@ -73,9 +87,12 @@ const products = Object.entries(siteData.products).map(([id, meta]) => {
         description,
         requirements,
         features,
+        stepsTitle,
+        steps,
         url: pageUrl(`/products/${id}`),
         mdUrl: mdUrl(`/products/${id}`),
         repoUrl: `https://github.com/${meta.repo}`,
+        releasesUrl: `https://github.com/${meta.repo}/releases`,
         downloadUrl: `https://github.com/${meta.repo}/releases/latest`,
         cliUrl: meta.cliRepo ? `https://github.com/${meta.cliRepo}` : null,
         cliInstall: meta.cliRepo
@@ -84,64 +101,48 @@ const products = Object.entries(siteData.products).map(([id, meta]) => {
     };
 });
 
-// --- 3. robots.txt (welcoming search & AI crawlers) ---
+// --- 3. robots.txt (welcoming search, AI search, live retrieval & training crawlers + Content-Signal) ---
+const ALLOWED_BOTS = [
+    "Googlebot",
+    "GoogleOther",
+    "Google-Extended",
+    "Bingbot",
+    "Applebot",
+    "Applebot-Extended",
+    "DuckDuckBot",
+    "DuckAssistBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "GPTBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "ClaudeBot",
+    "PerplexityBot",
+    "Perplexity-User",
+    "meta-externalagent",
+    "meta-webindexer",
+    "Meta-ExternalFetcher",
+    "Amzn-SearchBot",
+    "Amazonbot",
+    "MistralAI-User",
+    "YouBot",
+    "cohere-ai",
+    "Bytespider",
+];
+
 const robotsTxt = `# robots.txt for ${SITE_URL}
 # Search engines and AI search / retrieval / training crawlers are explicitly welcomed.
+# Markdown content negotiation is supported via Accept: text/markdown on canonical HTML routes.
 # Machine-readable site index for LLMs & AI agents:
 #   ${SITE_URL}/llms.txt
 #   ${SITE_URL}/llms-full.txt
 
 User-agent: *
+Content-Signal: ${CONTENT_SIGNAL}
 Allow: /
 Disallow: /404.html
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: DuckAssistBot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
+${ALLOWED_BOTS.map((bot) => `User-agent: ${bot}\nAllow: /`).join("\n\n")}
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `;
@@ -150,9 +151,9 @@ writeFileSync(new URL("robots.txt", out), robotsTxt, "utf8");
 
 // --- 4. sitemap.xml ---
 const sitemapEntries = [
-    { loc: pageUrl("/"), changefreq: "weekly", priority: "1.0" },
-    ...products.map((p) => ({ loc: p.url, changefreq: "weekly", priority: "0.9" })),
-    { loc: pageUrl("/resume"), changefreq: "monthly", priority: "0.8" },
+    { loc: pageUrl("/"), lastmod: LAST_UPDATED, changefreq: "weekly", priority: "1.0" },
+    ...products.map((p) => ({ loc: p.url, lastmod: LAST_UPDATED, changefreq: "weekly", priority: "0.9" })),
+    { loc: pageUrl("/resume"), lastmod: RESUME_UPDATED, changefreq: "monthly", priority: "0.8" },
 ];
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -161,7 +162,7 @@ ${sitemapEntries
     .map(
         (entry) => `  <url>
     <loc>${entry.loc}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${entry.lastmod}</lastmod>
     <changefreq>${entry.changefreq}</changefreq>
     <priority>${entry.priority}</priority>
   </url>`,
@@ -172,7 +173,32 @@ ${sitemapEntries
 
 writeFileSync(new URL("sitemap.xml", out), sitemapXml, "utf8");
 
-// --- 5. Per-page Markdown generators ---
+// --- 5. Cloudflare Pages _headers (Content-Signal, Vary: Accept, and RFC 8288 Link discovery headers) ---
+const baseHeaders = readFileSync(new URL("public/_headers", root), "utf8").trim();
+const htmlLinkRules = [
+    { path: "/", md: "/index.md" },
+    { path: "/resume", md: "/resume.md" },
+    { path: "/resume/", md: "/resume.md" },
+    ...products.flatMap((p) => [
+        { path: `/products/${p.id}`, md: `/products/${p.id}.md` },
+        { path: `/products/${p.id}/`, md: `/products/${p.id}.md` },
+    ]),
+];
+
+const generatedHeaders = `${baseHeaders}
+
+${htmlLinkRules
+    .map(
+        ({ path, md }) => `${path}
+  Vary: Accept
+  Link: <${md}>; rel="alternate"; type="text/markdown", </llms.txt>; rel="alternate"; type="text/plain"`,
+    )
+    .join("\n\n")}
+`;
+
+writeFileSync(new URL("_headers", out), generatedHeaders, "utf8");
+
+// --- 6. Per-page Markdown generators ---
 function renderProductMarkdown(p) {
     const lines = [
         `# ${p.name} — ${p.role}`,
@@ -186,7 +212,9 @@ function renderProductMarkdown(p) {
         `- **Website**: ${p.url}`,
         `- **Download**: ${p.downloadUrl}`,
         `- **GitHub**: ${p.repoUrl}`,
+        `- **Releases**: ${p.releasesUrl}`,
         `- **Developer**: [${siteData.author.name}](${pageUrl("/resume")})`,
+        `- **Updated**: ${LAST_UPDATED}`,
     ];
 
     if (p.cliUrl && p.cliInstall) {
@@ -216,6 +244,13 @@ function renderProductMarkdown(p) {
         lines.push(`- **${f.title}**: ${f.body}`);
     }
 
+    if (p.steps.length > 0) {
+        lines.push("", `## How It Works${p.stepsTitle ? `: ${p.stepsTitle}` : ""}`, "");
+        p.steps.forEach((step, idx) => {
+            lines.push(`${idx + 1}. **${step.title}** — ${step.body}`);
+        });
+    }
+
     lines.push("", "## Keywords", "", p.keywords.join(", "), "");
     return lines.join("\n");
 }
@@ -228,6 +263,10 @@ function renderResumeMarkdown() {
     const sentimentBullets = (en.about.bullets.sentiment || []).map(stripHtml);
     const rednoteBullets = (en.about.bullets.rednote || []).map(stripHtml);
     const honors = en.about.honors || [];
+
+    const appRows = products.map(
+        (p) => `| [${p.name}](${p.url}) | ${CATEGORY_LABELS[p.category]} | ${escapeTableCell(p.role)} | ${escapeTableCell(p.requirements)} | [GitHub](${p.repoUrl}) |`,
+    );
 
     return [
         `# ${a.name} (${a.alternateName})`,
@@ -254,6 +293,7 @@ function renderResumeMarkdown() {
         "## Selected Projects",
         "",
         "### ModelCraft (Jan 2024 – Present)",
+        `- Website: ${pageUrl("/products/modelcraft")}`,
         `- Repository: https://github.com/zhang-hongshen/ModelCraft`,
         `- Stack: Swift, SwiftUI, SwiftData, MLX`,
         ...modelcraftBullets.map((b) => `- ${b}`),
@@ -266,6 +306,12 @@ function renderResumeMarkdown() {
         `- Repository: https://github.com/zhang-hongshen/leadnews`,
         `- Stack: Spring Boot, Spring Cloud, Nacos, MySQL, Redis, Kafka, Elasticsearch, MinIO, Freemarker`,
         ...rednoteBullets.map((b) => `- ${b}`),
+        "",
+        "## Native macOS Applications Built",
+        "",
+        "| App | Category | Role | Requirements | Source |",
+        "| --- | --- | --- | --- | --- |",
+        ...appRows,
         "",
         "## Education",
         "",
@@ -292,10 +338,19 @@ function renderResumeMarkdown() {
 }
 
 function renderHomeMarkdown() {
+    const comparisonRows = products.map((p) => {
+        const ecosystem = p.connectedTo?.length
+            ? "AI Hub (controls 6 apps)"
+            : p.connectedBy?.length
+                ? "Controlled by ModelCraft & Vox"
+                : "Standalone";
+        return `| [${p.name}](${p.url}) | ${CATEGORY_LABELS[p.category]} | ${escapeTableCell(p.role)} | ${escapeTableCell(p.requirements)} | ${ecosystem} |`;
+    });
+
     const sections = CATEGORY_ORDER.map((cat) => {
         const items = products.filter((p) => p.category === cat);
         const list = items.map(
-            (p) => `- **[${p.name}](${p.url})** (${p.role}) — ${p.description} _(${p.requirements})_`,
+            (p) => `- **[${p.name}](${p.url})** (${p.role}) — ${p.description} _(${p.requirements}; [Markdown](${p.mdUrl}))_`,
         );
         return [`## ${CATEGORY_LABELS[cat]}`, "", ...list].join("\n");
     });
@@ -305,7 +360,13 @@ function renderHomeMarkdown() {
         "",
         `> ${en.home.meta.description}`,
         "",
-        `Built by [${siteData.author.name}](${pageUrl("/resume")}) (${siteData.author.github}). All apps are native macOS applications focused on on-device privacy, fast performance, and clean desktop workflows.`,
+        `Built by [${siteData.author.name}](${pageUrl("/resume")}) (${siteData.author.github}). All 12 apps are free-to-download native macOS DMG releases focused on on-device privacy, fast native performance, and clean desktop workflows.`,
+        "",
+        "## All 12 macOS Apps at a Glance",
+        "",
+        "| App | Category | Role | Requirements | Ecosystem |",
+        "| --- | --- | --- | --- | --- |",
+        ...comparisonRows,
         "",
         ...sections.flatMap((s) => [s, ""]),
         "## App Ecosystem: One Conversation, Every App",
@@ -319,19 +380,24 @@ function renderHomeMarkdown() {
         `- [llms.txt](${SITE_URL}/llms.txt): Concise index of all pages and Markdown mirrors.`,
         `- [llms-full.txt](${SITE_URL}/llms-full.txt): Complete site knowledge base in one Markdown document.`,
         `- [About & Resume](${mdUrl("/resume")}): Developer profile, experience, education, and skills.`,
+        `- [XML Sitemap](${SITE_URL}/sitemap.xml): Canonical HTML URLs for search indexing.`,
         "",
     ].join("\n");
 }
 
 // Write per-page Markdown files
 mkdirSync(new URL("products/", out), { recursive: true });
-writeFileSync(new URL("index.md", out), renderHomeMarkdown(), "utf8");
-writeFileSync(new URL("resume.md", out), renderResumeMarkdown(), "utf8");
-for (const p of products) {
-    writeFileSync(new URL(`products/${p.id}.md`, out), renderProductMarkdown(p), "utf8");
-}
+const homeMd = renderHomeMarkdown();
+const resumeMd = renderResumeMarkdown();
+writeFileSync(new URL("index.md", out), homeMd, "utf8");
+writeFileSync(new URL("resume.md", out), resumeMd, "utf8");
+const productMds = products.map((p) => {
+    const md = renderProductMarkdown(p);
+    writeFileSync(new URL(`products/${p.id}.md`, out), md, "utf8");
+    return { p, md };
+});
 
-// --- 6. llms.txt (llmstxt.org specification) ---
+// --- 7. llms.txt (llmstxt.org specification) ---
 const llmsSections = CATEGORY_ORDER.map((cat) => {
     const items = products.filter((p) => p.category === cat);
     return [
@@ -346,13 +412,13 @@ const llmsTxt = [
     "",
     `> Native macOS applications for local AI, real-time voice desktop control, developer tools, media, and everyday utilities — built by ${siteData.author.name} (${siteData.author.headline}).`,
     "",
-    `All products are native macOS apps distributed via GitHub Releases. ModelCraft and Vox act as local AI hubs that can also orchestrate Arthub, Keel, TuneStudio, Container, Cellar, and Quaero directly on device.`,
+    `All 12 products are free-to-download native macOS DMG apps distributed via GitHub Releases with no account or subscription. ModelCraft and Vox act as local AI hubs that orchestrate Arthub, Keel, TuneStudio, Container, Cellar, and Quaero directly on device. Canonical HTML pages also support HTTP content negotiation via \`Accept: text/markdown\`.`,
     "",
     ...llmsSections.flatMap((s) => [s, ""]),
     "## About & Overview",
     "",
-    `- [Home Overview](${mdUrl("/")}): Summary of all 12 macOS apps and the ModelCraft/Vox app ecosystem (${pageUrl("/")})`,
-    `- [About Hongshen Zhang / Resume](${mdUrl("/resume")}): Engineering experience (ByteDance, Amazon, China Mobile), NTU M.Sc. Machine Learning, projects, and skills (${pageUrl("/resume")})`,
+    `- [Home Overview](${mdUrl("/")}): Summary table and ecosystem overview for all 12 macOS apps (${pageUrl("/")})`,
+    `- [About Hongshen Zhang / Resume](${mdUrl("/resume")}): Engineering experience (ByteDance, Amazon, China Mobile), NTU M.Sc. Machine Learning, macOS apps, projects, and skills (${pageUrl("/resume")})`,
     "",
     "## Optional",
     "",
@@ -364,23 +430,24 @@ const llmsTxt = [
 
 writeFileSync(new URL("llms.txt", out), llmsTxt, "utf8");
 
-// --- 7. llms-full.txt (single-file complete knowledge base) ---
+// --- 8. llms-full.txt (single-file complete knowledge base) ---
 const llmsFullTxt = [
     `# ${siteData.siteName} — Complete Website Reference`,
     "",
-    `> Canonical URL: ${SITE_URL}/ · Updated: ${TODAY}`,
+    `> Canonical URL: ${SITE_URL}/ · Updated: ${LAST_UPDATED}`,
     "",
-    renderHomeMarkdown().trim(),
+    homeMd.trim(),
     "",
     "---",
     "",
-    ...products.flatMap((p) => [renderProductMarkdown(p).trim(), "", "---", ""]),
-    renderResumeMarkdown().trim(),
+    ...productMds.flatMap(({ md }) => [md.trim(), "", "---", ""]),
+    resumeMd.trim(),
     "",
 ].join("\n");
 
 writeFileSync(new URL("llms-full.txt", out), llmsFullTxt, "utf8");
 
+const fullTokens = Math.ceil(llmsFullTxt.length / 4);
 console.log(
-    `Postbuild SEO/AI artifacts generated for ${SITE_URL}: robots.txt, sitemap.xml (${sitemapEntries.length} URLs), llms.txt, llms-full.txt, and ${products.length + 2} Markdown mirrors.`,
+    `Postbuild GEO/SEO artifacts generated for ${SITE_URL}: robots.txt (${ALLOWED_BOTS.length} crawlers + Content-Signal), sitemap.xml (${sitemapEntries.length} URLs), _headers (${htmlLinkRules.length} Link rules), llms.txt, llms-full.txt (~${fullTokens} tokens), and ${products.length + 2} Markdown mirrors.`,
 );

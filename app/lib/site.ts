@@ -17,6 +17,8 @@ export type ProductSeoEntry = {
     connectedTo?: string[];
     connectedBy?: string[];
     featureKeys: [string, string][];
+    stepsTitleKey?: string;
+    stepsKeys?: [string, string][];
     requirementsKey: string;
 };
 
@@ -27,6 +29,7 @@ const rawEnvUrl =
 
 export const SITE_URL = rawEnvUrl.replace(/\/+$/, "");
 export const SITE_NAME = siteData.siteName;
+export const LAST_UPDATED = siteData.lastUpdated;
 export const AUTHOR = siteData.author;
 export const OG_IMAGE = {
     path: siteData.ogImage,
@@ -34,6 +37,8 @@ export const OG_IMAGE = {
     width: siteData.ogImageWidth,
     height: siteData.ogImageHeight,
 };
+
+export const SITE_LANGUAGES = ["en", "zh-CN", "zh-TW", "ja", "ko", "de", "fr", "es", "pt-BR"] as const;
 
 export const PRODUCT_SEO = siteData.products as Record<ProductSeoId, ProductSeoEntry>;
 
@@ -84,9 +89,20 @@ export function buildPersonEntity() {
         jobTitle: AUTHOR.jobTitle,
         description: AUTHOR.description,
         sameAs: [AUTHOR.github],
+        knowsLanguage: AUTHOR.knowsLanguage,
         alumniOf: AUTHOR.alumniOf.map((school) => ({
             "@type": "CollegeOrUniversity",
             name: school.name,
+            sameAs: school.url,
+        })),
+        hasCredential: AUTHOR.alumniOf.map((school) => ({
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "degree",
+            name: school.degree,
+            recognizedBy: {
+                "@type": "CollegeOrUniversity",
+                name: school.name,
+            },
         })),
         knowsAbout: AUTHOR.knowsAbout,
     };
@@ -99,13 +115,44 @@ export function buildWebsiteEntity() {
         name: SITE_NAME,
         url: absoluteUrl("/"),
         description: getEnValue("home.meta.description"),
-        inLanguage: "en",
+        inLanguage: [...SITE_LANGUAGES],
+        dateModified: LAST_UPDATED,
         publisher: { "@id": PERSON_ID },
+        author: { "@id": PERSON_ID },
+        copyrightHolder: { "@id": PERSON_ID },
+    };
+}
+
+function buildProductSummaryItem(id: ProductSeoId) {
+    const meta = PRODUCT_SEO[id];
+    const pageUrl = absoluteUrl(`/products/${id}/`);
+    const repoUrl = `https://github.com/${meta.repo}`;
+    const downloadUrl = `${repoUrl}/releases/latest`;
+    return {
+        "@type": "SoftwareApplication",
+        "@id": `${pageUrl}#app`,
+        name: meta.name,
+        url: pageUrl,
+        description: getEnValue(`${id}.meta.description`),
+        applicationCategory: meta.applicationCategory,
+        applicationSubCategory: meta.applicationSubCategory,
+        operatingSystem: meta.operatingSystem,
+        softwareRequirements: getEnValue(meta.requirementsKey) || meta.operatingSystem,
+        isAccessibleForFree: true,
+        offers: {
+            "@type": "Offer",
+            price: "0",
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+            url: downloadUrl,
+        },
+        sameAs: [repoUrl],
         author: { "@id": PERSON_ID },
     };
 }
 
 export function buildHomeJsonLd() {
+    const pageUrl = absoluteUrl("/");
     const productIds = Object.keys(PRODUCT_SEO) as ProductSeoId[];
     return {
         "@context": "https://schema.org",
@@ -114,33 +161,24 @@ export function buildHomeJsonLd() {
             buildWebsiteEntity(),
             {
                 "@type": "CollectionPage",
-                "@id": `${SITE_URL}/#webpage`,
-                url: absoluteUrl("/"),
+                "@id": `${pageUrl}#webpage`,
+                url: pageUrl,
                 name: `${SITE_NAME} — Native macOS Apps for Local AI & Developers`,
                 description: getEnValue("home.meta.description"),
+                dateModified: LAST_UPDATED,
+                inLanguage: "en",
                 isPartOf: { "@id": WEBSITE_ID },
                 about: { "@id": PERSON_ID },
                 mainEntity: {
                     "@type": "ItemList",
+                    "@id": `${pageUrl}#apps`,
                     name: "Native macOS Applications by Hongshen Zhang",
                     numberOfItems: productIds.length,
-                    itemListElement: productIds.map((id, index) => {
-                        const meta = PRODUCT_SEO[id];
-                        return {
-                            "@type": "ListItem",
-                            position: index + 1,
-                            item: {
-                                "@type": "SoftwareApplication",
-                                "@id": `${SITE_URL}/products/${id}/#app`,
-                                name: meta.name,
-                                url: absoluteUrl(`/products/${id}/`),
-                                description: getEnValue(`${id}.meta.description`),
-                                applicationCategory: meta.applicationCategory,
-                                operatingSystem: meta.operatingSystem,
-                                author: { "@id": PERSON_ID },
-                            },
-                        };
-                    }),
+                    itemListElement: productIds.map((id, index) => ({
+                        "@type": "ListItem",
+                        position: index + 1,
+                        item: buildProductSummaryItem(id),
+                    })),
                 },
             },
         ],
@@ -165,6 +203,8 @@ export function buildProductJsonLd(id: string) {
     const sameAs = [repoUrl];
     if (meta.cliRepo) sameAs.push(`https://github.com/${meta.cliRepo}`);
 
+    const relatedIds = [...(meta.connectedTo ?? []), ...(meta.connectedBy ?? [])];
+
     const softwareApp: Record<string, unknown> = {
         "@type": "SoftwareApplication",
         "@id": `${pageUrl}#app`,
@@ -177,6 +217,8 @@ export function buildProductJsonLd(id: string) {
         softwareRequirements: requirements || meta.operatingSystem,
         downloadUrl,
         installUrl: downloadUrl,
+        releaseNotes: `${repoUrl}/releases`,
+        dateModified: LAST_UPDATED,
         image: OG_IMAGE.url,
         keywords: meta.keywords.join(", "),
         featureList,
@@ -189,6 +231,8 @@ export function buildProductJsonLd(id: string) {
             url: downloadUrl,
         },
         author: { "@id": PERSON_ID },
+        creator: { "@id": PERSON_ID },
+        maintainer: { "@id": PERSON_ID },
         publisher: { "@id": PERSON_ID },
         sameAs,
     };
@@ -197,32 +241,87 @@ export function buildProductJsonLd(id: string) {
         softwareApp.processorRequirements = meta.processorRequirements;
     }
 
+    if (relatedIds.length > 0) {
+        softwareApp.isRelatedTo = relatedIds.map((rid) => {
+            const rel = getProductSeo(rid);
+            return {
+                "@type": "SoftwareApplication",
+                "@id": `${absoluteUrl(`/products/${rid}/`)}#app`,
+                name: rel.name,
+                url: absoluteUrl(`/products/${rid}/`),
+            };
+        });
+    }
+
+    if (meta.cliRepo) {
+        softwareApp.softwareAddOn = {
+            "@type": "SoftwareApplication",
+            name: `${meta.name} CLI (mc)`,
+            applicationCategory: "DeveloperApplication",
+            operatingSystem: meta.operatingSystem,
+            url: `https://github.com/${meta.cliRepo}`,
+            installUrl: `https://github.com/${meta.cliRepo}`,
+            isAccessibleForFree: true,
+            author: { "@id": PERSON_ID },
+        };
+    }
+
+    const graph: Record<string, unknown>[] = [
+        buildPersonEntity(),
+        buildWebsiteEntity(),
+        softwareApp,
+        {
+            "@type": "WebPage",
+            "@id": `${pageUrl}#webpage`,
+            url: pageUrl,
+            name: `${meta.name} — ${meta.role} for macOS`,
+            description,
+            dateModified: LAST_UPDATED,
+            isPartOf: { "@id": WEBSITE_ID },
+            mainEntity: { "@id": `${pageUrl}#app` },
+            breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+            inLanguage: "en",
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": `${pageUrl}#breadcrumb`,
+            itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
+                { "@type": "ListItem", position: 2, name: meta.name, item: pageUrl },
+            ],
+        },
+    ];
+
+    if (meta.stepsKeys && meta.stepsKeys.length > 0) {
+        const steps = meta.stepsKeys
+            .map(([titleKey, bodyKey], index) => {
+                const name = getEnValue(titleKey);
+                const text = getEnValue(bodyKey);
+                if (!name && !text) return null;
+                return {
+                    "@type": "HowToStep",
+                    position: index + 1,
+                    name,
+                    text,
+                };
+            })
+            .filter(Boolean);
+
+        if (steps.length > 0) {
+            graph.push({
+                "@type": "HowTo",
+                "@id": `${pageUrl}#howto`,
+                name: meta.stepsTitleKey ? `${meta.name}: ${getEnValue(meta.stepsTitleKey)}` : `How to use ${meta.name}`,
+                description,
+                inLanguage: "en",
+                step: steps,
+            });
+        }
+    }
+
     return {
         "@context": "https://schema.org",
-        "@graph": [
-            buildPersonEntity(),
-            buildWebsiteEntity(),
-            softwareApp,
-            {
-                "@type": "WebPage",
-                "@id": `${pageUrl}#webpage`,
-                url: pageUrl,
-                name: `${meta.name} — ${meta.role} for macOS`,
-                description,
-                isPartOf: { "@id": WEBSITE_ID },
-                mainEntity: { "@id": `${pageUrl}#app` },
-                breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
-                inLanguage: "en",
-            },
-            {
-                "@type": "BreadcrumbList",
-                "@id": `${pageUrl}#breadcrumb`,
-                itemListElement: [
-                    { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/") },
-                    { "@type": "ListItem", position: 2, name: meta.name, item: pageUrl },
-                ],
-            },
-        ],
+        "@graph": graph,
     };
 }
 
@@ -230,6 +329,7 @@ export function buildResumeJsonLd() {
     const pageUrl = absoluteUrl("/resume/");
     const description = getEnValue("about.meta.description") || AUTHOR.description;
     const honors = (en.about.honors as { name: string; date: string }[]).map((h) => `${h.name} (${h.date})`);
+    const productIds = Object.keys(PRODUCT_SEO) as ProductSeoId[];
 
     return {
         "@context": "https://schema.org",
@@ -252,6 +352,23 @@ export function buildResumeJsonLd() {
                 mainEntity: { "@id": PERSON_ID },
                 breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
                 inLanguage: "en",
+            },
+            {
+                "@type": "ItemList",
+                "@id": `${pageUrl}#apps`,
+                name: "Native macOS Applications by Hongshen Zhang",
+                numberOfItems: productIds.length,
+                itemListElement: productIds.map((id, index) => ({
+                    "@type": "ListItem",
+                    position: index + 1,
+                    item: {
+                        "@type": "SoftwareApplication",
+                        "@id": `${absoluteUrl(`/products/${id}/`)}#app`,
+                        name: PRODUCT_SEO[id].name,
+                        url: absoluteUrl(`/products/${id}/`),
+                        operatingSystem: PRODUCT_SEO[id].operatingSystem,
+                    },
+                })),
             },
             {
                 "@type": "BreadcrumbList",

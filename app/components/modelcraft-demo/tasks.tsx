@@ -33,7 +33,7 @@ export function TasksView({ tasks, canAdd, running, ran, sidebarButton, onAdd, o
 
     return (
         <div className="flex h-full flex-col">
-            <header className={BAR}>
+            <div className={BAR}>
                 {sidebarButton}
                 <p className={cn("flex-1", TITLE)}>{s(["Scheduled Tasks", "定时任务", "排程任務"])}</p>
                 <div className={cn(CAPSULE, "gap-1 px-1")}>
@@ -52,7 +52,7 @@ export function TasksView({ tasks, canAdd, running, ran, sidebarButton, onAdd, o
                         )}
                     </button>
                 </div>
-            </header>
+            </div>
 
             <div ref={list} className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-3 pb-4">
                 {tasks.map((task) => {

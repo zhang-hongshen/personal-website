@@ -131,12 +131,12 @@ export function ContainerDemo({ className, tour }: { className?: string; tour?: 
     return (
         <MacWindow className={className}>
             <MacSidebar sidebar={sidebar} width={200}>
-                <nav className="mt-1 flex flex-col gap-0.5">
+                <div className="mt-1 flex flex-col gap-0.5">
                     {SECTIONS.map((s) => <SidebarRow key={s.id} icon={s.icon} label={t(s.title)} selected={s.id === section} onClick={() => open(s.id)} />)}
-                </nav>
+                </div>
             </MacSidebar>
 
-            <main className="flex min-w-0 flex-1 flex-col">
+            <div className="flex min-w-0 flex-1 flex-col">
                 <TitleBar leading={<ShowSidebarButton sidebar={sidebar} />} title={t(SECTIONS.find((s) => s.id === section)!.title)}>
                     <div className={cn(CAPSULE, "relative gap-0.5 px-0.5")}>
                         {section === "containers" && (
@@ -225,7 +225,7 @@ export function ContainerDemo({ className, tour }: { className?: string; tour?: 
                 {section === "images" && <ImagesView images={images} pulls={pulls} query={query} grid={grid} selected={selected.images} onSelect={select} />}
                 {section === "networks" && <TableView items={networks} columns={networkColumns(containers, t)} selected={selected.networks} keyOf={(n) => n.name} onSelect={select} empty={["No networks.", "没有网络。", "沒有網路。"]} />}
                 {section === "volumes" && <TableView items={volumes} columns={volumeColumns(containers, t)} selected={selected.volumes} keyOf={(v) => v.name} onSelect={select} empty={["No volumes.", "没有卷。", "沒有卷宗。"]} />}
-            </main>
+            </div>
 
             <Inspector open={inspector && (section === "containers" || section === "images")} width={340}>
                 {section === "containers" && (container ? <ContainerInspector key={container.id} container={container} onChange={changed} /> : <Unavailable icon="shippingbox" title={t(["No Container Selected", "未选择容器", "未選擇容器"])} />)}

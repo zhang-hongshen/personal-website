@@ -37,7 +37,7 @@ export function StoreView({ downloads, sidebarButton, onDownload }: {
 
     return (
         <div className="flex h-full flex-col">
-            <header className={cn(BAR, "flex-wrap gap-y-2")}>
+            <div className={cn(BAR, "flex-wrap gap-y-2")}>
                 {sidebarButton}
                 <p className={cn("mr-auto", TITLE)}>{s(["Model Store", "模型商店", "模型商店"])}</p>
                 <div className={cn(CAPSULE, "p-0.5 text-[13px]")}>
@@ -70,7 +70,7 @@ export function StoreView({ downloads, sidebarButton, onDownload }: {
                     <SFSymbol name="magnifyingglass" className="size-3.5 shrink-0 opacity-70" />
                     <input value={query} placeholder={s(["Search", "搜索", "搜尋"])} aria-label={s(["Search models", "搜索模型", "搜尋模型"])} className={cn("min-w-0 flex-1 bg-transparent outline-none placeholder:text-current", TEXT)} onChange={(e) => setQuery(e.target.value)} />
                 </label>
-            </header>
+            </div>
 
             <div className={cn("min-h-0 flex-1 overflow-y-auto px-3 pb-4", grid ? "grid auto-rows-min grid-cols-[repeat(auto-fill,minmax(190px,1fr))] gap-3" : "flex flex-col gap-3")}>
                 {loading
@@ -167,10 +167,10 @@ export function ConnectorsView({ installed, sidebarButton, onToggle }: {
 
     return (
         <div className="flex h-full flex-col">
-            <header className={BAR}>
+            <div className={BAR}>
                 {sidebarButton}
                 <p className={TITLE}>{s(["Connectors", "连接器", "連接器"])}</p>
-            </header>
+            </div>
             <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-3 pb-4">
                 {CONNECTORS.map((c) => (
                     <article key={c.name} className={cn("flex items-center gap-3 rounded-xl p-4", CARD)}>
@@ -210,10 +210,10 @@ export function DownloadedView({ models, current, sidebarButton, onPick, onDelet
     const s = useText();
     return (
         <div className="flex h-full flex-col">
-            <header className={BAR}>
+            <div className={BAR}>
                 {sidebarButton}
                 <p className={TITLE}>{s(["Downloaded Models", "已下载的模型", "已下載的模型"])}</p>
-            </header>
+            </div>
             <div className={cn("mx-3 mb-4 min-h-0 overflow-y-auto rounded-xl", CARD)}>
                 {models.map((m, i) => (
                     <div key={m.name} className={cn("flex items-center gap-3 px-4 py-3 motion-safe:animate-in motion-safe:fade-in", i > 0 && "border-t", LINE)}>

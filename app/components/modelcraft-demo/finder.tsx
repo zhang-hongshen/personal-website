@@ -105,7 +105,7 @@ export function FinderWindow({ goTo, onOpenApp }: {
         <MacWindow className="h-full rounded-[12px]">
             <MacSidebar sidebar={sidebar} width={190}>
                 <SidebarHeader>{s(["Favorites", "个人收藏", "喜好項目"])}</SidebarHeader>
-                <nav className="flex flex-col gap-0.5">
+                <div className="flex flex-col gap-0.5">
                     {FAVORITES.map((id) => {
                         const [src, width, height] = FOLDERS[id].icon;
                         const on = folder === id;
@@ -129,11 +129,11 @@ export function FinderWindow({ goTo, onOpenApp }: {
                             </button>
                         );
                     })}
-                </nav>
+                </div>
             </MacSidebar>
 
-            <main className="flex min-w-0 flex-1 flex-col">
-                <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
+            <div className="flex min-w-0 flex-1 flex-col">
+                <div className="flex h-[52px] shrink-0 items-center gap-2 px-3">
                     <ShowSidebarButton sidebar={sidebar} />
                     <div className={cn(CAPSULE, "px-0.5")}>
                         <button type="button" aria-label={s(["Back", "返回", "上一頁"])} disabled={!history.back.length} className={TOOL_ITEM} onClick={() => step("back")}>
@@ -184,7 +184,7 @@ export function FinderWindow({ goTo, onOpenApp }: {
                             ))}
                         </Popover>
                     </div>
-                </header>
+                </div>
 
                 <div className="min-h-0 flex-1 overflow-y-auto" onClick={() => setSelected(null)}>
                     {view === "icons" ? (
@@ -261,7 +261,7 @@ export function FinderWindow({ goTo, onOpenApp }: {
                 </div>
 
                 <PathBar folder={folder} />
-            </main>
+            </div>
         </MacWindow>
     );
 }

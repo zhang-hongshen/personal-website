@@ -178,7 +178,7 @@ export function QuaeroDemo({ className, tour }: { className?: string; tour?: Tou
         <MacWindow className={className}>
             <MacSidebar sidebar={sidebar} toolbar={<ToolButton icon="plus" label={s(["New Connection", "新建连接", "新增連線"])} onClick={addConnection} />}>
                 <SidebarHeader>{s(["Connections", "连接", "連線"])}</SidebarHeader>
-                <nav className="flex flex-col gap-0.5 overflow-y-auto pb-3">
+                <div className="flex flex-col gap-0.5 overflow-y-auto pb-3">
                     {connections.map((c) => (
                         <SidebarRow
                             key={c.id}
@@ -190,7 +190,7 @@ export function QuaeroDemo({ className, tour }: { className?: string; tour?: Tou
                             onClick={() => openConnection(c.id)}
                         />
                     ))}
-                </nav>
+                </div>
             </MacSidebar>
 
             {/* The schema browser. On narrow screens the table picker moves into the detail's title bar. */}
@@ -220,7 +220,7 @@ export function QuaeroDemo({ className, tour }: { className?: string; tour?: Tou
                 </div>
             </section>
 
-            <main className="flex min-w-0 flex-1 flex-col">
+            <div className="flex min-w-0 flex-1 flex-col">
                 <TitleBar
                     leading={<ShowSidebarButton sidebar={sidebar} />}
                     title={table?.name ?? s(NO_TABLE)}
@@ -308,7 +308,7 @@ export function QuaeroDemo({ className, tour }: { className?: string; tour?: Tou
                 ) : (
                     <Unavailable icon="tablecells" title={s(NO_TABLE)} />
                 )}
-            </main>
+            </div>
 
             <Inspector open={inspector !== null} width={340}>
                 {inspector === "info" && table && <TableInfo kind={connection.kind} table={table} onClose={() => setInspector(null)} />}
@@ -463,10 +463,10 @@ function CellField({ initial, onDone }: { initial: string; onDone: (value: strin
 function InspectorHeader({ title, onClose, children }: { title: string; onClose: () => void; children?: ReactNode }) {
     const s = useText();
     return (
-        <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
+        <div className="flex h-[52px] shrink-0 items-center gap-2 px-3">
             <p className="mr-auto truncate text-[13px] font-semibold">{title}</p>
             {children}
-        </header>
+        </div>
     );
 }
 

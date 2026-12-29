@@ -619,7 +619,7 @@ function Loading({ app }: { app: AppKey }) {
 function Dock({ running, bouncing, onDock }: { running: AppKey[]; bouncing: { app: AppKey; n: number } | null; onDock: (app: AppKey) => void }) {
     const s = useText();
     return (
-        <nav aria-label={s(["Dock", "程序坞", "Dock"])} className="absolute inset-x-0 bottom-[clamp(4px,0.8cqw,8px)] z-[60] flex justify-center select-none">
+        <div role="toolbar" aria-label={s(["Dock", "程序坞", "Dock"])} className="absolute inset-x-0 bottom-[clamp(4px,0.8cqw,8px)] z-[60] flex justify-center select-none">
             <div className="flex items-end gap-[clamp(3px,0.6cqw,6px)] rounded-[clamp(16px,2.4cqw,24px)] border border-white/50 bg-white/25 px-[clamp(5px,0.8cqw,8px)] pt-[clamp(5px,0.8cqw,8px)] shadow-[inset_0_1px_1px_rgb(255_255_255/0.6),inset_0_-1px_1px_rgb(255_255_255/0.15),0_12px_32px_rgb(0_0_0/0.18)] backdrop-blur-2xl backdrop-saturate-150 dark:border-white/15 dark:bg-white/8 dark:shadow-[inset_0_1px_1px_rgb(255_255_255/0.2),0_12px_32px_rgb(0_0_0/0.4)]">
                 {DOCK.map((app) => (
                     <button key={app} type="button" aria-label={s(appLabel(app))} className="group relative flex flex-col items-center" onClick={() => onDock(app)}>
@@ -633,6 +633,6 @@ function Dock({ running, bouncing, onDock }: { running: AppKey[]; bouncing: { ap
                     </button>
                 ))}
             </div>
-        </nav>
+        </div>
     );
 }

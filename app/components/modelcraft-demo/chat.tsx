@@ -45,7 +45,7 @@ export function ChatView({ chat, pending, model, models, focus, sidebarButton, o
 
     return (
         <div className="flex h-full flex-col">
-            <header className={BAR}>
+            <div className={BAR}>
                 {sidebarButton}
                 <p className={cn("min-w-0 flex-1 truncate", TITLE)}>{chat ? s(chat.title) : s(NEW_CHAT)}</p>
                 <div className={cn(CAPSULE, "gap-1 px-1")}>
@@ -54,7 +54,7 @@ export function ChatView({ chat, pending, model, models, focus, sidebarButton, o
                     </button>
                     <span className="flex size-7 items-center justify-center"><SFSymbol name="ellipsis" className="w-4" /></span>
                 </div>
-            </header>
+            </div>
 
             {chat === null ? (
                 <div className="flex flex-1 flex-col items-center justify-center px-6 pb-16">

@@ -312,7 +312,7 @@ function Desk({ finger, placed, unit, onFinger, onThing, onUnit }: {
     const row = "flex h-10 w-full items-center gap-3 rounded-xl px-3 text-left transition-colors";
     const on = "bg-[#ff6b4a]/14 text-foreground ring-1 ring-[#ff6b4a]/50";
     return (
-        <aside className="w-[260px] rounded-[18px] border border-border bg-card p-3 text-left text-[13px]">
+        <div className="w-[260px] rounded-[18px] border border-border bg-card p-3 text-left text-[13px]">
             <p className="px-3 pt-1 pb-2 text-[11px] font-semibold tracking-wide text-faint uppercase">{s(["On the trackpad", "放到触控板上", "放到軌跡板上"])}</p>
             <button type="button" aria-pressed={finger} className={cn(row, finger ? on : "hover:bg-muted")} onClick={onFinger}>
                 <svg viewBox="0 0 24 24" className="size-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden>
@@ -337,6 +337,6 @@ function Desk({ finger, placed, unit, onFinger, onThing, onUnit }: {
                     {UNITS.map((u) => <option key={u.id} value={u.id}>{s(u.name)}</option>)}
                 </select>
             </label>
-        </aside>
+        </div>
     );
 }

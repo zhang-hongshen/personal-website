@@ -188,7 +188,7 @@ export function ModelCraftWindow({ className, view, onView, onCall, onWriting }:
                 onHide={() => setSidebar(false)}
             />
 
-            <main className={cn("relative min-w-0 flex-1 select-text", MAIN, TEXT)}>
+            <div className={cn("relative min-w-0 flex-1 select-text", MAIN, TEXT)}>
                 {view === "chat" && (
                     <ChatView
                         chat={chat}
@@ -232,7 +232,7 @@ export function ModelCraftWindow({ className, view, onView, onCall, onWriting }:
                         onOpenRun={(id) => go("chat", runs[id])}
                     />
                 )}
-            </main>
+            </div>
         </div>
     );
 }

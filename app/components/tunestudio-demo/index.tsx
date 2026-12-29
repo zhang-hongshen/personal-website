@@ -179,7 +179,7 @@ export function TuneStudioDemo({ className }: { className?: string }) {
                         else if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "z") { e.preventDefault(); if (e.shiftKey) redo(); else undo(); }
                     }}
                 >
-                    <header className="flex h-[52px] shrink-0 items-center gap-2 px-3">
+                    <div className="flex h-[52px] shrink-0 items-center gap-2 px-3">
                         <span className="px-1"><TrafficLights /></span>
                         <span className="relative">
                             <ToolButton icon="folder" label={s(["Open (⌘O)", "打开 (⌘O)", "開啟 (⌘O)"])} onClick={() => setMenu(menu === "open" ? null : "open")} />
@@ -261,7 +261,7 @@ export function TuneStudioDemo({ className }: { className?: string }) {
                                 </button>
                             </Popover>
                         </span>
-                    </header>
+                    </div>
 
                     <div className="flex min-h-0 flex-1 flex-col bg-[#f5f5f7] p-3 dark:bg-[#161616]">
                         <Editor

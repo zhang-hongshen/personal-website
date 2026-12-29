@@ -2,9 +2,11 @@ import * as React from "react";
 
 import { cn } from "~/lib/utils";
 
-function Card({ className, ...props }: React.ComponentProps<"div">) {
+type CardProps = React.ComponentProps<"div"> & { as?: "div" | "article" };
+
+function Card({ as: Comp = "div", className, ...props }: CardProps) {
     return (
-        <div
+        <Comp
             data-slot="card"
             className={cn("rounded-card border border-border bg-card text-card-foreground shadow-card", className)}
             {...props}

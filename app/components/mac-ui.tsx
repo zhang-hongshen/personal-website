@@ -30,7 +30,7 @@ export const MAC = {
  */
 export function DemoScroll({ minWidth, className, children }: { minWidth: number; className?: string; children: ReactNode }) {
     return (
-        <div className={cn("max-[1120px]:-mx-6 max-[1120px]:overflow-x-auto max-[1120px]:overscroll-x-contain max-[1120px]:px-6 max-[1120px]:pb-6", className)}>
+        <div data-nosnippet="" className={cn("max-[1120px]:-mx-6 max-[1120px]:overflow-x-auto max-[1120px]:overscroll-x-contain max-[1120px]:px-6 max-[1120px]:pb-6", className)}>
             <div style={{ minWidth }}>{children}</div>
         </div>
     );
@@ -40,6 +40,7 @@ export function DemoScroll({ minWidth, className, children }: { minWidth: number
 export function MacWindow({ className, children }: { className?: string; children: ReactNode }) {
     return (
         <div
+            data-nosnippet=""
             className={cn("relative flex h-[min(640px,80vh)] w-full overflow-hidden rounded-[18px] border border-black/12 text-left text-[13px] shadow-[0_24px_70px_-20px_rgb(0_0_0/0.35)] dark:border-white/12", MAC.window, MAC.text, className)}
             style={{ fontFamily: MAC_FONT }}
         >
@@ -98,7 +99,7 @@ export type Sidebar = ReturnType<typeof useSidebar>;
 export function MacSidebar({ sidebar, width = 220, toolbar, children }: { sidebar: Sidebar; width?: number; toolbar?: ReactNode; children: ReactNode }) {
     const label = useText()(["Hide Sidebar", "隐藏边栏", "隱藏側邊欄"]);
     return (
-        <aside className={cn("flex shrink-0 flex-col", MAC.sidebar, sidebar.className)} style={{ width }}>
+        <div className={cn("flex shrink-0 flex-col", MAC.sidebar, sidebar.className)} style={{ width }}>
             <div className="flex h-[52px] shrink-0 items-center gap-2 px-4">
                 <TrafficLights />
                 <span className="ml-auto flex items-center gap-2">
@@ -109,7 +110,7 @@ export function MacSidebar({ sidebar, width = 220, toolbar, children }: { sideba
                 </span>
             </div>
             {children}
-        </aside>
+        </div>
     );
 }
 
@@ -155,14 +156,14 @@ export function SidebarRow({ icon, iconClass, label, detail, selected, onClick, 
 /** A column's title bar: optional leading items, the title (and subtitle), then trailing items. */
 export function TitleBar({ leading, title, subtitle, children, className }: { leading?: ReactNode; title: ReactNode; subtitle?: ReactNode; children?: ReactNode; className?: string }) {
     return (
-        <header className={cn("flex h-[52px] shrink-0 items-center gap-2 px-3", className)}>
+        <div className={cn("flex h-[52px] shrink-0 items-center gap-2 px-3", className)}>
             {leading}
             <div className="mr-auto min-w-0 pl-1 leading-tight">
                 <p className="truncate text-[15px] font-semibold">{title}</p>
                 {subtitle && <p className={cn("truncate text-[11px]", MAC.muted)}>{subtitle}</p>}
             </div>
             {children}
-        </header>
+        </div>
     );
 }
 
@@ -230,12 +231,12 @@ export function SearchField({ value, placeholder, onChange, className }: { value
 export function Inspector({ open, width = 320, className, children }: { open: boolean; width?: number; className?: string; children: ReactNode }) {
     if (!open) return null;
     return (
-        <aside
+        <div
             className={cn("flex max-w-full shrink-0 flex-col border-l motion-safe:animate-in motion-safe:slide-in-from-right-4", MAC.line, MAC.window, className)}
             style={{ width }}
         >
             {children}
-        </aside>
+        </div>
     );
 }
 

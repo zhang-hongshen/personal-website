@@ -34,7 +34,7 @@ export function Sidebar({ view, chatId, chats, hint, className, onOpen, onOpenCh
 }) {
     const s = useText();
     return (
-        <aside className={cn("flex w-[220px] shrink-0 flex-col text-[13px]", SIDEBAR, TEXT, className)}>
+        <div className={cn("flex w-[220px] shrink-0 flex-col text-[13px]", SIDEBAR, TEXT, className)}>
             <div className="flex h-[52px] shrink-0 items-center px-4">
                 <TrafficLights />
                 <button type="button" aria-label={s(["Hide Sidebar", "隐藏边栏", "隱藏側邊欄"])} title={s(["Hide Sidebar", "隐藏边栏", "隱藏側邊欄"])} className={cn("ml-auto", TOOL)} onClick={onHide}>
@@ -42,7 +42,7 @@ export function Sidebar({ view, chatId, chats, hint, className, onOpen, onOpenCh
                 </button>
             </div>
 
-            <nav className="flex flex-col gap-0.5 px-2.5">
+            <div className="flex flex-col gap-0.5 px-2.5">
                 <button type="button" className={cn(ROW, UNSELECTED, ACCENT)} onClick={onNewChat}>
                     <SFSymbol name="square.and.pencil" className="size-4" />
                     {s(["New Chat", "新对话", "新對話"])}
@@ -54,7 +54,7 @@ export function Sidebar({ view, chatId, chats, hint, className, onOpen, onOpenCh
                         {s(label)}
                     </button>
                 ))}
-            </nav>
+            </div>
 
             <p className={cn("mt-5 flex items-center gap-2 px-5", HEADER, FAINT)}>
                 {s(["Projects", "项目", "專案"])}
@@ -77,6 +77,6 @@ export function Sidebar({ view, chatId, chats, hint, className, onOpen, onOpenCh
                     );
                 })}
             </div>
-        </aside>
+        </div>
     );
 }
