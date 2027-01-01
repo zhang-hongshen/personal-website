@@ -5,7 +5,7 @@ import { StemMixerPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { WillowDemo } from "~/components/willow-demo";
 import {
-    DownloadButton, Eyebrow, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Split, Statement,
+    Eyebrow, FeatureGrid, Hero, Points, ProductPage, Section, SectionLead, SectionTitle, Split, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -71,14 +71,8 @@ export default function Willow() {
     const { t } = useTranslation();
     const [style, setStyle] = useState<TuneStyle>("balanced");
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="willow" />
-            <Hero
-                id="willow"
-                tint="#6a5cf0 18%"
-                action={<DownloadButton repo="zhang-hongshen/TuneStudio" />}
-                note={t("willow.requirements")}
-            >
+        <ProductPage id="willow">
+            <Hero id="willow" tint="#6a5cf0 18%">
                 <WillowDemo className="mt-16" />
                 <p className="mt-5 text-center text-[13px] text-faint">{t("willow.demo_hint")}</p>
             </Hero>
@@ -129,6 +123,6 @@ export default function Willow() {
             <Section className="pt-6">
                 <Points points={STEPS} steps />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

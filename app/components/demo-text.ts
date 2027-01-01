@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
 
 // The demos carry their own words in each language next to the code that shows them, as
-// [English, 简体中文, 繁體中文]. Pages are prerendered in English and switch to the visitor's
-// language after hydration, so anything a demo keeps in state stores the tuple, not the string.
+// [English, 简体中文, 繁體中文]. Other languages use the English demo.
+// Keep tuples in state so changing the language can update the demo in place.
 
 export type Lang = "en" | "zh-CN" | "zh-TW";
 

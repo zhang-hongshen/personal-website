@@ -119,21 +119,5 @@ export function getProduct(id: string): Product {
     return product;
 }
 
-/** Translation key for each product's short role label (used in cards, page titles, and related links). */
-export const PRODUCT_LABEL_KEYS: Record<string, string> = {
-    cedar: "home.on_device_ai_assistant",
-    laurel: "home.media_library",
-    acorn: "home.redis_client",
-    willow: "home.vocal_pitch_correction",
-    hollow: "home.linux_containers",
-    amber: "home.notes_and_databases",
-    hazel: "home.database_client",
-    pebble: "home.trackpad_scale",
-    maple: "home.scrolling_screenshots",
-    river: "home.file_transfer",
-    robin: "home.voice_desktop_assistant",
-    feather: "home.local_dictation",
-};
-
 /** Route handle that tints the page accent (read by root.tsx). */
 export type AccentHandle = { accent?: { light: string; dark: string } };

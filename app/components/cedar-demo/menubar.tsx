@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 
 import { locale, useLang, useText, type L } from "~/components/demo-text";
 import { SFSymbol } from "~/components/sf-symbol";
@@ -167,17 +167,17 @@ export function MenuBar({ menus, wifi, brightness, volume, onWifi, onBrightness,
             ), { align: "right", aria: "Wi-Fi" })}
             {title("battery", <BatteryIcon className="h-[11px] w-[23px]" />, (
                 <div className={cn(PANEL, "w-[220px] p-3")}>
-                    <p className="flex items-center justify-between font-semibold">{s(["Battery", "电池", "電池"])}<span className="font-normal opacity-60">87%</span></p>
-                    <p className="mt-1 text-[12px] opacity-60">{s(["Power Source: Battery", "电源：电池", "電源：電池"])}</p>
+                    <p className="flex items-center justify-between font-semibold">{s(["Power", "电量", "電量"])}<span className="font-normal opacity-60">87%</span></p>
+                    <p className="mt-1 text-[12px] opacity-60">{s(["Normal", "正常", "正常"])}</p>
                 </div>
-            ), { align: "right", aria: s(["Battery", "电池", "電池"]) })}
+            ), { align: "right", aria: s(["Power", "电量", "電量"]) })}
             {title("control", <ControlCenterIcon className="h-[13px] w-[15px]" />, (
                 <div className={cn(PANEL, "grid w-[280px] gap-2 p-2.5")}>
                     <div className="grid grid-cols-2 gap-2">
                         <Tile label="Wi-Fi" detail={wifi ? s(["On", "打开", "開啟"]) : s(["Off", "关闭", "關閉"])} on={wifi} onClick={() => onWifi(!wifi)} />
                         <TileGroup />
                     </div>
-                    <Slider label={s(["Display", "显示器", "顯示器"])} icon="☀︎" value={brightness} min={0.3} onChange={onBrightness} />
+                    <Slider label={s(["Brightness", "亮度", "亮度"])} icon="☀︎" value={brightness} min={0.3} onChange={onBrightness} />
                     <Slider label={s(["Sound", "声音", "聲音"])} icon="🔈︎" value={volume} min={0} onChange={onVolume} />
                 </div>
             ), { align: "right", aria: s(["Control Center", "控制中心", "控制中心"]) })}

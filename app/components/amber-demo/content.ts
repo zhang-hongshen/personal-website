@@ -67,7 +67,7 @@ export function seed(lang: Lang): Doc[] {
         {
             kind: "page", id: "home", title: s(["Home", "首页", "首頁"]),
             blocks: [
-                b("p", ["Everything for Cedar and life outside it. Nothing here leaves this Mac.", "Cedar 的工作和生活里的琐事都在这里，所有内容只存在这台 Mac 上。", "Cedar 的工作和生活裡的瑣事都在這裡，所有內容只存在這台 Mac 上。"]),
+                b("p", ["Cedar plans, reading notes and a few things for the weekend.", "Cedar 的计划、读书笔记和一些周末安排。", "Cedar 的計畫、讀書筆記和一些週末安排。"]),
                 b("h1", ["This week", "本周", "本週"]),
                 b("todo", ["Send 1.0 beta 3 to TestFlight", "把 1.0 beta 3 发到 TestFlight", "把 1.0 beta 3 發到 TestFlight"], { checked: true }),
                 b("todo", ["Review the welcome screens with Priya", "和思雨过一遍新的欢迎页", "和思雨過一遍新的歡迎頁"], { checked: true }),
@@ -85,7 +85,7 @@ export function seed(lang: Lang): Doc[] {
         {
             kind: "page", id: "launch", title: s(["Cedar 1.0 launch plan", "Cedar 1.0 发布计划", "Cedar 1.0 發布計畫"]),
             blocks: [
-                b("p", ["Goal: a private assistant that runs entirely on the Mac and works your other apps for you, with 10,000 downloads in the first month.", "目标：做一个完全在 Mac 本地运行、能替你操作其他 App 的私人助手，首月下载 10,000 次。", "目標：做一個完全在 Mac 本機執行、能替你操作其他 App 的私人助理，首月下載 10,000 次。"]),
+                b("p", ["Goal: a private assistant that works across apps, with 10,000 downloads in the first month.", "目标：做一个能替你操作其他 App 的私人助手，首月下载 10,000 次。", "目標：做一個能替你操作其他 App 的私人助理，首月下載 10,000 次。"]),
                 b("h2", ["What ships", "包含内容", "包含內容"]),
                 b("number", ["Connectors — work Hollow, Hazel, Acorn, Amber and Laurel from a chat", "连接器 —— 在对话里操作 Hollow、Hazel、Acorn、Amber 和 Laurel", "連接器 —— 在對話裡操作 Hollow、Hazel、Acorn、Amber 和 Laurel"]),
                 b("number", ["Scheduled tasks — run a prompt every day or week", "定时任务 —— 每天或每周自动运行一个提示", "排程任務 —— 每天或每週自動執行一個提示"]),

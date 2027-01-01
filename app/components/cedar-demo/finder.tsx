@@ -270,8 +270,8 @@ export function FinderWindow({ goTo, onOpenApp }: {
 function PathBar({ folder }: { folder: FolderId }) {
     const s = useText();
     const path: [SymbolName, string][] = folder === "applications"
-        ? [["internaldrive", "Macintosh HD"], ["folder", s(FOLDERS.applications.title)]]
-        : [["internaldrive", "Macintosh HD"], ["folder", s(["Users", "用户", "使用者"])], ["folder", "guest"], ["folder", s(FOLDERS[folder].title)]];
+        ? [["internaldrive", s(["Workspace", "工作区", "工作區"])], ["folder", s(FOLDERS.applications.title)]]
+        : [["internaldrive", s(["Workspace", "工作区", "工作區"])], ["folder", s(["Users", "用户", "使用者"])], ["folder", "guest"], ["folder", s(FOLDERS[folder].title)]];
     return (
         <footer className={cn("flex h-7 shrink-0 items-center gap-1 overflow-hidden border-t px-3 text-[11px] whitespace-nowrap", MAC.line, MAC.muted)}>
             {path.map(([icon, name], i) => (

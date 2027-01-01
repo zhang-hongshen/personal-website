@@ -28,7 +28,7 @@ const TABS: { id: Tab; label: L; icon: SymbolName }[] = [
     { id: "music", label: ["Music", "音乐", "音樂"], icon: "music.note" },
 ];
 const MEDIA: L = ["Media", "媒体", "媒體"];
-const BACKUP: L = ["Backup Drive", "备份硬盘", "備份磁碟"];
+const BACKUP: L = ["Backups", "备份", "備份"];
 const LYRICS: L = ["Lyrics", "歌词", "歌詞"];
 
 const SELECTED = "!bg-[#c2462a] dark:!bg-[#f26d45]";
@@ -208,11 +208,11 @@ export function LaurelDemo({ className, tour }: { className?: string; tour?: Tou
                 {tab === "music" && route?.kind === "album" && <AlbumDetail album={ALBUMS.find((a) => a.id === route.id)!} now={now} controls={controls} />}
                 {tab === "media" && <FileList />}
                 {tab === "backup" && (
-                    <Unavailable icon="externaldrive.badge.exclamationmark" title={s(["Backup Drive Is Offline", "备份硬盘已离线", "備份磁碟已離線"])}>
+                    <Unavailable icon="externaldrive.badge.exclamationmark" title={s(["Backup Folder Is Offline", "备份文件夹已离线", "備份資料夾已離線"])}>
                         {s([
-                            "Its movies and songs stay in your library and play again as soon as the drive is connected.",
-                            "上面的电影和歌曲仍保留在资料库中，硬盘一接上就能继续播放。",
-                            "上面的電影和歌曲仍保留在資料庫中，磁碟一接上就能繼續播放。",
+                            "Movies and songs stay in your library. You can play them again when the folder is available.",
+                            "电影和歌曲仍在资料库中，文件夹恢复访问后就能继续播放。",
+                            "電影和歌曲仍在資料庫中，資料夾恢復存取後就能繼續播放。",
                         ])}
                     </Unavailable>
                 )}

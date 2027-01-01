@@ -37,9 +37,9 @@ function local(): Keyspace {
         "user:1002": h({ name: "Leo Fischer", email: "leo@example.com", plan: "free", created_at: "2026-01-19T16:40:00Z" }),
         "user:1003": h({ name: "Priya Raman", email: "priya@example.com", plan: "pro", created_at: "2026-02-02T11:05:00Z" }),
         "user:1004": h({ name: "Sam Okafor", email: "sam@example.com", plan: "team", created_at: "2026-02-27T08:30:00Z" }),
-        "session:a91f2c0e": s('{"user":1001,"device":"MacBook Pro","ip":"203.0.113.7"}', 1800),
-        "session:b07d33a1": s('{"user":1003,"device":"iPhone","ip":"198.51.100.24"}', 642),
-        "session:c4e8a9f2": s('{"user":1002,"device":"iPad","ip":"192.0.2.81"}', 95),
+        "session:a91f2c0e": s('{"user":1001,"plan":"pro","ip":"203.0.113.7"}', 1800),
+        "session:b07d33a1": s('{"user":1003,"plan":"team","ip":"198.51.100.24"}', 642),
+        "session:c4e8a9f2": s('{"user":1002,"plan":"free","ip":"192.0.2.81"}', 95),
         "cache:home:feed": s('{"items":[{"id":81,"title":"Night City Looks"},{"id":12,"title":"Film Presets Pack"}],"generated":"2026-10-25T19:20:00Z"}', 300),
         "cache:product:5": s('{"id":5,"name":"Pro Bundle","price":19.99}', 3600),
         "rate:ip:203.0.113.7": s("17", 45),
@@ -83,7 +83,7 @@ function valkey(): Keyspace {
 
 export function servers(): Server[] {
     return [
-        { id: "local", name: ["Local Redis", "本地 Redis", "本機 Redis"], address: "localhost:6379", color: "#ff3b30", product: "Redis", version: "7.4.1", keyspace: local() },
+        { id: "local", name: ["Development Redis", "开发环境 Redis", "開發環境 Redis"], address: "localhost:6379", color: "#ff3b30", product: "Redis", version: "7.4.1", keyspace: local() },
         { id: "valkey", name: ["Staging Cache", "预发布缓存", "預備環境快取"], address: "cache.staging.internal:6379", color: "#34c759", product: "Valkey", version: "8.0.2", keyspace: valkey() },
     ];
 }

@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 
 import { useText } from "~/components/demo-text";
 import { Spinner } from "~/components/mac-ui";

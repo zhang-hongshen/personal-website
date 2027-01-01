@@ -33,13 +33,15 @@
       "copyright": "Copyright © 2026 Hongshen Zhang. All rights reserved.",
       "contact": "Contact",
       "links": "Footer"
-    }
+    },
+    "download": "Download",
+    "requirements": "Check compatibility"
   },
   "home": {
     "in_development": "In development",
-    "aspen_label": "Local file conversion",
+    "aspen_label": "File conversion",
     "raven_label": "LAN remote desktop",
-    "otter_label": "Pet diary for iPhone",
+    "otter_label": "Pet diary",
     "made_for_every_day": "Made for every day",
     "all_categories": "All",
     "filter_by_category": "Filter apps by category",
@@ -49,33 +51,28 @@
     "tell_cedar_what_you_need": "Ask Cedar or speak through Robin, and they work your other apps for you — playing a film in Laurel, looking up keys in Acorn, tuning a vocal in Willow or starting a container.",
     "coming_soon": "Coming soon",
     "meta": {
-      "title": "Native macOS Apps for Local AI & Developers",
-      "description": "Mac apps for local AI, real-time voice desktop control, media, development and everyday work."
+      "title": "Apps for creativity, productivity and development",
+      "description": "Explore Siva, a collection of apps by Hongshen Zhang. Dictate a draft, organize notes, tune vocals, query databases or automate tasks with AI."
     },
-    "on_device_ai_assistant": "Local AI assistant",
     "media_library": "Media library",
     "redis_client": "Redis client",
     "vocal_pitch_correction": "Vocal pitch correction",
     "linux_containers": "Linux containers",
-    "notes_and_databases": "Notes and databases",
-    "database_client": "Database client",
+    "database_client": "SQL & vector database client",
     "trackpad_scale": "Trackpad scale",
     "scrolling_screenshots": "Scrolling screenshots",
-    "file_transfer": "File transfer",
-    "local_dictation": "Local dictation",
-    "voice_desktop_assistant": "Real-time voice desktop assistant"
+    "file_transfer": "S3, SFTP & WebDAV file transfer",
+    "ai_assistant": "AI assistant",
+    "dictation": "Dictation & voice editing",
+    "notes_organization": "Notes & organization",
+    "voice_assistant": "AI voice assistant"
   },
   "cedar": {
-    "download_for_macos": "Download for macOS",
-    "apple_silicon_m1_or_later": "Apple silicon (M1 or later) · macOS 15 or later",
     "capable_and_completely_private": "Capable. And completely private",
-    "models_run_on_device_no": "Models run locally. No account, no subscription.",
-    "on_device_models": "Local models",
     "download_a_model_and_start": "Download a model and start. Nothing to configure.",
     "gets_things_done": "Gets things done",
     "organizes_files_looks_things_up": "Automates files, terminal commands, connected apps and screen workflows with built-in agent tools.",
     "images_video_music": "Images, video & music",
-    "generated_on_device_right_in": "Generate images, video and audio locally in inline grids, right inside the conversation.",
     "projects": "Projects",
     "conversations_and_files_kept_together": "Keep conversations, reference files and persistent memory together inside each project.",
     "quick_entry": "Quick Entry",
@@ -86,14 +83,12 @@
     "long_conversations_stay_fast_with": "Queue follow-up messages mid-reply while long conversations stay fast and usage stays visible.",
     "cli_eyebrow": "Terminal",
     "cli_title": "Also in your terminal",
-    "cli_body": "Cedar CLI (mc) brings the same local models, skills and connectors straight to your terminal, with file patching, sandboxed commands and voice input.",
+    "cli_body": "Cedar CLI (mc) brings the same models, skills and connectors straight to your terminal, with file patching, sandboxed commands and voice input.",
     "cli_github": "View Cedar CLI on GitHub",
     "model_store": "Model Store",
     "pick_a_model_download_in": "Pick a model. Download in one click",
     "browse_popular_open_models_downloads": "Browse popular open models. Downloads and storage are handled automatically.",
     "privacy": "Privacy",
-    "data_stays_on_the_device": "Your data stays local",
-    "conversations_are_processed_on_device": "Conversations are processed locally. The network is used only to download models or browse the web.",
     "integrations": "Integrations",
     "works_your_other_apps_for": "Works your other apps for you",
     "cedar_connects_to_laurel_and": "Cedar works with Laurel, Amber, Hollow, Acorn, Hazel, River and Willow. Ask it to play a film or find which Redis keys use the most memory.",
@@ -101,7 +96,7 @@
     "example_acorn": "“Which keys in Acorn use the most memory?”",
     "meta": {
       "title": "Cedar",
-      "description": "Cedar is a private AI assistant that runs entirely locally, for conversations, documents, and creating images, video and music."
+      "description": "Cedar is an AI assistant that summarizes documents, creates images and music, and schedules tasks across your apps."
     },
     "example_willow": "“Auto Tune my vocal in Willow, Natural style”",
     "example_amber": "“Add this paper to my Reading list in Amber”",
@@ -109,11 +104,15 @@
     "runs_on_its_own_schedule": "Runs on its own schedule",
     "give_it_a_prompt_and_a_time": "Give it a prompt and a time. Every day or every week, it runs the task with your connected apps — a digest of today's notes, a movie for Friday night.",
     "demo_chat_title": "Ask, and it works your apps",
-    "demo_chat_body": "Replies come from the model on your Mac. Open a reply's tool calls to see which apps it used and what each one sent back.",
-    "tagline": "Put local AI to work on your ideas."
+    "demo_chat_body": "Open the tool calls in a reply to see which apps Cedar used and what each one returned.",
+    "tagline": "Bring your apps together in one conversation.",
+    "no_subscription": "No account or subscription required.",
+    "choose_model": "Choose your model",
+    "create_in_chat": "Create images, videos and music without leaving the conversation.",
+    "offline_chat": "Chat offline",
+    "offline_chat_body": "Once you download a model, you can keep chatting without an internet connection. Web searches still need a connection."
   },
   "laurel": {
-    "apple_silicon_m1_or_later": "Apple silicon (M1 or later) and Intel · macOS 14 or later",
     "add_a_folder_laurel_does": "Add a folder. Laurel does the rest",
     "recognition": "Recognition",
     "understands_real_world_file_names": "Understands real-world file names",
@@ -127,20 +126,20 @@
     "resolution_and_source_tags_are": "Resolution and source tags are ignored, and season folders can be named Season 01, S01 or 第一季. A corrected match is remembered.",
     "dialogue_search": "Dialogue search",
     "jump_to_the_scene": "Search a line, play the scene",
-    "search_dialogue_and_versions": "Search dialogue inside subtitles to jump straight to the matching moment. Group multiple versions of a movie or episode, and play from local folders, SMB or WebDAV.",
+    "search_dialogue_and_versions": "Search dialogue inside subtitles to jump straight to the matching moment. Group multiple versions of a movie or episode, and play from folders, SMB or WebDAV.",
     "library": "Library",
     "always_in_sync": "Always in sync",
     "automatic": "Automatic",
     "new_and_changed_files_are": "New and changed files are picked up on their own.",
     "offline_friendly": "Offline-friendly",
-    "disconnect_a_drive_and_its": "Disconnect a drive and its details remain.",
+    "offline_folder_details": "You can still browse titles when a folder is offline.",
     "move_freely": "Move freely",
-    "moves_and_renames_on_the": "Moves and renames on the same drive keep their match.",
+    "keep_file_matches": "Move a file into a subfolder or rename it. Laurel keeps the match.",
     "non_destructive": "Non-destructive",
     "removing_a_folder_never_touches": "Removing a folder never touches the original files.",
     "meta": {
       "title": "Laurel",
-      "description": "Laurel turns folders of movies, TV shows and music into a library, with artwork, cast, synced lyrics and subtitles."
+      "description": "Laurel organizes movies, TV shows and music into a library. Search subtitles to find a scene, resume an episode or follow synced lyrics."
     },
     "demo_movies_title": "Every movie, ready to play",
     "demo_movies_body": "Each title comes with its poster, cast and ratings. Press Play and the subtitles load on their own; stop halfway and it picks up where you left off.",
@@ -148,12 +147,11 @@
     "demo_shows_body": "Episodes are grouped by season, specials included, and each one remembers how far you got.",
     "demo_music_title": "Music with lyrics that follow along",
     "demo_music_body": "Browse by song, album or artist, play an album, and open Lyrics to see each line light up as it’s sung.",
-    "demo_library_body": "Media lists every file in the folder and what Laurel recognized it as. Files stay where they are, and a drive that goes offline keeps its titles in the library.",
+    "demo_library_body": "Open Media to see which movie, episode or song Laurel matched to each file. Your files stay where they are.",
     "tagline": "Find the scene from the line you remember."
   },
   "acorn": {
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 26 or later",
     "connections": "Connections",
     "tls_acl_and_ssh_tunnels": "TLS, ACL and SSH tunnels",
     "connect_with_a_username_pick": "Connect with an ACL username, pick a database and tag it with a color. SSH tunnels sign in with a password or private key, and passwords live in the Keychain.",
@@ -169,7 +167,7 @@
     "strings_over_1_mb_load": "Strings over 1 MB load just the beginning, so even huge values open instantly; binary values stay read-only.",
     "meta": {
       "title": "Acorn",
-      "description": "Acorn is a fast, smooth native Redis client, compatible with Valkey, Dragonfly, KeyDB and Garnet."
+      "description": "Acorn is a Redis client for browsing keys, editing values and analyzing memory use. It also works with Valkey, Dragonfly, KeyDB and Garnet."
     },
     "demo_browse_title": "Keys as a tree",
     "demo_browse_body": "Keys are grouped into folders by their colons. Pick one to edit its value, whatever its type, and set when it expires.",
@@ -181,9 +179,8 @@
   },
   "willow": {
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15 or later · Apple silicon for stem separation",
     "one_click_or_every_note": "One click, or every note",
-    "made_for_beginners_with_room": "Separate stems locally, tune individual notes, or polish the whole mix.",
+    "made_for_beginners_with_room": "Separate stems, tune individual notes, or polish the whole mix.",
     "open_any_recording": "Open any recording",
     "wav_mp3_and_m4a": "WAV, MP3 and M4A — open a file or drop it on the window.",
     "see_your_singing": "See your singing",
@@ -206,7 +203,7 @@
     "snaps_notes_flat_onto_pitch": "snaps notes flat onto pitch for the classic electronic sound.",
     "stems_eyebrow": "Stems & sampler",
     "stems_title": "Six tracks, one project",
-    "stems_body": "Separate recordings locally into six independent tracks for per-track tuning, soloing and mixing. Build arrangements in the sampler workspace and save everything as a project file.",
+    "stems_body": "Separate recordings into six independent tracks for per-track tuning, soloing and mixing. Build arrangements in the sampler workspace and save everything as a project file.",
     "simple_by_default": "Simple by default",
     "open_tune_listen_export": "Open, tune, listen, export",
     "open": "Open",
@@ -218,7 +215,7 @@
     "save_the_result_as_a": "Save the result as a new WAV or M4A file.",
     "meta": {
       "title": "Willow",
-      "description": "Willow puts your singing on pitch — Auto Tune in one click, or adjust every note by hand."
+      "description": "Willow corrects vocal pitch and separates recordings into six tracks. Tune a whole take in one click or adjust individual notes by hand."
     },
     "demo_hint": "Try it: press Play to hear the take, turn on Auto Tune or pick a style, drag a note up or down, and play it again. Hover the curve to read each pitch.",
     "tagline": "Find your pitch without losing your voice."
@@ -226,10 +223,9 @@
   "hollow": {
     "meta": {
       "title": "Hollow",
-      "description": "Hollow runs Linux containers natively on your Mac, in a light app that opens in seconds."
+      "description": "Hollow manages Linux containers, images, networks and volumes. Pull an image, map ports, inspect logs and open a shell in one place."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 26 or later on Apple silicon",
     "choose_host_ports_or_leave": "choose host ports, or leave them unpublished.",
     "set_cpu_cores_and_memory": "set CPU cores and memory for each container.",
     "running": "Running",
@@ -247,26 +243,25 @@
     "ports": "Ports",
     "folders": "Folders",
     "resources": "Resources",
-    "pick_a_folder_read_only": "pick a folder from your Mac, read-only if you like.",
+    "pick_a_folder_read_only": "mount a folder and choose whether to allow changes.",
     "demo_containers_title": "Run and manage containers",
-    "demo_containers_body": "Start, pause and stop containers, or create one from a local image. Select one to watch its stats and logs, browse its files or open a shell.",
+    "demo_containers_body": "Start, pause and stop containers, or create one from a saved image. Select one to watch its stats and logs, browse its files or open a shell.",
     "demo_images_title": "Pull an image by name",
     "demo_images_body": "Type a name like nginx:latest to pull it. Each image shows its size, layers and the ports it exposes, ready to create a container from.",
     "demo_networks_title": "Networks between containers",
     "demo_networks_body": "Create networks and join containers to them. Each network has its own mode and subnet, and shows how many containers are on it.",
     "demo_volumes_title": "Volumes that outlive containers",
     "demo_volumes_body": "Keep data in a volume and it stays when the container is deleted. See how much space each one uses.",
-    "tagline": "Give Linux a home on your Mac."
+    "tagline": "Go from image to running container in a few clicks."
   },
   "amber": {
     "meta": {
       "title": "Amber",
-      "description": "Amber is a notes and databases app that keeps everything local. Write, organize and link your ideas, no internet needed."
+      "description": "Amber is a note-taking app for organizing projects. Link pages, turn notes into tables or boards, and search across everything you’ve written."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15 or later · Apple silicon for local AI features",
     "everything_is_a_block": "Everything is a block",
-    "write_notes_build_databases_and": "Extract notes into tables, polish writing and run smart calculations with local AI.",
+    "write_notes_build_databases_and": "Extract notes into tables, polish writing and run smart calculations with AI.",
     "pages_and_blocks": "Pages and blocks",
     "headings_lists_to_dos_code": "Headings, lists, to-dos, formulas, code, images, diagrams and mind maps — type “/” to add any of them.",
     "databases": "Databases",
@@ -282,9 +277,7 @@
     "structure_when_you_need_it": "Structure when you need it",
     "turn_any_page_into_a": "Turn any page into a database. Rows are pages too, so each one can hold notes of its own. Link databases together and let the totals take care of themselves.",
     "privacy": "Privacy",
-    "local_first_by_design": "Local by design",
-    "stored_locally": "Stored locally",
-    "every_page_and_row_is": "Every page, row and block is saved locally, in a single file that's yours.",
+    "every_page_and_row_is": "Amber saves every page, row and block in a single file you can back up yourself.",
     "no_network": "No network",
     "amber_never_connects_to_the": "Amber never connects to the internet. Diagrams draw offline, too.",
     "undo_everything": "Undo everything",
@@ -292,15 +285,16 @@
     "yours_to_take": "Yours to take",
     "export_to_open_formats_whenever": "Export to open formats whenever you like. No lock-in.",
     "demo_hint": "Try it: type in a page, press “/” for block types, add a page with +, or drag cards on the Tasks board.",
-    "tagline": "Build a home for your knowledge, right on your device."
+    "tagline": "Turn scattered notes into a clear view of your project.",
+    "your_notes": "Your notes, your call",
+    "single_file": "One file"
   },
   "hazel": {
     "meta": {
       "title": "Hazel",
-      "description": "Hazel is a fast, native client for SQL and vector databases: MySQL, PostgreSQL, SQLite, Qdrant and Milvus."
+      "description": "Hazel is a database client for MySQL, PostgreSQL, SQLite, Qdrant and Milvus. Run SQL, edit rows and search for similar vectors."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15 or later",
     "sql_next_to_your_rows": "SQL next to your rows",
     "security": "Security",
     "careful_with_your_credentials": "Careful with your credentials",
@@ -322,10 +316,9 @@
   "pebble": {
     "meta": {
       "title": "Pebble",
-      "description": "Weigh small objects on your MacBook’s Force Touch trackpad with Pebble."
+      "description": "Pebble turns a Force Touch trackpad into a scale for small objects. Tare, hold a reading, switch between five units or count identical pieces by weight."
     },
     "coming_soon": "Coming Soon",
-    "requirements": "macOS 15 or later · MacBook with a Force Touch trackpad",
     "a_real_scale_on_your": "A real scale on your desk",
     "the_force_touch_trackpad_already": "The Force Touch trackpad already feels how hard you press. Pebble reads that pressure and shows it as weight, with the keys you'd find on a kitchen scale.",
     "lcd_readout": "LCD readout",
@@ -353,19 +346,18 @@
     "read_the_weight": "Read the weight",
     "when_the_reading_settles_the": "When it settles, Stable lights up and the trackpad taps once.",
     "demo_hint": "Try it: click the trackpad to rest a finger, put things from the desk on it, then tare, hold, count paper clips, or calibrate with the coin.",
-    "tagline": "Your MacBook trackpad is a scale."
+    "tagline": "Your trackpad is a scale."
   },
   "maple": {
     "meta": {
       "title": "Maple",
-      "description": "Maple captures scrolling windows in one image with in-place markup, text extraction and floating pins."
+      "description": "Maple captures an entire scrolling window in one screenshot. Annotate it, extract text or pin it above other windows for reference."
     },
-    "requirements": "macOS 26 or later",
     "demo_hint": "A whole window in one picture, made with scrolling capture. Scroll it yourself, or click the overview to jump.",
     "everything_from_the_menu_bar": "Everything from the menu bar",
     "screenshot_lives_in_the_menu": "Capture the whole window, then brush over details you want to keep private.",
     "capture": "Capture",
-    "click_a_window_or_drag": "Click a window or drag out a region. Move or resize the selection before you take it, on any display.",
+    "click_a_window_or_drag": "Click a window or drag to select an area. Move or resize the selection before you capture it.",
     "markup_in_place": "Markup in place",
     "the_overlay_turns_into_an": "Once you've picked a region, mark it up right in place: pen, shapes, text, mosaic blur and an instant text eraser with background repair.",
     "scrolling_capture": "Scrolling capture",
@@ -382,25 +374,24 @@
     "scroll_however_you_like": "Scroll however you like",
     "any_direction": "Any direction",
     "vertical_or_horizontal_one_scroll": "Vertical or horizontal, in one scroll area or several.",
-    "any_input": "Any input",
-    "scroll_wheel_trackpad_dragging_the": "Scroll wheel, trackpad, dragging the scroller or the keyboard all count.",
+    "any_input": "At your pace",
     "auto_scroll": "Auto",
     "on_a_window_auto_scrolls": "On a window, press Auto and Maple scrolls to the end for you.",
     "never_moves_the_pointer": "Hands off the pointer",
     "you_stay_in_control_frames": "Maple never moves the pointer. It watches you scroll and joins frames as they settle.",
-    "tagline": "Catch the whole story in one scroll."
+    "tagline": "Catch the whole story in one scroll.",
+    "scroll_methods": "Scroll as usual, drag the scroll bar or use shortcuts."
   },
   "river": {
     "meta": {
       "title": "River",
-      "description": "River lets you browse and transfer files across S3, SFTP and WebDAV connections."
+      "description": "River is a file transfer client for S3, SFTP and WebDAV. Drag files between servers, resume interrupted transfers and edit remote files in place."
     },
     "coming_soon": "Coming soon",
-    "requirements": "macOS 15 or later",
     "demo_hint": "Try it: double-click a folder, upload a file, or drag one onto another connection to copy it there.",
     "model_label": "3D model of the ferry from River's app icon",
-    "remote_files_feel_local": "Remote files that feel local",
-    "river_browses_buckets_and_servers": "Browse remote folders the same way you browse local files in Finder.",
+    "all_servers": "One place for all your servers",
+    "river_browses_buckets_and_servers": "Open connections in separate tabs and switch between remote folders.",
     "browse_like_finder": "Browse like Finder",
     "tabs_list_icon_and_column": "Tabs, list, icon and column views, folders that expand in place, back and forward, rename by clicking the name.",
     "resumable_transfers": "Resumable transfers",
@@ -429,7 +420,7 @@
     "tagline": "Move files between servers like they’re folders."
   },
   "about": {
-    "software_engineer_backend_ai_agents": "Software Engineer · Backend, AI Agents & native macOS apps",
+    "software_engineer_backend_ai_agents": "Software Engineer · Backend, AI Agents & Apps",
     "work_experience": "Work Experience",
     "china_mobile": "China Mobile",
     "bytedance": "ByteDance",
@@ -483,8 +474,8 @@
     "languages_certificates": "Languages & Certificates",
     "last_updated_19_sep_2026": "Last updated: 19 Sep 2026",
     "meta": {
-      "title": "Software Engineer & macOS Developer",
-      "description": "Resume and profile of Hongshen Zhang — Software Engineer specializing in distributed backend systems, LLM agents, and native macOS apps. M.Sc. Machine Learning at NTU; former ByteDance Backend Engineer and Amazon SDE Intern."
+      "title": "Software Engineer & Creator of Siva",
+      "description": "Hongshen Zhang is a software engineer and the creator of Siva. His work spans distributed systems, AI agents and app development."
     },
     "bullets": {
       "rednote": [
@@ -500,15 +491,15 @@
         "Reached <span class=\"metric\">86%</span> test accuracy, outperforming traditional ML baselines."
       ],
       "cedar": [
-        "Built a <b>ReAct</b>-based agent orchestration and tool-calling system that autonomously uses local tools such as search, terminal and Computer Use.",
-        "Implemented inference pipelines for <b>Stable Diffusion</b>, <b>LTX-Video</b> and <b>MusicGen</b> in Swift + MLX for on-device image, video and audio generation.",
-        "Implemented KV cache and rolling summarisation for context management, improving on-device inference and long-running tasks.",
+        "Built a <b>ReAct</b>-based agent orchestration and tool-calling system that autonomously uses tools such as search, terminal and Computer Use.",
+        "Implemented inference pipelines for <b>Stable Diffusion</b>, <b>LTX-Video</b> and <b>MusicGen</b> in Swift + MLX for image, video and audio generation.",
+        "Implemented KV cache and rolling summarisation for context management, improving inference and long-running tasks.",
         "Built an <b>Agentic RAG</b> pipeline with multi-format file parsing and vector retrieval."
       ],
       "amazon": [
         "Designed and implemented an efficient <b>RAG</b> workflow with Python, Java and AWS for large-scale document retrieval and intelligent answers.",
-        "Built a conversational interface in <b>React Native</b>, optimised for input/output-constrained devices such as Kindle, with smooth, low-latency interaction.",
-        "Developed core native modules in <b>C++</b> for networking and memory management, keeping the app fast and stable on resource-constrained devices."
+        "Built a low-latency chat interface in <b>React Native</b> for reading and answering questions with limited input and output options.",
+        "Developed core <b>C++</b> modules for networking and memory management to keep the app responsive under resource constraints."
       ],
       "bytedance": [
         "<span class=\"lead\">Old Lark system retirement &amp; data migration</span>Developed and tested data migration scripts for retiring the old Lark system. Migrated data from <span class=\"metric\">300+ enterprises</span> across 20 tables and <span class=\"metric\">20M rows</span> with zero incidents, cutting maintenance costs by <span class=\"metric\">30%</span>.",
@@ -520,25 +511,23 @@
   "robin": {
     "meta": {
       "title": "Robin",
-      "description": "A local real-time desktop AI assistant that sees your screen and listens to your voice to act, answer, and write right where you work."
+      "description": "Robin is a voice assistant that answers questions about what’s on screen, edits selected text and controls apps with spoken commands."
     },
-    "requirements": "Apple silicon · macOS 15 or later",
     "dictate_anywhere": "Ready when you open Robin",
-    "dictate_anywhere_body": "Robin starts listening when you open the app. Your microphone audio and screen stay on your Mac.",
+    "dictate_anywhere_body": "Open Robin and start speaking. Your voice and screen contents aren’t uploaded to the cloud.",
     "desktop_actions": "Act without stealing your cursor",
     "desktop_actions_body": "Click, type, switch apps and trigger shortcuts right where you work, with confirmation before destructive actions.",
     "screen_answers": "Ask about what's on screen",
     "screen_answers_body": "Ask questions about whatever is open in front of you and get instant answers in a compact floating panel.",
     "voice_editing": "Edit by voice",
     "voice_editing_body": "Select text and say what you want to change. Robin rewrites it only when you ask.",
-    "tagline": "Sees your screen, listens to your voice — acts, answers and writes on device."
+    "tagline": "Ask a question, edit a sentence or switch apps by voice."
   },
   "feather": {
     "meta": {
       "title": "Feather",
-      "description": "Local menu bar dictation that turns spoken thoughts into polished writing right where you work."
+      "description": "Feather turns speech into text in 100 languages. Dictate in any app, clean up punctuation and filler words, and revise selected text by voice."
     },
-    "requirements": "Apple silicon · macOS 15 or later",
     "demo_label": "A voice waveform enters Feather and the spoken words flow out.",
     "phrases": [
       "Meet me by the river.",
@@ -547,12 +536,12 @@
     ],
     "dictate_anywhere": "Dictate anywhere",
     "dictate_anywhere_body": "Trigger from the menu bar or a global shortcut, in Push to Talk or Toggle mode.",
-    "hundred_languages": "100 languages locally",
-    "hundred_languages_body": "Transcribes speech as you speak right on your Mac, with zero cloud uploads.",
+    "hundred_languages": "100 languages",
+    "hundred_languages_body": "See words appear as you speak, without uploading audio to the cloud.",
     "automatic_polish": "Automatic polish",
     "automatic_polish_body": "Cleans up punctuation, spacing, fillers and self-corrections before pasting.",
     "voice_editing": "Edit by voice",
     "voice_editing_body": "Select existing text and revise it with spoken instructions, or revisit recent recordings.",
-    "tagline": "Turn speech into writing, all on device."
+    "tagline": "Speak a rough draft. Get polished text."
   }
 }

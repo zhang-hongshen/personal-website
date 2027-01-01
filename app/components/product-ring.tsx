@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 
 import { useText, type L } from "~/components/demo-text";
 import { Button } from "~/components/ui/button";
@@ -34,7 +34,7 @@ const ACTIONS: Record<string, ActionPreview> = {
         outcome: ["Corrected 14 notes · Key C Major · Retune 35 ms", "已修正 14 个音符 · C 大调 · 保留自然颤音", "已修正 14 個音符 · C 大調 · 保留自然顫音"],
     },
     hollow: {
-        cedar: ["Start the local Postgres 17 container and check its port.", "启动本地的 Postgres 17 容器并确认端口。", "啟動本機的 Postgres 17 容器並確認連接埠。"],
+        cedar: ["Start the Postgres 17 container and check its port.", "启动 Postgres 17 容器并确认端口。", "啟動 Postgres 17 容器並確認連接埠。"],
         robin: ["“Spin up Postgres in Hollow”", "「把 Hollow 里的 Postgres 启起来」", "「把 Hollow 裡的 Postgres 啟起來」"],
         tool: "Hollow · runtime.start",
         outcome: ["postgres:17 running · localhost:5432 ready in 0.8s", "postgres:17 已启动 · localhost:5432 就绪（0.8s）", "postgres:17 已啟動 · localhost:5432 就緒（0.8s）"],

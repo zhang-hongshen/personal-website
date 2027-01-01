@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { LaurelDemo, type LaurelStop } from "~/components/laurel-demo";
 import { LaurelDialogueSearch } from "~/components/feature-widgets";
 import {
-    DownloadButton, Eyebrow, FileTree, Hero, Points, ProductMeta, Section, Split, Statement, type FileNode,
+    Eyebrow, FileTree, Hero, Points, ProductPage, Section, Split, Statement, type FileNode,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -20,8 +20,8 @@ const STOPS: TourStop<LaurelStop>[] = [
 
 const POINTS = [
     { title: "laurel.automatic", body: "laurel.new_and_changed_files_are" },
-    { title: "laurel.offline_friendly", body: "laurel.disconnect_a_drive_and_its" },
-    { title: "laurel.move_freely", body: "laurel.moves_and_renames_on_the" },
+    { title: "laurel.offline_friendly", body: "laurel.offline_folder_details" },
+    { title: "laurel.move_freely", body: "laurel.keep_file_matches" },
     { title: "laurel.non_destructive", body: "laurel.removing_a_folder_never_touches" },
 ];
 
@@ -66,14 +66,8 @@ export default function Laurel() {
     const { t } = useTranslation();
     const [stop, setStop] = useState<LaurelStop>("movies");
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="laurel" />
-            <Hero
-                id="laurel"
-                tint="#e5484d 18%"
-                action={<DownloadButton repo="zhang-hongshen/Arthub" />}
-                note={t("laurel.apple_silicon_m1_or_later")}
-            >
+        <ProductPage id="laurel">
+            <Hero id="laurel" tint="#e5484d 18%">
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>
                     <LaurelDemo tour={{ stop, onStop: setStop }} />
                 </FeatureTour>
@@ -99,6 +93,6 @@ export default function Laurel() {
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
-import { DownloadButton, Points, ProductMeta, Section } from "~/components/sections";
+import { Points, ProductDownload, ProductPage, Section } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
 import "./feather.css";
 
@@ -136,20 +136,16 @@ export default function Feather() {
     const language = i18n.resolvedLanguage ?? "en";
     const phrases = i18n.getResource(language, "translation", "feather.phrases") as string[];
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="feather" />
+        <ProductPage id="feather">
             <section className="pt-24 pb-16 text-center">
                 <h1 className="text-[clamp(44px,8vw,76px)] leading-tight font-extrabold tracking-tight">Feather</h1>
                 <p className="mx-auto mt-4 max-w-[680px] px-6 text-[clamp(18px,2.6vw,22px)] text-balance text-muted-foreground">{t("feather.tagline")}</p>
                 <Dictation language={language} phrases={phrases} />
-                <div className="mt-6 flex justify-center">
-                    <DownloadButton repo="zhang-hongshen/Steno" />
-                </div>
-                <p className="mt-3.5 text-[13px] text-faint">{t("feather.requirements")}</p>
+                <ProductDownload id="feather" className="mt-6" />
             </section>
             <Section className="pt-8">
                 <Points points={POINTS} headingAs="h2" />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

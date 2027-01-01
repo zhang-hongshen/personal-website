@@ -19,7 +19,7 @@ export function CedarCliPreview() {
             lines: [
                 ["• Read git diff --staged (3 files)", "• 读取 git diff --staged（3 个文件）", "• 讀取 git diff --staged（3 個檔案）"],
                 ["• Added retry backoff to S3 uploads and unit tests.", "• 为 S3 上传补充退避重试逻辑与单元测试。", "• 為 S3 上傳補充退避重試邏輯與單元測試。"],
-                ["✓ Local · 0 KB sent to cloud · 1.2s", "✓ 本地推理 · 零云端上传 · 1.2s", "✓ 本機推理 · 零雲端上傳 · 1.2s"],
+                ["✓ Done · 1.2s", "✓ 完成 · 1.2s", "✓ 完成 · 1.2s"],
             ],
         },
         {
@@ -35,7 +35,7 @@ export function CedarCliPreview() {
             label: ["Voice input", "语音指令", "語音指令"],
             cmd: "mc /voice",
             lines: [
-                ["• Listening locally… “clean up screenshots older than 7 days”", "• 本地收音中… 「清理 7 天前的桌面截图」", "• 本機收音中… 「清理 7 天前的桌面截圖」"],
+                ["• Listening… “clean up screenshots older than 7 days”", "• 正在听… 「清理 7 天前的桌面截图」", "• 正在聽… 「清理 7 天前的桌面截圖」"],
                 ["• Matched 6 files in ~/Desktop (14.2 MB)", "• 匹配 ~/Desktop 下 6 个文件（14.2 MB）", "• 符合 ~/Desktop 下 6 個檔案（14.2 MB）"],
                 ["? Move 6 files to Trash? [y/N]", "? 确认将这 6 个文件移入废纸篓？[y/N]", "? 確認將這 6 個檔案移至垃圾桶？[y/N]"],
             ],
@@ -211,8 +211,8 @@ export function StemMixerPreview() {
 /* ---------- Amber: Interactive Database View Switcher (Table / Board / List) ---------- */
 type AmberRow = { id: number; title: L; tag: string; status: "todo" | "doing" | "done" };
 const INITIAL_AMBER: AmberRow[] = [
-    { id: 1, title: ["Local RAG architecture", "本地 RAG 检索架构", "本機 RAG 檢索架構"], tag: "AI", status: "done" },
-    { id: 2, title: ["SwiftData schema notes", "SwiftData 迁移笔记", "SwiftData 遷移筆記"], tag: "macOS", status: "doing" },
+    { id: 1, title: ["RAG architecture", "RAG 检索架构", "RAG 檢索架構"], tag: "AI", status: "done" },
+    { id: 2, title: ["SwiftData schema notes", "SwiftData 迁移笔记", "SwiftData 遷移筆記"], tag: "Swift", status: "doing" },
     { id: 3, title: ["SQLite FTS5 benchmarks", "SQLite 全文索引压测", "SQLite 全文索引壓測"], tag: "DB", status: "todo" },
 ];
 const STATUS_ORDER: AmberRow["status"][] = ["todo", "doing", "done"];

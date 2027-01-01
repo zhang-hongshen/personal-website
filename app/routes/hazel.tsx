@@ -1,10 +1,9 @@
 import { useState } from "react";
-import { useTranslation } from "react-i18next";
 
 import { HazelSafetyPreview } from "~/components/feature-widgets";
 import { HazelDemo, type HazelStop } from "~/components/hazel-demo";
 import {
-    DownloadButton, Hero, Points, ProductMeta, Section, Statement,
+    Hero, Points, ProductPage, Section, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -25,17 +24,10 @@ const POINTS = [
 ];
 
 export default function Hazel() {
-    const { t } = useTranslation();
     const [stop, setStop] = useState<HazelStop>("sql");
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="hazel" />
-            <Hero
-                id="hazel"
-                tint="#5b62d6 18%"
-                action={<DownloadButton repo="zhang-hongshen/Quaero" />}
-                note={t("hazel.requirements")}
-            >
+        <ProductPage id="hazel">
+            <Hero id="hazel" tint="#5b62d6 18%">
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>
                     <HazelDemo tour={{ stop, onStop: setStop }} />
                 </FeatureTour>
@@ -48,6 +40,6 @@ export default function Hazel() {
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

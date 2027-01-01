@@ -33,13 +33,15 @@
       "copyright": "Copyright © 2026 Hongshen Zhang. 모든 권리 보유.",
       "contact": "문의",
       "links": "푸터"
-    }
+    },
+    "download": "다운로드",
+    "requirements": "호환성 확인"
   },
   "home": {
     "in_development": "개발 중",
-    "aspen_label": "로컬 파일 변환",
+    "aspen_label": "파일 변환",
     "raven_label": "LAN 원격 데스크톱",
-    "otter_label": "iPhone 반려동물 일기",
+    "otter_label": "반려동물 일기",
     "made_for_every_day": "매일을 위해 만들었습니다",
     "all_categories": "전체",
     "filter_by_category": "카테고리별로 앱 필터링",
@@ -49,33 +51,28 @@
     "tell_cedar_what_you_need": "Cedar에게 요청하거나 Robin에게 말해보세요. Laurel에서 영화를 재생하고, Acorn에서 키를 찾고, Willow로 보컬을 보정하고, 컨테이너를 실행하는 일까지 대신 처리해 줍니다.",
     "coming_soon": "출시 예정",
     "meta": {
-      "title": "로컬 AI 및 개발자를 위한 네이티브 macOS 앱",
-      "description": "로컬 AI, 실시간 음성 데스크톱 제어, 미디어, 개발 및 일상 작업을 위한 Mac 앱."
+      "title": "창작, 업무, 개발을 위한 앱",
+      "description": "Hongshen Zhang의 Siva 앱을 만나 보세요. 음성으로 초안을 쓰고, 메모를 정리하고, 보컬 음정을 보정하고, 데이터베이스를 조회하거나 AI로 작업을 자동화하세요."
     },
-    "on_device_ai_assistant": "로컬 AI 어시스턴트",
     "media_library": "미디어 보관함",
     "redis_client": "Redis 클라이언트",
     "vocal_pitch_correction": "보컬 음정 보정",
     "linux_containers": "Linux 컨테이너",
-    "notes_and_databases": "메모 및 데이터베이스",
-    "database_client": "데이터베이스 클라이언트",
+    "database_client": "SQL 및 벡터 데이터베이스 클라이언트",
     "trackpad_scale": "트랙패드 저울",
     "scrolling_screenshots": "스크롤 스크린샷",
-    "file_transfer": "파일 전송",
-    "local_dictation": "로컬 받아쓰기",
-    "voice_desktop_assistant": "실시간 음성 데스크톱 어시스턴트"
+    "file_transfer": "S3, SFTP, WebDAV 파일 전송",
+    "ai_assistant": "AI 어시스턴트",
+    "dictation": "받아쓰기 및 음성 편집",
+    "notes_organization": "메모 및 정보 정리",
+    "voice_assistant": "AI 음성 어시스턴트"
   },
   "cedar": {
-    "download_for_macos": "macOS용 다운로드",
-    "apple_silicon_m1_or_later": "Apple Silicon(M1 이상) · macOS 15 이상",
     "capable_and_completely_private": "강력하게. 그리고 완벽하게 비공개로",
-    "models_run_on_device_no": "모든 모델이 로컬에서 실행됩니다. 계정도, 구독도 필요 없습니다.",
-    "on_device_models": "로컬 모델",
     "download_a_model_and_start": "모델을 다운로드하고 바로 시작하세요. 복잡한 설정은 없습니다.",
     "gets_things_done": "직접 일을 처리합니다",
     "organizes_files_looks_things_up": "내장 에이전트 도구로 파일 관리, 터미널 명령, 연결된 앱 및 화면 워크플로를 자동화합니다.",
     "images_video_music": "이미지, 동영상 및 음악",
-    "generated_on_device_right_in": "대화창 안의 인라인 그리드에서 이미지, 동영상, 오디오를 로컬로 생성합니다.",
     "projects": "프로젝트",
     "conversations_and_files_kept_together": "각 프로젝트 안에 대화, 참고 파일, 지속적인 메모리를 한곳에 정리해 둡니다.",
     "quick_entry": "빠른 입력",
@@ -86,14 +83,12 @@
     "long_conversations_stay_fast_with": "응답 중에도 후속 메시지를 대기열에 올려둘 수 있으며, 긴 대화도 빠르게 유지되고 사용량도 한눈에 보입니다.",
     "cli_eyebrow": "터미널",
     "cli_title": "터미널에서도 그대로",
-    "cli_body": "Cedar CLI(mc)는 동일한 로컬 모델, 스킬, 커넥터를 터미널로 가져옵니다. 파일 패치, 샌드박스 명령 실행, 음성 입력까지 지원합니다.",
+    "cli_body": "Cedar CLI(mc)는 동일한 모델, 스킬, 커넥터를 터미널로 가져옵니다. 파일 패치, 샌드박스 명령 실행, 음성 입력까지 지원합니다.",
     "cli_github": "GitHub에서 Cedar CLI 보기",
     "model_store": "모델 스토어",
     "pick_a_model_download_in": "모델 선택. 클릭 한 번으로 다운로드",
     "browse_popular_open_models_downloads": "인기 오픈 모델을 둘러보세요. 다운로드와 저장 공간 관리가 자동으로 처리됩니다.",
     "privacy": "개인정보 보호",
-    "data_stays_on_the_device": "데이터는 언제나 로컬에",
-    "conversations_are_processed_on_device": "모든 대화는 로컬에서 처리됩니다. 네트워크는 모델 다운로드나 웹 검색 시에만 사용됩니다.",
     "integrations": "연동",
     "works_your_other_apps_for": "다른 앱까지 대신 다룹니다",
     "cedar_connects_to_laurel_and": "Cedar는 Laurel, Amber, Hollow, Acorn, Hazel, River, Willow와 연동됩니다. 영화를 재생하거나 메모리를 가장 많이 사용하는 Redis 키를 찾아 달라고 요청해 보세요.",
@@ -101,7 +96,7 @@
     "example_acorn": "“Acorn에서 메모리를 가장 많이 쓰는 키가 뭐야?”",
     "meta": {
       "title": "Cedar",
-      "description": "Cedar는 대화, 문서 작업부터 이미지·동영상·음악 생성까지 온전히 로컬에서 실행되는 개인용 AI 어시스턴트입니다."
+      "description": "Cedar는 문서를 요약하고 이미지, 동영상, 음악을 만들며 연동된 앱에서 예약 작업을 실행하는 AI 어시스턴트입니다."
     },
     "example_willow": "“Willow에서 내 보컬을 내추럴 스타일로 Auto Tune 해줘”",
     "example_amber": "“이 논문을 Amber 읽기 목록에 추가해 줘”",
@@ -109,11 +104,15 @@
     "runs_on_its_own_schedule": "정해진 시간에 알아서 실행",
     "give_it_a_prompt_and_a_time": "프롬프트와 시간만 지정하세요. 매일 또는 매주 연결된 앱으로 작업을 실행합니다 — 오늘의 메모 요약부터 금요일 밤 영화 추천까지.",
     "demo_chat_title": "물어보면, 앱을 직접 움직입니다",
-    "demo_chat_body": "응답은 Mac의 로컬 모델이 생성합니다. 응답의 도구 호출 내역을 열어 어떤 앱을 사용했고 어떤 결과를 받았는지 확인해 보세요.",
-    "tagline": "당신의 아이디어에 로컬 AI의 힘을."
+    "demo_chat_body": "답변에서 도구 호출 기록을 펼치면 Cedar가 사용한 앱과 각 앱이 반환한 결과를 볼 수 있습니다.",
+    "tagline": "한 번의 대화로 여러 앱을 함께 사용하세요.",
+    "no_subscription": "계정이나 구독이 필요 없습니다.",
+    "choose_model": "모델 선택",
+    "create_in_chat": "대화 중에 이미지, 동영상, 음악을 바로 만드세요.",
+    "offline_chat": "오프라인 대화",
+    "offline_chat_body": "모델을 다운로드하면 인터넷 연결 없이도 대화를 이어갈 수 있습니다. 웹 검색에는 연결이 필요합니다."
   },
   "laurel": {
-    "apple_silicon_m1_or_later": "Apple Silicon(M1 이상) 및 Intel · macOS 14 이상",
     "add_a_folder_laurel_does": "폴더만 추가하세요. 나머지는 Laurel이 알아서 합니다",
     "recognition": "스마트 인식",
     "understands_real_world_file_names": "실제 파일 이름을 그대로 이해합니다",
@@ -127,15 +126,15 @@
     "resolution_and_source_tags_are": "해상도나 소스 태그는 자동으로 무시하며, 시즌 폴더 이름이 Season 01, S01, 第一季 등 어떤 형식이든 인식합니다. 한 번 수정한 매칭은 계속 기억합니다.",
     "dialogue_search": "대사 검색",
     "jump_to_the_scene": "대사를 검색해, 그 장면으로 바로",
-    "search_dialogue_and_versions": "자막 속 대사를 검색해 해당 순간으로 바로 이동하세요. 영화나 에피소드의 여러 버전을 하나로 묶고, 로컬 폴더, SMB, WebDAV에서 바로 재생할 수 있습니다.",
+    "search_dialogue_and_versions": "자막 속 대사를 검색해 해당 순간으로 바로 이동하세요. 영화나 에피소드의 여러 버전을 하나로 묶고, 폴더, SMB, WebDAV에서 바로 재생할 수 있습니다.",
     "library": "보관함",
     "always_in_sync": "언제나 최신 상태로",
     "automatic": "자동 감지",
     "new_and_changed_files_are": "새로 추가되거나 변경된 파일을 자동으로 반영합니다.",
     "offline_friendly": "오프라인 지원",
-    "disconnect_a_drive_and_its": "외장 드라이브를 분리해도 작품 정보는 그대로 남습니다.",
+    "offline_folder_details": "폴더가 오프라인이어도 작품 정보를 볼 수 있습니다.",
     "move_freely": "자유로운 이동",
-    "moves_and_renames_on_the": "같은 드라이브 안에서 옮기거나 이름을 바꿔도 매칭이 유지됩니다.",
+    "keep_file_matches": "같은 폴더 안에서 파일을 옮기거나 이름을 바꿔도 매칭이 유지됩니다.",
     "non_destructive": "원본 보존",
     "removing_a_folder_never_touches": "폴더를 제거해도 원본 파일은 절대 건드리지 않습니다.",
     "meta": {
@@ -148,12 +147,11 @@
     "demo_shows_body": "스페셜을 포함한 모든 에피소드가 시즌별로 정리되며, 각 화의 시청 위치도 기억합니다.",
     "demo_music_title": "노래에 맞춰 따라오는 가사",
     "demo_music_body": "곡, 앨범, 아티스트별로 탐색하고 앨범을 재생해 보세요. 가사를 열면 부르는 소절마다 실시간으로 하이라이트됩니다.",
-    "demo_library_body": "미디어 탭에서는 폴더의 모든 파일과 Laurel이 인식한 결과를 한눈에 볼 수 있습니다. 파일은 원래 자리에 그대로 유지되며, 드라이브가 오프라인이 되어도 보관함의 작품 목록은 사라지지 않습니다.",
+    "demo_library_body": "미디어 탭에서 Laurel이 각 파일을 어떤 영화, 에피소드 또는 곡으로 인식했는지 확인하세요. 파일은 원래 자리에 그대로 남습니다.",
     "tagline": "기억나는 대사 한 줄로, 그 장면을 바로."
   },
   "acorn": {
     "coming_soon": "출시 예정",
-    "requirements": "macOS 26 이상",
     "connections": "연결",
     "tls_acl_and_ssh_tunnels": "TLS, ACL 및 SSH 터널",
     "connect_with_a_username_pick": "ACL 사용자 이름으로 연결하고 데이터베이스를 선택해 색상 태그로 구분하세요. SSH 터널은 비밀번호 또는 개인 키 로그인을 지원하며, 비밀번호는 키체인에 안전하게 저장됩니다.",
@@ -169,7 +167,7 @@
     "strings_over_1_mb_load": "1 MB가 넘는 문자열은 앞부분만 먼저 불러와 아주 큰 값도 즉시 열리며, 바이너리 값은 읽기 전용으로 유지됩니다.",
     "meta": {
       "title": "Acorn",
-      "description": "Acorn은 Valkey, Dragonfly, KeyDB, Garnet과 호환되는 빠르고 매끄러운 네이티브 Redis 클라이언트입니다."
+      "description": "Acorn은 키 탐색, 값 편집, 메모리 사용량 분석을 지원하는 Redis 클라이언트입니다. Valkey, Dragonfly, KeyDB, Garnet과도 호환됩니다."
     },
     "demo_browse_title": "트리 구조로 보는 키",
     "demo_browse_body": "콜론을 기준으로 키를 폴더처럼 묶어 보여줍니다. 타입에 상관없이 키를 선택해 값을 편집하고 만료 시간도 설정할 수 있습니다.",
@@ -181,9 +179,8 @@
   },
   "willow": {
     "coming_soon": "출시 예정",
-    "requirements": "macOS 15 이상 · 스템 분리는 Apple Silicon 필요",
     "one_click_or_every_note": "클릭 한 번으로, 또는 음표 하나하나까지",
-    "made_for_beginners_with_room": "로컬에서 스템을 분리하고, 음표별로 세밀하게 보정하거나, 전체 믹스를 다듬으세요.",
+    "made_for_beginners_with_room": "스템을 분리하고, 음표별로 세밀하게 보정하거나, 전체 믹스를 다듬으세요.",
     "open_any_recording": "어떤 녹음 파일이든 열기",
     "wav_mp3_and_m4a": "WAV, MP3, M4A 지원 — 파일을 열거나 창에 그대로 끌어다 놓으세요.",
     "see_your_singing": "눈으로 보는 내 목소리",
@@ -206,7 +203,7 @@
     "snaps_notes_flat_onto_pitch": "음정을 평탄하게 딱 맞춰 클래식한 일렉트로닉 사운드를 만듭니다.",
     "stems_eyebrow": "스템 및 샘플러",
     "stems_title": "여섯 개의 트랙, 하나의 프로젝트",
-    "stems_body": "녹음 파일을 로컬에서 6개의 독립 트랙으로 분리해 트랙별 보정, 솔로, 믹싱을 할 수 있습니다. 샘플러 작업 공간에서 편곡하고 모든 작업을 프로젝트 파일로 저장하세요.",
+    "stems_body": "녹음 파일을 6개의 독립 트랙으로 분리해 트랙별 보정, 솔로, 믹싱을 할 수 있습니다. 샘플러 작업 공간에서 편곡하고 모든 작업을 프로젝트 파일로 저장하세요.",
     "simple_by_default": "기본부터 간편하게",
     "open_tune_listen_export": "열고, 보정하고, 듣고, 내보내기",
     "open": "열기",
@@ -226,10 +223,9 @@
   "hollow": {
     "meta": {
       "title": "Hollow",
-      "description": "Hollow는 몇 초 만에 열리는 가벼운 앱으로 Mac에서 Linux 컨테이너를 네이티브로 실행합니다."
+      "description": "Hollow로 Linux 컨테이너, 이미지, 네트워크, 볼륨을 관리하세요. 이미지 가져오기, 포트 매핑, 로그 확인, 셸 실행을 한곳에서 할 수 있습니다."
     },
     "coming_soon": "출시 예정",
-    "requirements": "Apple Silicon Mac의 macOS 26 이상",
     "choose_host_ports_or_leave": "호스트 포트를 지정하거나 외부에 노출하지 않고 둘 수 있습니다.",
     "set_cpu_cores_and_memory": "컨테이너별로 CPU 코어 수와 메모리를 설정하세요.",
     "running": "실행 중",
@@ -247,26 +243,25 @@
     "ports": "포트",
     "folders": "폴더",
     "resources": "리소스",
-    "pick_a_folder_read_only": "Mac의 폴더를 선택하고, 원하면 읽기 전용으로 마운트하세요.",
+    "pick_a_folder_read_only": "폴더를 선택하고 필요하면 읽기 전용으로 마운트하세요.",
     "demo_containers_title": "컨테이너 실행과 관리를 한눈에",
-    "demo_containers_body": "컨테이너를 시작·일시 정지·중지하거나 로컬 이미지에서 새로 만드세요. 컨테이너를 선택하면 실시간 지표와 로그를 보고, 파일을 탐색하거나 셸을 열 수 있습니다.",
+    "demo_containers_body": "컨테이너를 시작·일시 정지·중지하거나 저장된 이미지에서 새로 만드세요. 컨테이너를 선택하면 실시간 지표와 로그를 보고, 파일을 탐색하거나 셸을 열 수 있습니다.",
     "demo_images_title": "이름으로 이미지 가져오기",
     "demo_images_body": "nginx:latest 같은 이름을 입력해 바로 가져오세요. 각 이미지의 크기, 레이어, 노출 포트가 표시되어 즉시 컨테이너를 만들 수 있습니다.",
     "demo_networks_title": "컨테이너 간 네트워크",
     "demo_networks_body": "네트워크를 만들고 컨테이너를 연결하세요. 각 네트워크의 모드, 서브넷, 연결된 컨테이너 수를 한눈에 확인할 수 있습니다.",
     "demo_volumes_title": "컨테이너가 사라져도 남는 볼륨",
     "demo_volumes_body": "데이터를 볼륨에 보관하면 컨테이너를 삭제해도 그대로 유지됩니다. 각 볼륨이 사용하는 용량도 바로 확인할 수 있습니다.",
-    "tagline": "Linux 컨테이너가 Mac에 자연스럽게 스며듭니다."
+    "tagline": "몇 번만 클릭하면 이미지에서 컨테이너가 실행됩니다."
   },
   "amber": {
     "meta": {
       "title": "Amber",
-      "description": "Amber는 모든 데이터를 로컬에 보관하는 메모 및 데이터베이스 앱입니다. 인터넷 없이도 아이디어를 기록하고 정리하며 연결하세요."
+      "description": "Amber는 메모와 프로젝트를 정리하는 앱입니다. 페이지를 연결하고, 메모를 표나 보드로 정리하고, 작성한 내용을 한 번에 검색하세요."
     },
     "coming_soon": "출시 예정",
-    "requirements": "macOS 15 이상 · 로컬 AI 기능은 Apple Silicon 필요",
     "everything_is_a_block": "모든 것이 하나의 블록으로",
-    "write_notes_build_databases_and": "로컬 AI로 메모를 표로 정리하고, 문장을 다듬고, 스마트 계산까지 실행하세요.",
+    "write_notes_build_databases_and": "AI로 메모를 표로 정리하고, 문장을 다듬고, 스마트 계산까지 실행하세요.",
     "pages_and_blocks": "페이지와 블록",
     "headings_lists_to_dos_code": "제목, 목록, 할 일, 수식, 코드, 이미지, 다이어그램, 마인드맵까지 — ‘/’만 입력해 바로 추가하세요.",
     "databases": "데이터베이스",
@@ -282,9 +277,7 @@
     "structure_when_you_need_it": "필요할 때 구조를 더하세요",
     "turn_any_page_into_a": "어떤 페이지든 데이터베이스로 전환할 수 있습니다. 각 행 역시 하나의 페이지라 고유한 메모를 담을 수 있고, 데이터베이스를 연결하면 집계도 자동으로 처리됩니다.",
     "privacy": "개인정보 보호",
-    "local_first_by_design": "처음부터 로컬 중심으로",
-    "stored_locally": "로컬 저장",
-    "every_page_and_row_is": "모든 페이지, 행, 블록이 오직 나만의 단일 파일로 로컬에 저장됩니다.",
+    "every_page_and_row_is": "페이지, 행, 블록을 모두 파일 하나에 저장해 간편하게 백업할 수 있습니다.",
     "no_network": "네트워크 연결 없음",
     "amber_never_connects_to_the": "Amber는 인터넷에 절대 연결하지 않습니다. 다이어그램도 오프라인으로 그려집니다.",
     "undo_everything": "모든 작업을 실행 취소",
@@ -292,15 +285,16 @@
     "yours_to_take": "언제든 내 손안에",
     "export_to_open_formats_whenever": "원할 때 언제든 개방형 포맷으로 내보내세요. 플랫폼 종속은 없습니다.",
     "demo_hint": "직접 해보세요. 페이지에 입력하고, ‘/’를 눌러 블록 유형을 고르거나, + 버튼으로 새 페이지를 추가하고, 작업 보드에서 카드를 드래그해 보세요.",
-    "tagline": "당신의 지식을 담는 집, 기기 안에 그대로."
+    "tagline": "흩어진 메모를 연결해 프로젝트 전체를 한눈에 보세요.",
+    "your_notes": "내 노트는 내 방식대로",
+    "single_file": "파일 하나로"
   },
   "hazel": {
     "meta": {
       "title": "Hazel",
-      "description": "Hazel는 MySQL, PostgreSQL, SQLite, Qdrant, Milvus를 지원하는 빠르고 네이티브한 SQL 및 벡터 데이터베이스 클라이언트입니다."
+      "description": "Hazel은 MySQL, PostgreSQL, SQLite, Qdrant, Milvus를 지원하는 데이터베이스 클라이언트입니다. SQL 실행, 행 편집, 유사 벡터 검색을 한곳에서 할 수 있습니다."
     },
     "coming_soon": "출시 예정",
-    "requirements": "macOS 15 이상",
     "sql_next_to_your_rows": "데이터 바로 옆에서 쓰는 SQL",
     "security": "보안",
     "careful_with_your_credentials": "자격 증명을 빈틈없이 보호합니다",
@@ -322,10 +316,9 @@
   "pebble": {
     "meta": {
       "title": "Pebble",
-      "description": "Pebble로 MacBook의 Force Touch 트랙패드 위에서 작은 물건의 무게를 재어 보세요."
+      "description": "Pebble은 Force Touch 트랙패드를 작은 물건용 저울로 바꿉니다. 영점 조절, 측정값 고정, 5가지 단위 전환, 무게로 개수 세기를 지원합니다."
     },
     "coming_soon": "출시 예정",
-    "requirements": "macOS 15 이상 · Force Touch 트랙패드가 탑재된 MacBook",
     "a_real_scale_on_your": "책상 위의 진짜 저울",
     "the_force_touch_trackpad_already": "Force Touch 트랙패드는 누르는 압력을 이미 정밀하게 감지합니다. Pebble는 그 압력을 무게로 환산해 주방 저울처럼 익숙한 버튼과 함께 보여줍니다.",
     "lcd_readout": "LCD 디스플레이",
@@ -353,19 +346,18 @@
     "read_the_weight": "무게 확인",
     "when_the_reading_settles_the": "측정값이 안정되면 Stable 표시등이 켜지고 트랙패드가 한 번 가볍게 울립니다.",
     "demo_hint": "직접 해보세요. 트랙패드를 클릭해 손가락을 올리고 책상 위 물건을 얹은 뒤, 영점, 고정, 클립 개수 세기, 동전 보정을 사용해 보세요.",
-    "tagline": "MacBook 트랙패드가 저울이 됩니다."
+    "tagline": "트랙패드가 저울이 됩니다."
   },
   "maple": {
     "meta": {
       "title": "Maple",
       "description": "Maple은 스크롤되는 창을 한 장의 이미지로 캡처하고, 즉시 마크업, 텍스트 추출, 화면 고정 기능까지 제공합니다."
     },
-    "requirements": "macOS 26 이상",
     "demo_hint": "스크롤 캡처로 창 전체를 한 장에 담았습니다. 직접 스크롤하거나 오버뷰를 클릭해 원하는 위치로 이동해 보세요.",
     "everything_from_the_menu_bar": "모든 기능을 메뉴 막대에서",
     "screenshot_lives_in_the_menu": "창 전체를 캡처한 뒤, 숨기고 싶은 민감한 정보만 쓱 가려보세요.",
     "capture": "캡처",
-    "click_a_window_or_drag": "창을 클릭하거나 영역을 드래그하세요. 어느 디스플레이에서든 찍기 전에 선택 영역을 옮기거나 크기를 조절할 수 있습니다.",
+    "click_a_window_or_drag": "창을 클릭하거나 드래그해 영역을 선택하세요. 캡처하기 전에 선택 영역을 옮기거나 크기를 조절할 수 있습니다.",
     "markup_in_place": "그 자리에서 바로 마크업",
     "the_overlay_turns_into_an": "영역을 선택하면 즉시 마크업할 수 있습니다. 펜, 도형, 텍스트, 모자이크 블러는 물론 배경을 자연스럽게 복원하는 즉시 텍스트 지우개까지 지원합니다.",
     "scrolling_capture": "스크롤 캡처",
@@ -382,13 +374,13 @@
     "scroll_however_you_like": "원하는 방식 그대로 스크롤",
     "any_direction": "모든 방향",
     "vertical_or_horizontal_one_scroll": "세로든 가로든, 스크롤 영역이 하나든 여러 개든 모두 지원합니다.",
-    "any_input": "모든 입력 방식",
-    "scroll_wheel_trackpad_dragging_the": "스크롤 휠, 트랙패드, 스크롤 막대 드래그, 키보드 모두 인식합니다.",
+    "any_input": "원하는 속도로",
     "auto_scroll": "자동",
     "on_a_window_auto_scrolls": "창에서 ‘자동’을 누르면 Maple이 끝까지 알아서 스크롤합니다.",
     "never_moves_the_pointer": "포인터는 건드리지 않습니다",
     "you_stay_in_control_frames": "Maple은 포인터를 절대 임의로 움직이지 않습니다. 사용자의 스크롤을 지켜보다가 화면이 안정되면 프레임을 이어 붙입니다.",
-    "tagline": "한 번의 스크롤로 전체 이야기를 담다."
+    "tagline": "한 번의 스크롤로 전체 이야기를 담다.",
+    "scroll_methods": "평소처럼 스크롤하거나 스크롤 막대를 끌거나 단축키를 사용하세요."
   },
   "river": {
     "meta": {
@@ -396,11 +388,10 @@
       "description": "River로 S3, SFTP, WebDAV 연결 간 파일을 탐색하고 전송하세요."
     },
     "coming_soon": "출시 예정",
-    "requirements": "macOS 15 이상",
     "demo_hint": "직접 해보세요. 폴더를 이중 클릭하거나 파일을 업로드하고, 다른 연결로 드래그해 복사해 보세요.",
     "model_label": "River 앱 아이콘의 페리 3D 모델",
-    "remote_files_feel_local": "로컬처럼 자연스러운 원격 파일",
-    "river_browses_buckets_and_servers": "Finder에서 로컬 파일을 탐색하듯 원격 폴더를 탐색하세요.",
+    "all_servers": "모든 서버를 한곳에서",
+    "river_browses_buckets_and_servers": "연결마다 별도 탭을 열고 원격 폴더 사이를 오가며 찾아보세요.",
     "browse_like_finder": "Finder처럼 익숙한 탐색",
     "tabs_list_icon_and_column": "탭, 목록·아이콘·계층 보기, 제자리 폴더 펼치기, 뒤로·앞으로 이동, 이름 클릭으로 이름 바꾸기까지 그대로입니다.",
     "resumable_transfers": "이어받기 가능한 전송",
@@ -429,7 +420,7 @@
     "tagline": "서버 간 파일 이동을 폴더 옮기듯 간편하게."
   },
   "about": {
-    "software_engineer_backend_ai_agents": "소프트웨어 엔지니어 · 백엔드, AI 에이전트 및 네이티브 macOS 앱",
+    "software_engineer_backend_ai_agents": "소프트웨어 엔지니어 · 백엔드, AI 에이전트 및 앱 개발",
     "work_experience": "경력",
     "china_mobile": "차이나 모바일",
     "bytedance": "바이트댄스",
@@ -483,8 +474,8 @@
     "languages_certificates": "언어 및 자격증",
     "last_updated_19_sep_2026": "최근 업데이트: 2026년 9월 19일",
     "meta": {
-      "title": "소프트웨어 엔지니어 및 macOS 개발자",
-      "description": "Hongshen Zhang의 이력서 및 프로필. 분산 백엔드, AI 에이전트, 네이티브 macOS 앱 전문 소프트웨어 엔지니어. 난양이공대학 머신러닝 석사, 전 ByteDance 백엔드 엔지니어 및 Amazon SDE 인턴."
+      "title": "소프트웨어 엔지니어 및 Siva 개발자",
+      "description": "Hongshen Zhang은 Siva를 만든 소프트웨어 엔지니어입니다. 분산 시스템과 AI 에이전트, 앱 개발을 전문으로 합니다."
     },
     "bullets": {
       "rednote": [
@@ -500,15 +491,15 @@
         "테스트 세트에서 <span class=\"metric\">86%</span>의 정확도를 달성해 기존 머신러닝 베이스라인을 상회했습니다."
       ],
       "cedar": [
-        "검색, 터미널, Computer Use 등 로컬 도구를 자율적으로 호출하는 <b>ReAct</b> 기반 에이전트 오케스트레이션 및 도구 호출 시스템을 구축했습니다.",
-        "Swift + MLX로 <b>Stable Diffusion</b>, <b>LTX-Video</b>, <b>MusicGen</b> 추론 파이프라인을 구현해 온디바이스 이미지·동영상·오디오 생성을 지원했습니다.",
-        "KV 캐시와 롤링 요약 기반 컨텍스트 관리를 구현해 온디바이스 추론 성능과 장기 작업 효율을 개선했습니다.",
+        "검색, 터미널, Computer Use 등 도구를 자율적으로 호출하는 <b>ReAct</b> 기반 에이전트 오케스트레이션 및 도구 호출 시스템을 구축했습니다.",
+        "Swift + MLX로 <b>Stable Diffusion</b>, <b>LTX-Video</b>, <b>MusicGen</b> 추론 파이프라인을 구현해 이미지·동영상·오디오 생성을 지원했습니다.",
+        "KV 캐시와 롤링 요약 기반 컨텍스트 관리를 구현해 추론 성능과 장기 작업 효율을 개선했습니다.",
         "다중 포맷 파일 파싱과 벡터 검색을 지원하는 <b>Agentic RAG</b> 파이프라인을 구축했습니다."
       ],
       "amazon": [
         "Python, Java, AWS 기반으로 대규모 문서 검색과 지능형 질의응답을 위한 고효율 <b>RAG</b> 워크플로를 설계·구현했습니다.",
-        "Kindle 등 입출력이 제한된 기기에 최적화된 대화형 인터페이스를 <b>React Native</b>로 구축해 매끄럽고 지연 시간이 낮은 상호작용을 제공했습니다.",
-        "네트워킹 및 메모리 관리를 담당하는 핵심 네이티브 모듈을 <b>C++</b>로 개발해 리소스가 제한된 기기에서도 빠르고 안정적으로 동작하도록 했습니다."
+        "<b>React Native</b>로 채팅 인터페이스를 개발하고 입출력이 제한된 환경에서도 지연 시간을 줄였습니다.",
+        "네트워크와 메모리 관리를 위한 핵심 모듈을 <b>C++</b>로 개발해 제한된 리소스로도 빠르고 안정적으로 동작하도록 했습니다."
       ],
       "bytedance": [
         "<span class=\"lead\">구 Lark 시스템 종료 및 데이터 마이그레이션</span>구 Lark 시스템 종료를 위한 데이터 마이그레이션 스크립트를 개발·검증했습니다. 20개 테이블, <span class=\"metric\">2,000만 행</span> 규모의 <span class=\"metric\">300개 이상 기업</span> 데이터를 무장애로 이관해 유지보수 비용을 <span class=\"metric\">30%</span> 절감했습니다.",
@@ -520,25 +511,23 @@
   "robin": {
     "meta": {
       "title": "Robin",
-      "description": "화면을 보고 목소리를 들어, 작업 중인 바로 그 자리에서 실행하고 답하고 작성해 주는 로컬 실시간 데스크톱 AI 어시스턴트."
+      "description": "Robin은 화면에 관한 질문에 답하고 음성 명령으로 선택한 글을 편집하거나 앱을 제어하는 음성 어시스턴트입니다."
     },
-    "requirements": "Apple Silicon · macOS 15 이상",
     "dictate_anywhere": "앱을 열면 바로 시작",
-    "dictate_anywhere_body": "Robin은 앱을 여는 순간부터 음성을 듣습니다. 음성과 화면 내용은 Mac 안에서만 처리됩니다.",
+    "dictate_anywhere_body": "Robin을 열고 바로 말하세요. 음성과 화면 내용은 클라우드에 업로드되지 않습니다.",
     "desktop_actions": "커서를 뺏지 않고 직접 실행",
     "desktop_actions_body": "작업 중인 자리에서 클릭, 입력, 앱 전환, 단축키 실행을 대신 처리하며, 파괴적인 작업 전에는 반드시 확인을 거칩니다.",
     "screen_answers": "화면 속 내용에 바로 질문",
     "screen_answers_body": "눈앞에 열려 있는 화면에 대해 무엇이든 물어보세요. 간결한 플로팅 패널에 답이 즉시 나타납니다.",
     "voice_editing": "음성으로 편집",
     "voice_editing_body": "텍스트를 선택한 다음 원하는 변경 내용을 말하세요. Robin은 요청할 때만 문장을 다듬습니다.",
-    "tagline": "화면을 보고 목소리를 들어, 기기 안에서 직접 실행하고 답하고 씁니다."
+    "tagline": "말로 질문하고, 문장을 다듬고, 앱을 전환하세요."
   },
   "feather": {
     "meta": {
       "title": "Feather",
-      "description": "말한 생각을 작업 중인 곳에 바로 매끄러운 문장으로 입력해 주는 로컬 메뉴 막대 받아쓰기 앱입니다."
+      "description": "Feather는 100개 언어로 음성을 글로 바꿉니다. 어떤 앱에서나 받아쓰고, 문장 부호와 군더더기를 정리하고, 선택한 글을 음성으로 고칠 수 있습니다."
     },
-    "requirements": "Apple Silicon · macOS 15 이상",
     "demo_label": "음성 파형이 Feather로 들어가고 받아쓴 문장이 흘러나옵니다.",
     "phrases": [
       "저녁에 강가에서 만나요.",
@@ -547,12 +536,12 @@
     ],
     "dictate_anywhere": "어디서나 받아쓰기",
     "dictate_anywhere_body": "메뉴 막대나 전역 단축키로 길게 눌러 말하기 또는 토글 모드로 바로 시작합니다.",
-    "hundred_languages": "100개 언어 로컬 지원",
-    "hundred_languages_body": "말하는 즉시 Mac에서 실시간으로 받아쓰며 오디오는 클라우드로 전송되지 않습니다.",
+    "hundred_languages": "100개 언어 지원",
+    "hundred_languages_body": "말하는 즉시 글로 바뀌며 음성을 클라우드에 올리지 않습니다.",
     "automatic_polish": "자동 다듬기",
     "automatic_polish_body": "붙여넣기 전에 문장부호, 띄어쓰기, 군말과 말실수 정정을 자동으로 정리합니다.",
     "voice_editing": "음성으로 수정 및 기록 확인",
     "voice_editing_body": "기존 텍스트를 선택해 말로 바로 다듬거나 최근 녹음 기록을 다시 볼 수 있습니다.",
-    "tagline": "말하는 즉시 글이 됩니다. 모든 처리는 기기 안에서."
+    "tagline": "떠오르는 대로 말하면 매끄러운 글이 됩니다."
   }
 }

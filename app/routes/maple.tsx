@@ -4,7 +4,7 @@ import { MapleStitchPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { MapleDemo } from "~/components/maple-demo";
 import {
-    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    FeatureGrid, Hero, Points, ProductPage, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -22,7 +22,7 @@ const FEATURES: Feature[] = [
 
 const POINTS = [
     { title: "maple.any_direction", body: "maple.vertical_or_horizontal_one_scroll" },
-    { title: "maple.any_input", body: "maple.scroll_wheel_trackpad_dragging_the" },
+    { title: "maple.any_input", body: "maple.scroll_methods" },
     { title: "maple.auto_scroll", body: "maple.on_a_window_auto_scrolls" },
     { title: "maple.never_moves_the_pointer", body: "maple.you_stay_in_control_frames" },
 ];
@@ -30,14 +30,8 @@ const POINTS = [
 export default function Maple() {
     const { t } = useTranslation();
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="maple" />
-            <Hero
-                id="maple"
-                tint="#4a5cf0 18%"
-                action={<DownloadButton repo="zhang-hongshen/Screenshot" />}
-                note={t("maple.requirements")}
-            >
+        <ProductPage id="maple">
+            <Hero id="maple" tint="#4a5cf0 18%">
                 <MapleDemo className="mt-16" />
                 <p className="mt-5 text-center text-[13px] text-faint">{t("maple.demo_hint")}</p>
             </Hero>
@@ -57,6 +51,6 @@ export default function Maple() {
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

@@ -342,9 +342,9 @@ const CONVERSATIONS: Conversation[] = [
                     },
                     {
                         text: [
-                            "From 212 ms down to 0.9 ms. That index only exists in your local database, though, so I'll add a migration so production gets it too.",
-                            "从 212 毫秒降到了 0.9 毫秒。不过这个索引只建在你本地的数据库里，我再加一个迁移，让生产环境也有。",
-                            "從 212 毫秒降到了 0.9 毫秒。不過這個索引只建在你本機的資料庫裡，我再加一個遷移，讓正式環境也有。",
+                            "From 212 ms down to 0.9 ms. That index only exists in your development database, though, so I'll add a migration so production gets it too.",
+                            "从 212 毫秒降到了 0.9 毫秒。不过这个索引只建在开发数据库里，我再加一个迁移，让生产环境也有。",
+                            "從 212 毫秒降到了 0.9 毫秒。不過這個索引只建在開發資料庫裡，我再加一個遷移，讓正式環境也有。",
                         ],
                     },
                     {
@@ -746,9 +746,9 @@ const GENERAL: L[] = [
         "先說結論，再說細節：\n- **簡單說：** 取決於你有多少時間，以及你最看重什麼。\n- **時間緊：** 先選今天就能用的最簡單的方案。\n- **不著急：** 拿兩個方案並排試一試再比較。\n多告訴我一點情況，我可以說得更具體。",
     ],
     [
-        "Sure. A few things that might help:\n- Everything I do here stays on this Mac; nothing is sent anywhere.\n- I can look things up in your connected apps, like **Amber** and **Laurel**, when that helps.\n- Longer jobs can run on their own as **Scheduled Tasks**.\nWhere would you like to start?",
-        "好的。有几点可能用得上：\n- 我在这里做的一切都只在这台 Mac 上，不会发到任何地方。\n- 需要的时候，我可以去你连接的应用里查，比如 **Amber** 和 **Laurel**。\n- 耗时的事情可以设成 **定时任务** 自己运行。\n你想从哪里开始？",
-        "好的。有幾點可能用得上：\n- 我在這裡做的一切都只在這台 Mac 上，不會傳到任何地方。\n- 需要的時候，我可以去你連接的 App 裡查，例如 **Amber** 和 **Laurel**。\n- 耗時的事情可以設成 **排程任務** 自己執行。\n你想從哪裡開始？",
+        "Sure. A few things that might help:\n- I can look things up in your connected apps, like **Amber** and **Laurel**, when that helps.\n- Longer jobs can run on their own as **Scheduled Tasks**.\nWhere would you like to start?",
+        "好的。有几点可能用得上：\n- 需要的时候，我可以去你连接的应用里查，比如 **Amber** 和 **Laurel**。\n- 耗时的事情可以设成 **定时任务** 自己运行。\n你想从哪里开始？",
+        "好的。有幾點可能用得上：\n- 需要的時候，我可以去你連接的 App 裡查，例如 **Amber** 和 **Laurel**。\n- 耗時的事情可以設成 **排程任務** 自己執行。\n你想從哪裡開始？",
     ],
 ];
 
@@ -767,9 +767,9 @@ export function replyTo(prompt: string, installed: Record<string, boolean>, lang
             role: "assistant",
             parts: [{
                 text: s([
-                    "Hi! I run entirely on this Mac. Ask me about your notes in Amber or something to watch in Laurel.",
-                    "你好！我完全运行在这台 Mac 上。可以问我 Amber 里的笔记，或者让我从 Laurel 里挑部电影。",
-                    "你好！我完全在這台 Mac 上執行。可以問我 Amber 裡的筆記，或者讓我從 Laurel 裡挑部電影。",
+                    "Hi! Ask me about your notes in Amber or something to watch in Laurel.",
+                    "你好！可以问我 Amber 里的笔记，或者让我从 Laurel 里挑部电影。",
+                    "你好！可以問我 Amber 裡的筆記，或者讓我從 Laurel 裡挑部電影。",
                 ]),
             }],
         };
@@ -821,7 +821,7 @@ function replyToFiles(files: Attachment[], s: Text): Reply {
         return s([`- **${f.name}** is a ${extension(f.name) || "file"} of ${size}.`, `- **${f.name}** 是一个 ${size} 的 ${extension(f.name) || "文件"}。`, `- **${f.name}** 是一個 ${size} 的 ${extension(f.name) || "檔案"}。`]);
     });
     const text = [
-        s([files.length > 1 ? "I've read the files. They stay on this Mac:" : "I've read the file. It stays on this Mac:", "文件我已经读过了，它们只留在这台 Mac 上：", "檔案我已經讀過了，它們只留在這台 Mac 上："]),
+        s([files.length > 1 ? "I've read the files." : "I've read the file.", "文件我已经读过了。", "檔案我已經讀過了。"]),
         ...lines,
         s(["What would you like me to do with them: summarize, rename, or file them away in Amber?", "想让我怎么处理：总结一下、重命名，还是存进 Amber？", "想讓我怎麼處理：總結一下、重新命名，還是存進 Amber？"]),
     ].join("\n");

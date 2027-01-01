@@ -3,15 +3,12 @@
   "siteName": "Hongshen Zhang",
   "series": "Siva",
   "lastUpdated": "2027-01-01",
-  "ogImage": "/assets/site/og-image.png",
   "ogImageWidth": 1200,
   "ogImageHeight": 630,
   "author": {
     "name": "Hongshen Zhang",
     "alternateName": "张洪申",
     "jobTitle": "Software Engineer",
-    "headline": "Software Engineer · Backend, AI Agents & native macOS apps",
-    "description": "Software Engineer specializing in distributed backend systems, LLM agents, and native macOS applications. M.Sc. in Machine Learning from Nanyang Technological University; former Backend Engineer at ByteDance and SDE Intern at Amazon.",
     "email": "zhanghongshen716@gmail.com",
     "github": "https://github.com/zhang-hongshen",
     "knowsLanguage": ["English", "Chinese"],
@@ -34,9 +31,8 @@
     "knowsAbout": [
       "Swift",
       "SwiftUI",
-      "macOS Development",
-      "Local AI",
-      "On-Device Machine Learning",
+      "Application Development",
+      "Machine Learning",
       "LLM Agents",
       "RAG",
       "MCP",
@@ -56,110 +52,59 @@
     "cedar": {
       "name": "Cedar",
       "category": "ai",
-      "role": "Local AI assistant",
+      "labelKey": "home.ai_assistant",
       "repo": "zhang-hongshen/ModelCraft",
       "cliRepo": "zhang-hongshen/modelcraft-cli",
       "applicationCategory": "ProductivityApplication",
-      "applicationSubCategory": "Local AI Assistant",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "Apple silicon (M1 or later)",
-      "keywords": [
-        "Cedar",
-        "Siva",
-        "local AI assistant",
-        "macOS AI app",
-        "on-device LLM",
-        "Apple Silicon AI",
-        "private AI assistant",
-        "local image video music generation",
-        "AI agent tools",
-        "Cedar CLI"
-      ],
       "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow", "river"],
       "featureKeys": [
         ["cedar.demo_chat_title", "cedar.demo_chat_body"],
         ["cedar.works_your_other_apps_for", "cedar.cedar_connects_to_laurel_and"],
         ["cedar.pick_a_model_download_in", "cedar.browse_popular_open_models_downloads"],
         ["cedar.runs_on_its_own_schedule", "cedar.give_it_a_prompt_and_a_time"],
-        ["cedar.on_device_models", "cedar.download_a_model_and_start"],
+        ["cedar.choose_model", "cedar.download_a_model_and_start"],
         ["cedar.gets_things_done", "cedar.organizes_files_looks_things_up"],
-        ["cedar.images_video_music", "cedar.generated_on_device_right_in"],
+        ["cedar.images_video_music", "cedar.create_in_chat"],
         ["cedar.projects", "cedar.conversations_and_files_kept_together"],
         ["cedar.quick_entry", "cedar.summon_quick_entry_anywhere"],
         ["cedar.long_conversations", "cedar.long_conversations_stay_fast_with"],
         ["cedar.cli_title", "cedar.cli_body"],
-        ["cedar.data_stays_on_the_device", "cedar.conversations_are_processed_on_device"]
-      ],
-      "requirementsKey": "cedar.apple_silicon_m1_or_later"
+        ["cedar.offline_chat", "cedar.offline_chat_body"]
+      ]
     },
     "robin": {
       "name": "Robin",
       "category": "ai",
-      "role": "Real-time voice desktop assistant",
+      "labelKey": "home.voice_assistant",
       "repo": "zhang-hongshen/Vox",
       "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Voice Desktop Assistant",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "Apple silicon",
-      "keywords": [
-        "Robin",
-        "real-time voice desktop assistant",
-        "macOS voice control",
-        "on-device voice AI",
-        "screen-aware AI assistant",
-        "Apple Silicon voice assistant"
-      ],
       "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow"],
       "featureKeys": [
         ["robin.dictate_anywhere", "robin.dictate_anywhere_body"],
         ["robin.desktop_actions", "robin.desktop_actions_body"],
         ["robin.screen_answers", "robin.screen_answers_body"],
         ["robin.voice_editing", "robin.voice_editing_body"]
-      ],
-      "requirementsKey": "robin.requirements"
+      ]
     },
     "feather": {
       "name": "Feather",
       "category": "ai",
-      "role": "Local dictation",
+      "labelKey": "home.dictation",
       "repo": "zhang-hongshen/Steno",
       "applicationCategory": "ProductivityApplication",
-      "applicationSubCategory": "Local Speech-to-Text Dictation",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "Apple silicon",
-      "keywords": [
-        "Feather",
-        "local dictation macOS",
-        "offline speech to text Mac",
-        "menu bar dictation",
-        "100 languages local transcription",
-        "voice editing"
-      ],
       "featureKeys": [
         ["feather.dictate_anywhere", "feather.dictate_anywhere_body"],
         ["feather.hundred_languages", "feather.hundred_languages_body"],
         ["feather.automatic_polish", "feather.automatic_polish_body"],
         ["feather.voice_editing", "feather.voice_editing_body"]
-      ],
-      "requirementsKey": "feather.requirements"
+      ]
     },
     "laurel": {
       "name": "Laurel",
       "category": "media",
-      "role": "Media library",
+      "labelKey": "home.media_library",
       "repo": "zhang-hongshen/Arthub",
       "applicationCategory": "MultimediaApplication",
-      "applicationSubCategory": "Media Library Manager",
-      "operatingSystem": "macOS 14 or later",
-      "processorRequirements": "Apple silicon (M1 or later) and Intel",
-      "keywords": [
-        "Laurel",
-        "macOS media library",
-        "local movie and TV show organizer",
-        "subtitle dialogue search",
-        "synced lyrics music player",
-        "SMB WebDAV media player"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["laurel.demo_movies_title", "laurel.demo_movies_body"],
@@ -169,31 +114,17 @@
         ["laurel.understands_real_world_file_names", "laurel.resolution_and_source_tags_are"],
         ["laurel.jump_to_the_scene", "laurel.search_dialogue_and_versions"],
         ["laurel.automatic", "laurel.new_and_changed_files_are"],
-        ["laurel.offline_friendly", "laurel.disconnect_a_drive_and_its"],
-        ["laurel.move_freely", "laurel.moves_and_renames_on_the"],
+        ["laurel.offline_friendly", "laurel.offline_folder_details"],
+        ["laurel.move_freely", "laurel.keep_file_matches"],
         ["laurel.non_destructive", "laurel.removing_a_folder_never_touches"]
-      ],
-      "requirementsKey": "laurel.apple_silicon_m1_or_later"
+      ]
     },
     "acorn": {
       "name": "Acorn",
       "category": "developer",
-      "role": "Redis client",
+      "labelKey": "home.redis_client",
       "repo": "zhang-hongshen/Keel",
       "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "Redis GUI Client",
-      "operatingSystem": "macOS 26 or later",
-      "keywords": [
-        "Acorn",
-        "native Redis client macOS",
-        "Redis GUI Mac",
-        "Valkey client",
-        "Dragonfly client",
-        "KeyDB client",
-        "Garnet client",
-        "Redis SSH tunnel",
-        "Redis memory analysis"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["acorn.demo_browse_title", "acorn.demo_browse_body"],
@@ -204,26 +135,14 @@
         ["acorn.preview_then_delete", "acorn.delete_by_pattern_shows_the"],
         ["acorn.transactional_edits", "acorn.changes_to_a_value_are"],
         ["acorn.large_values_handled", "acorn.strings_over_1_mb_load"]
-      ],
-      "requirementsKey": "acorn.requirements"
+      ]
     },
     "willow": {
       "name": "Willow",
       "category": "media",
-      "role": "Vocal pitch correction",
+      "labelKey": "home.vocal_pitch_correction",
       "repo": "zhang-hongshen/TuneStudio",
       "applicationCategory": "MultimediaApplication",
-      "applicationSubCategory": "Vocal Pitch Correction & Stem Separation",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "Apple silicon for stem separation",
-      "keywords": [
-        "Willow",
-        "vocal pitch correction macOS",
-        "Auto Tune Mac app",
-        "local stem separation",
-        "pitch curve editor",
-        "non-destructive vocal tuning"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["willow.open_any_recording", "willow.wav_mp3_and_m4a"],
@@ -243,26 +162,14 @@
         ["willow.tune", "willow.click_auto_tune_in_the"],
         ["willow.listen", "willow.press_space_to_play_not"],
         ["willow.export", "willow.save_the_result_as_a"]
-      ],
-      "requirementsKey": "willow.requirements"
+      ]
     },
     "hollow": {
       "name": "Hollow",
       "category": "developer",
-      "role": "Linux containers",
+      "labelKey": "home.linux_containers",
       "repo": "zhang-hongshen/Container",
       "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "Linux Container Manager",
-      "operatingSystem": "macOS 26 or later",
-      "processorRequirements": "Apple silicon",
-      "keywords": [
-        "Hollow",
-        "Linux containers on Mac",
-        "native macOS container app",
-        "Apple Silicon Linux containers",
-        "OCI image manager",
-        "lightweight container runtime GUI"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["hollow.demo_containers_title", "hollow.demo_containers_body"],
@@ -278,26 +185,14 @@
         ["hollow.pull", "hollow.type_an_image_name_like"],
         ["hollow.create", "hollow.ports_and_volumes_are_already"],
         ["hollow.run", "hollow.click_create_and_start_and"]
-      ],
-      "requirementsKey": "hollow.requirements"
+      ]
     },
     "amber": {
       "name": "Amber",
       "category": "productivity",
-      "role": "Notes and databases",
+      "labelKey": "home.notes_organization",
       "repo": "zhang-hongshen/Cellar",
       "applicationCategory": "ProductivityApplication",
-      "applicationSubCategory": "Local-First Notes & Databases",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "Apple silicon for local AI features",
-      "keywords": [
-        "Amber",
-        "local-first notes app macOS",
-        "offline Notion alternative Mac",
-        "block editor with databases",
-        "Obsidian vault import",
-        "private knowledge base"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["amber.pages_and_blocks", "amber.headings_lists_to_dos_code"],
@@ -307,31 +202,18 @@
         ["amber.import", "amber.bring_in_markdown_obsidian_vaults"],
         ["amber.export", "amber.pages_to_markdown_html_or"],
         ["amber.structure_when_you_need_it", "amber.turn_any_page_into_a"],
-        ["amber.stored_locally", "amber.every_page_and_row_is"],
+        ["amber.single_file", "amber.every_page_and_row_is"],
         ["amber.no_network", "amber.amber_never_connects_to_the"],
         ["amber.undo_everything", "amber.edits_deletes_and_whole_imports"],
         ["amber.yours_to_take", "amber.export_to_open_formats_whenever"]
-      ],
-      "requirementsKey": "amber.requirements"
+      ]
     },
     "hazel": {
       "name": "Hazel",
       "category": "developer",
-      "role": "Database client",
+      "labelKey": "home.database_client",
       "repo": "zhang-hongshen/Quaero",
       "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "SQL & Vector Database Client",
-      "operatingSystem": "macOS 15 or later",
-      "keywords": [
-        "Hazel",
-        "macOS SQL database client",
-        "PostgreSQL GUI Mac",
-        "MySQL client Mac",
-        "SQLite browser",
-        "Qdrant GUI",
-        "Milvus client",
-        "vector database client"
-      ],
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
         ["hazel.demo_sql_title", "hazel.demo_sql_body"],
@@ -341,25 +223,14 @@
         ["hazel.tls_when_you_want_it", "hazel.require_encryption_or_verify_the"],
         ["hazel.no_dependencies", "hazel.the_mysql_and_postgresql_protocols"],
         ["hazel.null_is_null", "hazel.sql_null_shows_as_a"]
-      ],
-      "requirementsKey": "hazel.requirements"
+      ]
     },
     "pebble": {
       "name": "Pebble",
       "category": "productivity",
-      "role": "Trackpad scale",
+      "labelKey": "home.trackpad_scale",
       "repo": "zhang-hongshen/Pinch",
       "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Force Touch Trackpad Scale",
-      "operatingSystem": "macOS 15 or later",
-      "processorRequirements": "MacBook with a Force Touch trackpad",
-      "keywords": [
-        "Pebble",
-        "MacBook Force Touch trackpad scale",
-        "weigh small objects on MacBook",
-        "macOS digital scale",
-        "trackpad weight scale"
-      ],
       "featureKeys": [
         ["pebble.lcd_readout", "pebble.slanted_seven_segment_digits_a"],
         ["pebble.tare", "pebble.zero_the_reading_with_whatever"],
@@ -375,25 +246,14 @@
         ["pebble.tare_it", "pebble.press_tare_so_your_finger"],
         ["pebble.add_the_object", "pebble.place_the_object_on_your"],
         ["pebble.read_the_weight", "pebble.when_the_reading_settles_the"]
-      ],
-      "requirementsKey": "pebble.requirements"
+      ]
     },
     "maple": {
       "name": "Maple",
       "category": "productivity",
-      "role": "Scrolling screenshots",
+      "labelKey": "home.scrolling_screenshots",
       "repo": "zhang-hongshen/Screenshot",
       "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Scrolling Screenshot & Markup Tool",
-      "operatingSystem": "macOS 26 or later",
-      "keywords": [
-        "Maple",
-        "macOS scrolling screenshot",
-        "capture long window Mac",
-        "in-place screenshot markup",
-        "screenshot OCR text extraction",
-        "floating pinned screenshots"
-      ],
       "featureKeys": [
         ["maple.capture", "maple.click_a_window_or_drag"],
         ["maple.markup_in_place", "maple.the_overlay_turns_into_an"],
@@ -403,30 +263,18 @@
         ["maple.combine", "maple.drag_several_screenshots_together_edges"],
         ["maple.memory_only", "maple.no_history_no_cloud_sync"],
         ["maple.any_direction", "maple.vertical_or_horizontal_one_scroll"],
-        ["maple.any_input", "maple.scroll_wheel_trackpad_dragging_the"],
+        ["maple.any_input", "maple.scroll_methods"],
         ["maple.auto_scroll", "maple.on_a_window_auto_scrolls"],
         ["maple.never_moves_the_pointer", "maple.you_stay_in_control_frames"]
-      ],
-      "requirementsKey": "maple.requirements"
+      ]
     },
     "river": {
       "name": "River",
       "connectedBy": ["cedar"],
       "category": "developer",
-      "role": "File transfer",
+      "labelKey": "home.file_transfer",
       "repo": "zhang-hongshen/Ferry",
       "applicationCategory": "DeveloperApplication",
-      "applicationSubCategory": "S3, SFTP & WebDAV File Transfer Client",
-      "operatingSystem": "macOS 15 or later",
-      "keywords": [
-        "River",
-        "macOS S3 client",
-        "SFTP client Mac",
-        "WebDAV file manager",
-        "MinIO GUI",
-        "Finder-like remote file browser",
-        "resumable server file transfer"
-      ],
       "featureKeys": [
         ["river.browse_like_finder", "river.tabs_list_icon_and_column"],
         ["river.resumable_transfers", "river.a_queue_with_retries_and"],
@@ -438,8 +286,7 @@
         ["river.s3", "river.aws_and_any_s3_compatible"],
         ["river.sftp", "river.password_or_ed25519_and_ecdsa"],
         ["river.webdav", "river.nextcloud_and_other_webdav_servers"]
-      ],
-      "requirementsKey": "river.requirements"
+      ]
     }
   }
 }

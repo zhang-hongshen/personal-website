@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 
 import finderIcon from "~/assets/macos/finder.png";
 import { locale, useLang, useText, type L } from "~/components/demo-text";
@@ -102,7 +102,7 @@ export function Desktop({ className, children }: { className?: string; /** The C
 /** Where a window has been moved (from its usual spot) and, once resized, its size. */
 type Place = { dx: number; dy: number; zoomed: boolean; width?: number; height?: number };
 type Found = { app?: AppKey; folder?: FolderId };
-type Dialog = { kind: "mac" } | { kind: "app"; app: AppKey };
+type Dialog = { kind: "demo" } | { kind: "app"; app: AppKey };
 
 function Session({ onRestart, children }: { onRestart: () => void; children: (api: DesktopApi) => ReactNode }) {
     const s = useText();
@@ -280,9 +280,9 @@ function menuBar({ s, active, name, front, order, opened, actions: a }: {
     const windows = (["cedar", ...opened] as AppKey[]).filter((app) => order.includes(app));
     const menus: Menu[] = [
         {
-            id: "apple", aria: "Apple", title: <AppleLogo className="size-[15px]" />,
+            id: "apple", aria: "System", title: <AppleLogo className="size-[15px]" />,
             items: [
-                { label: q("About This Mac", "关于本机", "關於這台 Mac"), onSelect: () => a.setDialog({ kind: "mac" }) },
+                { label: q("About This Demo", "关于演示", "關於示範"), onSelect: () => a.setDialog({ kind: "demo" }) },
                 "-",
                 { label: q("System Settings…", "系统设置…", "系統設定⋯"), disabled: true },
                 { label: q("App Store…", "App Store…", "App Store⋯"), disabled: true },
@@ -353,7 +353,7 @@ function menuBar({ s, active, name, front, order, opened, actions: a }: {
         {
             id: "help", aria: s(q("Help", "帮助", "輔助說明")), title: s(q("Help", "帮助", "輔助說明")),
             items: finder
-                ? [{ label: q("macOS Help", "macOS 帮助", "macOS 使用手冊"), disabled: true }]
+                ? [{ label: q("Help", "帮助", "使用手冊"), disabled: true }]
                 : [{ label: q(`${name} Website`, `${name} 网站`, `${name} 網站`), href: `/products/${active}/` }],
         },
     );
@@ -529,28 +529,13 @@ function FolderIcon({ className }: { className?: string }) {
 
 function AboutDialog({ dialog }: { dialog: Dialog }) {
     const s = useText();
-    const body = dialog.kind === "mac" ? (
+    const body = dialog.kind === "demo" ? (
         <>
-            <svg viewBox="0 0 120 76" aria-hidden className="mx-auto mt-2 w-28">
-                <rect x="14" y="2" width="92" height="60" rx="5" fill="#2b2b2e" />
-                <rect x="18" y="6" width="84" height="52" rx="2" fill="#f2b98a" />
-                <path d="M2 64h116l-4 8a6 6 0 0 1-5 3H11a6 6 0 0 1-5-3z" fill="#c9c9ce" />
-            </svg>
-            <p className="mt-3 text-[20px] font-bold">MacBook Pro</p>
-            <p className="text-[11px] opacity-60">{s(["14-inch, 2026", "14 英寸，2026 年", "14 吋，2026 年"])}</p>
-            <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-left text-[12px]">
-                {([
-                    [["Chip", "芯片", "晶片"], "Apple M5 Pro"],
-                    [["Memory", "内存", "記憶體"], "24 GB"],
-                    [["Startup disk", "启动磁盘", "啟動磁碟"], "Macintosh HD"],
-                    ["macOS", "27.1"],
-                ] as [L | string, string][]).map(([k, v]) => (
-                    <div key={s(k)} className="contents">
-                        <dt className="text-right opacity-60">{s(k)}</dt>
-                        <dd>{v}</dd>
-                    </div>
-                ))}
-            </dl>
+            <AppIcon app="cedar" className="mx-auto mt-2 size-20" />
+            <p className="mt-3 text-[20px] font-bold">Cedar</p>
+            <p className="mt-3 text-[12px] opacity-80">
+                {s(["Explore sample chats, try a connector or schedule a task. Changes only affect this demo.", "试试示例对话、连接应用或安排定时任务。更改仅在演示中生效。", "試試範例對話、連接 App 或安排排程任務。變更只會套用到這個示範。"])}
+            </p>
         </>
     ) : (
         <>
@@ -559,9 +544,9 @@ function AboutDialog({ dialog }: { dialog: Dialog }) {
             <p className="text-[11px] opacity-60">{s(["Version", "版本", "版本"])} {dialog.app === "cedar" ? "0.9.0" : dialog.app === "Finder" ? "27.1" : "1.0"}</p>
             <p className="mt-3 text-[12px] opacity-80">
                 {s(dialog.app === "cedar"
-                    ? ["A private AI assistant that runs entirely on your Mac.", "完全在你 Mac 上运行的私人 AI 助手。", "完全在你 Mac 上執行的私人 AI 助理。"]
+                    ? ["An AI assistant that works across apps.", "能跨应用协作的 AI 助手。", "能跨 App 協作的 AI 助理。"]
                     : dialog.app === "Finder"
-                        ? ["Browse the files and folders on your Mac.", "浏览 Mac 上的文件和文件夹。", "瀏覽 Mac 上的檔案和檔案夾。"]
+                        ? ["Browse the files and folders.", "浏览文件和文件夹。", "瀏覽檔案和檔案夾。"]
                         : CONNECTORS.find((c) => c.id === dialog.app)!.summary)}
             </p>
             {dialog.app !== "Finder" && (
@@ -572,7 +557,7 @@ function AboutDialog({ dialog }: { dialog: Dialog }) {
         </>
     );
     return (
-        <div role="dialog" aria-label={dialog.kind === "mac" ? s(["About This Mac", "关于本机", "關於這台 Mac"]) : s(appLabel(dialog.app))} className="absolute top-[22%] left-1/2 z-[65] w-[280px] -translate-x-1/2 rounded-[14px] border border-black/10 bg-[#f6f6f6]/95 px-5 pt-3 pb-5 text-center text-[13px] text-[#1d1d1f] shadow-[0_20px_60px_-10px_rgb(0_0_0/0.45)] backdrop-blur-xl motion-safe:animate-in motion-safe:fade-in motion-safe:zoom-in-95 dark:border-white/12 dark:bg-[#2b2b2b]/95 dark:text-[#f0f0f0]">
+        <div role="dialog" aria-label={dialog.kind === "demo" ? s(["About This Demo", "关于演示", "關於示範"]) : s(appLabel(dialog.app))} className="absolute top-[22%] left-1/2 z-[65] w-[280px] -translate-x-1/2 rounded-[14px] border border-black/10 bg-[#f6f6f6]/95 px-5 pt-3 pb-5 text-center text-[13px] text-[#1d1d1f] shadow-[0_20px_60px_-10px_rgb(0_0_0/0.45)] backdrop-blur-xl motion-safe:animate-in motion-safe:fade-in motion-safe:zoom-in-95 dark:border-white/12 dark:bg-[#2b2b2b]/95 dark:text-[#f0f0f0]">
             <div className="flex"><TrafficLights /></div>
             {body}
         </div>

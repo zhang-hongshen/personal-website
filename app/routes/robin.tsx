@@ -1,6 +1,4 @@
-import { useTranslation } from "react-i18next";
-
-import { DownloadButton, Hero, Points, ProductMeta, Section } from "~/components/sections";
+import { Hero, Points, ProductPage, Section } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
 
 export const handle: AccentHandle = { accent: getProduct("robin").accent };
@@ -13,19 +11,12 @@ const POINTS = [
 ];
 
 export default function Robin() {
-    const { t } = useTranslation();
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="robin" />
-            <Hero
-                id="robin"
-                tint="#4f46e5 18%"
-                action={<DownloadButton repo="zhang-hongshen/Vox" />}
-                note={t("robin.requirements")}
-            />
+        <ProductPage id="robin">
+            <Hero id="robin" tint="#4f46e5 18%" />
             <Section className="pt-8">
                 <Points points={POINTS} headingAs="h2" />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

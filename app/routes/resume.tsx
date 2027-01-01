@@ -5,7 +5,7 @@ import { Glyph } from "~/components/glyph";
 import { ProductIcon } from "~/components/product-icon";
 import { PageMeta } from "~/components/seo";
 import { Badge } from "~/components/ui/badge";
-import { AUTHOR, buildResumeJsonLd, SITE_NAME } from "~/lib/site";
+import { AUTHOR } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 // Lucide-style strokes.
@@ -151,20 +151,12 @@ export default function Resume() {
 
     return (
         <main id="main-content" tabIndex={-1} className="pt-14 pb-[72px] print:p-0">
-            <PageMeta
-                title={`${AUTHOR.name} — ${t("about.meta.title")}`}
-                description={t("about.meta.description")}
-                path="/resume/"
-                type="profile"
-                keywords={[AUTHOR.name, AUTHOR.alternateName, "Software Engineer", "Backend Engineer", "AI Agents", "macOS Developer", "Cedar", "ByteDance", "Amazon", "Nanyang Technological University"]}
-                imageAlt={`${SITE_NAME} — ${t("about.software_engineer_backend_ai_agents")}`}
-                jsonLd={buildResumeJsonLd()}
-            />
+            <PageMeta page="resume" />
             <div className="wrap">
                 <header className="mb-10 flex flex-wrap items-center gap-x-7 gap-y-6 border-b border-border pb-10 print:mb-5 print:pb-5">
                     <div className="min-w-0 flex-[1_1_320px]">
                         <h1 className="mb-4 text-[clamp(20px,2.6vw,24px)] leading-[1.6] font-semibold tracking-[-0.01em] text-foreground">
-                            {t("about.software_engineer_backend_ai_agents")}
+                            {AUTHOR.name}{sep}{t("about.software_engineer_backend_ai_agents")}
                         </h1>
                         <div className="flex flex-wrap gap-2">
                             <a className={chip} href="mailto:zhanghongshen716@gmail.com"><Mail />zhanghongshen716@gmail.com</a>

@@ -1,110 +1,65 @@
 import { useTranslation } from "react-i18next";
 
-import { absoluteUrl, markdownUrlFor, OG_IMAGE, SITE_NAME } from "~/lib/site";
+import { LANGUAGES, localizedPath } from "~/lib/languages";
+import { pageMetadata, SERIES, SITE_NAME, SITE_URL, type PageId } from "~/lib/site";
 
-type PageMetaProps = {
-    title: string;
-    description?: string;
-    path?: string;
-    type?: "website" | "profile";
-    keywords?: string[];
-    imageAlt?: string;
-    noIndex?: boolean;
-    jsonLd?: Record<string, unknown>;
-};
+export function PageMeta({ page }: { page: PageId | "404" }) {
+    const { t, i18n } = useTranslation();
+    if (page === "404") {
+        return (
+            <>
+                <title>{`${t("common.not_found.title")} · ${SITE_NAME}`}</title>
+                <meta name="robots" content="noindex, follow" />
+            </>
+        );
+    }
 
-const OG_LOCALES: Record<string, string> = {
-    en: "en_US",
-    "zh-CN": "zh_CN",
-    "zh-TW": "zh_TW",
-    ja: "ja_JP",
-    ko: "ko_KR",
-    de: "de_DE",
-    fr: "fr_FR",
-    es: "es_ES",
-    "pt-BR": "pt_BR",
-};
-
-function serializeJsonLd(data: Record<string, unknown>): string {
-    return JSON.stringify(data).replace(/</g, "\\u003c");
-}
-
-/**
- * Emits SEO, Open Graph, Twitter Card, canonical, Markdown alternate, and JSON-LD tags
- * into <head> (React 19 automatically hoists <title>, <meta>, and <link> elements).
- */
-export function PageMeta({
-    title,
-    description,
-    path,
-    type = "website",
-    keywords,
-    imageAlt,
-    noIndex = false,
-    jsonLd,
-}: PageMetaProps) {
-    const { i18n } = useTranslation();
-    const canonical = path ? absoluteUrl(path) : undefined;
-    const markdownAlternate = path && !noIndex ? markdownUrlFor(path) : undefined;
-    const ogLocale = OG_LOCALES[i18n.language] ?? "en_US";
-    const alternateOgLocales = Object.values(OG_LOCALES).filter((loc) => loc !== ogLocale);
-    const resolvedImageAlt = imageAlt ?? title;
-
+    const { path, title, description, canonical, markdown, image, imageWidth, imageHeight, jsonLd } =
+        pageMetadata(page, i18n.language, t);
+    const locale = LANGUAGES.find(({ code }) => code === i18n.language)!;
+    const profile = page === "resume";
     return (
         <>
             <title>{title}</title>
-            {description && <meta name="description" content={description} />}
-            {keywords && keywords.length > 0 && <meta name="keywords" content={keywords.join(", ")} />}
-            <meta
-                name="robots"
-                content={
-                    noIndex
-                        ? "noindex, follow"
-                        : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-                }
-            />
-            {canonical && !noIndex && <link rel="canonical" href={canonical} />}
-            {markdownAlternate && (
-                <link rel="alternate" type="text/markdown" title={`${title} (Markdown)`} href={markdownAlternate} />
-            )}
+            <meta name="description" content={description} />
+            <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+            <link rel="canonical" href={canonical} />
+            {LANGUAGES.map(({ code }) => (
+                <link key={code} rel="alternate" hrefLang={code} href={SITE_URL + localizedPath(path, code)} />
+            ))}
+            <link rel="alternate" hrefLang="x-default" href={SITE_URL + path} />
+            <link rel="alternate" type="text/markdown" title={`${title} (Markdown)`} href={markdown} />
 
-            {!noIndex && (
+            <meta property="og:type" content={profile ? "profile" : "website"} />
+            <meta property="og:site_name" content={SERIES} />
+            {profile && (
                 <>
-                    <meta property="og:type" content={type} />
-                    <meta property="og:site_name" content={SITE_NAME} />
-                    {type === "profile" && (
-                        <>
-                            <meta property="profile:first_name" content="Hongshen" />
-                            <meta property="profile:last_name" content="Zhang" />
-                            <meta property="profile:username" content="zhang-hongshen" />
-                        </>
-                    )}
-                    <meta property="og:title" content={title} />
-                    {description && <meta property="og:description" content={description} />}
-                    {canonical && <meta property="og:url" content={canonical} />}
-                    <meta property="og:locale" content={ogLocale} />
-                    {alternateOgLocales.map((loc) => (
-                        <meta key={loc} property="og:locale:alternate" content={loc} />
-                    ))}
-                    <meta property="og:image" content={OG_IMAGE.url} />
-                    <meta property="og:image:width" content={String(OG_IMAGE.width)} />
-                    <meta property="og:image:height" content={String(OG_IMAGE.height)} />
-                    <meta property="og:image:alt" content={resolvedImageAlt} />
-
-                    <meta name="twitter:card" content="summary_large_image" />
-                    <meta name="twitter:title" content={title} />
-                    {description && <meta name="twitter:description" content={description} />}
-                    <meta name="twitter:image" content={OG_IMAGE.url} />
-                    <meta name="twitter:image:alt" content={resolvedImageAlt} />
+                    <meta property="profile:first_name" content="Hongshen" />
+                    <meta property="profile:last_name" content="Zhang" />
+                    <meta property="profile:username" content="zhang-hongshen" />
                 </>
             )}
+            <meta property="og:title" content={title} />
+            <meta property="og:description" content={description} />
+            <meta property="og:url" content={canonical} />
+            <meta property="og:locale" content={locale.og} />
+            {LANGUAGES.filter((l) => l !== locale).map(({ og }) => (
+                <meta key={og} property="og:locale:alternate" content={og} />
+            ))}
+            <meta property="og:image" content={image} />
+            <meta property="og:image:type" content="image/png" />
+            <meta property="og:image:width" content={String(imageWidth)} />
+            <meta property="og:image:height" content={String(imageHeight)} />
+            <meta property="og:image:alt" content={title} />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:title" content={title} />
+            <meta name="twitter:description" content={description} />
+            <meta name="twitter:image" content={image} />
+            <meta name="twitter:image:alt" content={title} />
 
-            {jsonLd && (
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
-                />
-            )}
+            <script type="application/ld+json" dangerouslySetInnerHTML={{
+                __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+            }} />
         </>
     );
 }

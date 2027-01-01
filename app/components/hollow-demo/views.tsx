@@ -156,6 +156,6 @@ export const networkColumns = (containers: Container[], s: (l: L) => string) => 
 export const volumeColumns = (containers: Container[], s: (l: L) => string) => [
     { title: NAME, cell: (v: Volume) => <span className="flex items-center gap-1.5">{v.name}{containers.some((c) => c.mounts.some((m) => m.source === v.name)) && <span className={cn("rounded-full border px-1.5 text-[10px]", MAC.line)}>{s(["In Use", "使用中", "使用中"])}</span>}</span> },
     { title: ["Size", "大小", "大小"] as L, numeric: true, cell: (v: Volume) => bytes(v.size) },
-    { title: ["On Disk", "占用空间", "佔用空間"] as L, numeric: true, cell: (v: Volume) => bytes(v.used) },
+    { title: ["Space Used", "占用空间", "佔用空間"] as L, numeric: true, cell: (v: Volume) => bytes(v.used) },
     { title: CONTAINERS, numeric: true, cell: (v: Volume) => containers.filter((c) => c.mounts.some((m) => m.source === v.name)).length },
 ];

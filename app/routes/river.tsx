@@ -5,7 +5,7 @@ import { RiverDemo } from "~/components/river-demo";
 import { RiverModel } from "~/components/river-model";
 import { Glyph } from "~/components/glyph";
 import {
-    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    FeatureGrid, Hero, Points, ProductPage, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -31,21 +31,18 @@ const PROTOCOLS = [
 export default function River() {
     const { t } = useTranslation();
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="river" />
+        <ProductPage id="river">
             <Hero
                 id="river"
                 tint="#1f5fd6 18%"
                 visual={<RiverModel className="mb-2 max-w-[560px]" />}
-                action={<DownloadButton repo="zhang-hongshen/Ferry" />}
-                note={t("river.requirements")}
             >
                 <RiverDemo className="mt-16" />
                 <p className="mt-5 text-center text-[13px] text-faint">{t("river.demo_hint")}</p>
             </Hero>
 
             <Section>
-                <SectionTitle>{t("river.remote_files_feel_local")}</SectionTitle>
+                <SectionTitle>{t("river.all_servers")}</SectionTitle>
                 <SectionLead>{t("river.river_browses_buckets_and_servers")}</SectionLead>
                 <FeatureGrid features={FEATURES} />
             </Section>
@@ -59,6 +56,6 @@ export default function River() {
             <Section className="pt-6">
                 <Points points={PROTOCOLS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

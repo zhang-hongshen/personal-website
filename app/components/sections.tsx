@@ -1,12 +1,13 @@
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 
+import { Link } from "~/components/localized-link";
 import { PageMeta } from "~/components/seo";
 import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
-import { getProduct, PRODUCT_LABEL_KEYS } from "~/lib/products";
+import { getProduct } from "~/lib/products";
 import { useLatestRelease } from "~/lib/release";
-import { buildProductJsonLd, getProductSeo, SERIES, SITE_NAME } from "~/lib/site";
+import { getProductSeo, type ProductSeoId } from "~/lib/site";
 import { cn } from "~/lib/utils";
 import { Glyph } from "./glyph";
 import { ProductIcon } from "./product-icon";
@@ -34,25 +35,30 @@ export function SectionLead({ className, children }: { className?: string; child
     return <p className={cn("mb-11 max-w-[640px] text-[17px] text-muted-foreground", className)}>{children}</p>;
 }
 
-/** Page title, description, Open Graph, canonical, Markdown alternate, and JSON-LD for a product page. */
-export function ProductMeta({ id }: { id: string }) {
+export function ProductPage({ id, children }: { id: ProductSeoId; children: ReactNode }) {
     const { t } = useTranslation();
-    const seo = getProductSeo(id);
-    const roleKey = PRODUCT_LABEL_KEYS[id];
-    const name = t(`${id}.meta.title`);
-    const role = roleKey ? t(roleKey) : seo.role;
-    const title = `${name} — ${role} · ${SERIES} · ${SITE_NAME}`;
-    const description = t(`${id}.meta.description`);
-
+    const app = getProductSeo(id);
+    const related = [...(app.connectedTo ?? []), ...(app.connectedBy ?? [])];
     return (
-        <PageMeta
-            title={title}
-            description={description}
-            path={`/products/${id}/`}
-            keywords={seo.keywords}
-            imageAlt={`${name} — ${role}`}
-            jsonLd={buildProductJsonLd(id)}
-        />
+        <main id="main-content" tabIndex={-1} className="pb-12">
+            <PageMeta page={id} />
+            {children}
+            {related.length > 0 && (
+                <nav className="wrap text-center" aria-labelledby="related-apps">
+                    <h2 id="related-apps" className="mb-4 text-lg font-semibold">{t("home.better_together")}</h2>
+                    <ul className="flex flex-wrap justify-center gap-3">
+                        {related.map((other) => (
+                            <li key={other}>
+                                <Link to={`/products/${other}/`} className="inline-flex items-center gap-2 rounded-full border border-border bg-card py-1 pr-4 pl-2 text-sm font-medium text-foreground hover:border-border-strong hover:no-underline">
+                                    <ProductIcon id={other} width={32} height={32} loading="lazy" />
+                                    {getProductSeo(other).name}
+                                </Link>
+                            </li>
+                        ))}
+                    </ul>
+                </nav>
+            )}
+        </main>
     );
 }
 
@@ -68,16 +74,25 @@ const ClockIcon = () => (
     </Glyph>
 );
 
-export function DownloadButton({ repo }: { repo: string }) {
+export function ProductDownload({ id, className }: { id: ProductSeoId; className?: string }) {
     const { t } = useTranslation();
+    const { repo, name } = getProductSeo(id);
     const href = useLatestRelease(repo);
     return (
-        <Button asChild>
-            <a href={href}>
-                <DownloadIcon />
-                {t("cedar.download_for_macos")}
+        <div className={cn("flex flex-col items-center gap-3.5", className)}>
+            <Button asChild>
+                <a href={href}>
+                    <DownloadIcon />
+                    {t("common.download")}<span className="sr-only"> {name}</span>
+                </a>
+            </Button>
+            <a
+                className="text-[13px] text-muted-foreground underline-offset-4 hover:underline"
+                href={`https://github.com/${repo}#requirements`}
+            >
+                {t("common.requirements")}
             </a>
-        </Button>
+        </div>
     );
 }
 
@@ -92,15 +107,13 @@ export function ComingSoonButton({ label }: { label: string }) {
     );
 }
 
-/** Icon, name, tagline, call to action and requirements at the top of a product page. */
-export function Hero({ id, tint, visual, action, note, children }: {
-    id: string;
+/** Icon, name, tagline, call to action and compatibility link at the top of a product page. */
+export function Hero({ id, tint, visual, children }: {
+    id: ProductSeoId;
     /** Glow behind the hero, as "<color> <percent>". */
     tint: string;
     /** Shown above the name in place of the icon. */
     visual?: ReactNode;
-    action: ReactNode;
-    note: ReactNode;
     children?: ReactNode;
 }) {
     const { t } = useTranslation();
@@ -114,8 +127,7 @@ export function Hero({ id, tint, visual, action, note, children }: {
                 {visual ?? <ProductIcon id={id} className="mx-auto mb-5 size-40" width={160} height={160} fetchPriority="high" />}
                 <h1 className="text-[clamp(44px,8vw,76px)] font-extrabold tracking-[-0.04em]">{name}</h1>
                 <p className="mx-auto mt-4 mb-9 max-w-[680px] text-[clamp(18px,2.6vw,22px)] text-muted-foreground">{t(`${id}.tagline`)}</p>
-                <div className="flex flex-wrap items-center justify-center gap-3">{action}</div>
-                <p className="mx-auto mt-3.5 max-w-[520px] text-[13px] text-faint">{note}</p>
+                <ProductDownload id={id} />
                 {children}
             </div>
         </section>

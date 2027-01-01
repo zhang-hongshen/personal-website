@@ -1,5 +1,5 @@
-import i18n from "i18next";
-import { initReactI18next } from "react-i18next";
+import { createInstance } from "i18next";
+import { FALLBACK, type LANGUAGES } from "./languages";
 import de from "~/locales/de.json";
 import en from "~/locales/en.json";
 import es from "~/locales/es.json";
@@ -10,21 +10,6 @@ import ptBR from "~/locales/pt-BR.json";
 import zhCN from "~/locales/zh-CN.json";
 import zhTW from "~/locales/zh-TW.json";
 
-// Each language has one file, locales/<code>.json. To add a language, add the
-// file, import it above and add an entry here; `match` lists browser language
-// prefixes it serves.
-export const LANGUAGES = [
-    { code: "zh-CN", name: "简体中文", match: ["zh-cn", "zh-sg", "zh-hans", "zh"] },
-    { code: "zh-TW", name: "繁體中文", match: ["zh-tw", "zh-hk", "zh-mo", "zh-hant"] },
-    { code: "en", name: "English", match: ["en"] },
-    { code: "ja", name: "日本語", match: ["ja"] },
-    { code: "ko", name: "한국어", match: ["ko"] },
-    { code: "de", name: "Deutsch", match: ["de"] },
-    { code: "fr", name: "Français", match: ["fr"] },
-    { code: "es", name: "Español", match: ["es"] },
-    { code: "pt-BR", name: "Português", match: ["pt-br", "pt"] },
-];
-export const FALLBACK = "en";
 export const LANGUAGE_KEY = "selectedLanguage";
 
 // Self-contained so root.tsx can also inline it into <head> (via toString) and hide
@@ -44,28 +29,27 @@ export function detectLanguage(languages: typeof LANGUAGES, fallback: string, ke
     return fallback;
 }
 
-export function setLanguage(code: string) {
-    try { localStorage.setItem(LANGUAGE_KEY, code); } catch (e) { /* ignore */ }
-    return i18n.changeLanguage(code);
+const resources = {
+    en: { translation: en },
+    "zh-CN": { translation: zhCN },
+    "zh-TW": { translation: zhTW },
+    ja: { translation: ja },
+    ko: { translation: ko },
+    de: { translation: de },
+    fr: { translation: fr },
+    es: { translation: es },
+    "pt-BR": { translation: ptBR },
+};
+
+// A per-render instance keeps concurrent prerenders from changing each other's language.
+export function createI18n(language: string) {
+    const instance = createInstance();
+    instance.init({
+        resources,
+        lng: language,
+        fallbackLng: FALLBACK,
+        initAsync: false,
+        interpolation: { escapeValue: false, prefix: "{", suffix: "}" },
+    });
+    return instance;
 }
-
-// Pages are prerendered in English; root.tsx switches to the visitor's language after hydration.
-i18n.use(initReactI18next).init({
-    resources: {
-        en: { translation: en },
-        "zh-CN": { translation: zhCN },
-        "zh-TW": { translation: zhTW },
-        ja: { translation: ja },
-        ko: { translation: ko },
-        de: { translation: de },
-        fr: { translation: fr },
-        es: { translation: es },
-        "pt-BR": { translation: ptBR },
-    },
-    lng: FALLBACK,
-    fallbackLng: FALLBACK,
-    initAsync: false,
-    interpolation: { escapeValue: false, prefix: "{", suffix: "}" },
-});
-
-export default i18n;

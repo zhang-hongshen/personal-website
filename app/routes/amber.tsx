@@ -4,7 +4,7 @@ import { AmberDemo } from "~/components/amber-demo";
 import { AmberViewsPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import {
-    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    FeatureGrid, Hero, Points, ProductPage, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -21,7 +21,7 @@ const FEATURES: Feature[] = [
 ];
 
 const POINTS = [
-    { title: "amber.stored_locally", body: "amber.every_page_and_row_is" },
+    { title: "amber.single_file", body: "amber.every_page_and_row_is" },
     { title: "amber.no_network", body: "amber.amber_never_connects_to_the" },
     { title: "amber.undo_everything", body: "amber.edits_deletes_and_whole_imports" },
     { title: "amber.yours_to_take", body: "amber.export_to_open_formats_whenever" },
@@ -30,14 +30,8 @@ const POINTS = [
 export default function Amber() {
     const { t } = useTranslation();
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="amber" />
-            <Hero
-                id="amber"
-                tint="#ee9a3a 18%"
-                action={<DownloadButton repo="zhang-hongshen/Cellar" />}
-                note={t("amber.requirements")}
-            >
+        <ProductPage id="amber">
+            <Hero id="amber" tint="#ee9a3a 18%">
                 <AmberDemo className="mt-16" />
             </Hero>
 
@@ -52,10 +46,10 @@ export default function Amber() {
                 <AmberViewsPreview />
             </Section>
 
-            <Statement className="pb-8" eyebrow="amber.privacy" title="amber.local_first_by_design" />
+            <Statement className="pb-8" eyebrow="amber.privacy" title="amber.your_notes" />
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

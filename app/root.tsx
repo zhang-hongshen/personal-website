@@ -1,14 +1,16 @@
-import { useLayoutEffect, useRef } from "react";
-import { isRouteErrorResponse, Links, Meta, Outlet, Scripts, ScrollRestoration, useMatches } from "react-router";
-import { useTranslation } from "react-i18next";
+import { useLayoutEffect, useMemo, useState } from "react";
+import { isRouteErrorResponse, Links, Meta, Outlet, Scripts, ScrollRestoration, useLocation, useMatches, useParams } from "react-router";
+import { I18nextProvider } from "react-i18next";
 
 import "./app.css";
 import { Footer } from "~/components/footer";
 import { Navbar } from "~/components/navbar";
-import { detectLanguage, FALLBACK, LANGUAGE_KEY, LANGUAGES } from "~/lib/i18n";
+import { createI18n, detectLanguage, LANGUAGE_KEY } from "~/lib/i18n";
+import { FALLBACK, LANGUAGES, splitPath } from "~/lib/languages";
 import type { AccentHandle } from "~/lib/products";
 import { AUTHOR } from "~/lib/site";
 import { applyStoredTheme, THEME_KEY } from "~/lib/theme";
+import NotFound from "./routes/not-found";
 import type { Route } from "./+types/root";
 
 // Runs in <head> before the first paint: applies the stored theme, and hides the page
@@ -16,7 +18,7 @@ import type { Route } from "./+types/root";
 const headScript =
     `(${applyStoredTheme})(${JSON.stringify(THEME_KEY)});` +
     `(function(){var d=document.documentElement;` +
-    `if((${detectLanguage})(${JSON.stringify(LANGUAGES)},${JSON.stringify(FALLBACK)},${JSON.stringify(LANGUAGE_KEY)})!==${JSON.stringify(FALLBACK)}){` +
+    `if(d.lang==="${FALLBACK}"&&(${detectLanguage})(${JSON.stringify(LANGUAGES)},${JSON.stringify(FALLBACK)},${JSON.stringify(LANGUAGE_KEY)})!==${JSON.stringify(FALLBACK)}){` +
     `d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},1500)}})();`;
 
 export const links: Route.LinksFunction = () => [
@@ -32,7 +34,19 @@ export const links: Route.LinksFunction = () => [
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
-    const { t, i18n } = useTranslation();
+    const { locale } = splitPath(useLocation().pathname);
+    const [preferred, setPreferred] = useState<string>();
+    // Hydrate in the language of the actual document. All unknown URLs share one 404.html.
+    const language = !preferred && typeof document !== "undefined"
+        ? document.documentElement.lang
+        : locale?.code ?? preferred ?? FALLBACK;
+    const i18n = useMemo(() => createI18n(language), [language]);
+
+    // Explicit language URLs always win. Keep browser detection on the original unprefixed URLs.
+    useLayoutEffect(() => {
+        setPreferred(detectLanguage(LANGUAGES, FALLBACK, LANGUAGE_KEY));
+        document.documentElement.classList.remove("i18n-pending");
+    }, []);
     // The deepest route with an accent in its handle tints the whole page.
     const accent = useMatches()
         .map((m) => (m.handle as AccentHandle | undefined)?.accent)
@@ -53,12 +67,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <Links />
             </head>
             <body className="flex min-h-dvh flex-col print:block print:min-h-0">
-                <a href="#main-content" className="skip-link no-print">
-                    {t("common.nav.skip_to_content")}
-                </a>
-                <Navbar />
-                {children}
-                <Footer />
+                <I18nextProvider i18n={i18n}>
+                    <a href="#main-content" className="skip-link no-print">
+                        {i18n.t("common.nav.skip_to_content")}
+                    </a>
+                    <Navbar onLanguageChange={setPreferred} />
+                    {children}
+                    <Footer />
+                </I18nextProvider>
                 <ScrollRestoration />
                 <Scripts />
             </body>
@@ -67,20 +83,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-    const { i18n } = useTranslation();
-    const target = useRef<string | null>(null);
-    const rendered = i18n.language;
-
-    // Switch from the prerendered English to the visitor's language, then show the page
-    // once that language has rendered (layout effects, so nothing paints in between).
-    useLayoutEffect(() => {
-        target.current = detectLanguage(LANGUAGES, FALLBACK, LANGUAGE_KEY);
-        if (target.current !== i18n.language) i18n.changeLanguage(target.current);
-    }, [i18n]);
-    useLayoutEffect(() => {
-        if (target.current !== null && rendered === target.current) document.documentElement.classList.remove("i18n-pending");
-    }, [rendered]);
-
+    const { locale } = useParams();
+    if (locale && !splitPath(`/${locale}`).locale) return <NotFound />;
     return <Outlet />;
 }
 

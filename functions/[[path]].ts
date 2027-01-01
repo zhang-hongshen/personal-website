@@ -1,3 +1,6 @@
+import { FALLBACK, localizedPath, markdownPath, splitPath } from "../app/lib/languages.ts";
+import site from "../app/lib/site-data.json" with { type: "json" };
+
 // Cloudflare Pages Function for HTTP Markdown content negotiation (Accept: text/markdown).
 // Normal browser requests (Accept: text/html, ...) pass straight through to static HTML.
 // AI agents explicitly requesting text/markdown receive the pre-generated static .md mirror
@@ -6,6 +9,7 @@
 type PagesContext = {
     request: Request;
     env: {
+        SITE_URL?: string;
         ASSETS: {
             fetch: (input: Request | URL | string) => Promise<Response>;
         };
@@ -58,60 +62,60 @@ function prefersMarkdown(acceptHeader: string): boolean {
     return markdownQ > 0 && markdownQ >= htmlQ;
 }
 
-/** Map a canonical HTML page pathname to its pre-generated static Markdown path, or null for non-HTML assets. */
-function markdownPathFor(pathname: string): string | null {
-    if (pathname === "/" || pathname === "/index.html") return "/index.md";
-    const trimmed = pathname.replace(/\/+$/, "");
-    if (!trimmed) return "/index.md";
-    // Ignore paths targeting static files (images, scripts, styles, .md, .txt, .xml, etc.).
-    if (/\.[a-z0-9]+$/i.test(trimmed)) return null;
-    return `${trimmed}.md`;
-}
+const pages = ["/", "/resume/", ...Object.keys(site.products).map((id) => `/products/${id}/`)];
 
-export async function onRequest(context: PagesContext): Promise<Response> {
-    const { request, env, next } = context;
-    if (request.method !== "GET" && request.method !== "HEAD") {
-        return next();
-    }
+// Limit negotiation to published pages. Unknown URLs and assets keep their original status.
+export async function onRequest({ request, env, next }: PagesContext): Promise<Response> {
+    if (request.method !== "GET" && request.method !== "HEAD") return next();
 
     const url = new URL(request.url);
-    const legacy = /^\/products\/([a-z]+)(\.md|\/)?$/.exec(url.pathname);
+    const { locale, path } = splitPath(url.pathname);
+    const language = locale?.code ?? FALLBACK;
+    if (path === "/products" || path === "/products/") {
+        url.pathname = localizedPath("/", language);
+        return Response.redirect(url.toString(), 301);
+    }
+    const legacy = /^\/products\/([a-z]+)(\.md|\/)?$/.exec(path);
     if (legacy && Object.hasOwn(previousProducts, legacy[1])) {
-        url.pathname = `/products/${previousProducts[legacy[1]]}${legacy[2] === ".md" ? ".md" : "/"}`;
+        const target = `/products/${previousProducts[legacy[1]]}${legacy[2] === ".md" ? ".md" : "/"}`;
+        url.pathname = localizedPath(target, language);
         return Response.redirect(url.toString(), 301);
     }
 
-    const accept = request.headers.get("Accept") ?? "";
-    if (!prefersMarkdown(accept)) {
-        return next();
-    }
+    const direct = path.endsWith(".md");
+    const base = pages.find((p) => direct
+        ? path === markdownPath(p, FALLBACK)
+        : path === p || path === p.slice(0, -1) || path === `${p}index.html`);
+    if (!base) return next();
 
-    const mdPath = markdownPathFor(url.pathname);
-    if (!mdPath) {
-        return next();
-    }
+    const md = markdownPath(base, language);
+    const negotiate = !direct && prefersMarkdown(request.headers.get("Accept") ?? "");
+    const asset = negotiate ? await env.ASSETS.fetch(new URL(md, url.origin).toString()) : await next();
+    if (!asset.ok) return negotiate ? next() : asset;
 
-    const assetUrl = new URL(mdPath, url.origin);
-    const assetResponse = await env.ASSETS.fetch(assetUrl.toString());
-    if (!assetResponse.ok) {
-        return next();
-    }
-
-    const markdown = await assetResponse.text();
-    const estimatedTokens = Math.ceil(markdown.length / 4);
-    const canonicalPath = url.pathname === "/" ? "/" : `${url.pathname.replace(/\/+$/, "")}/`;
-    const canonicalUrl = `${url.origin}${canonicalPath}`;
-
-    const headers = new Headers();
-    headers.set("Content-Type", "text/markdown; charset=utf-8");
-    headers.set("Cache-Control", "public, max-age=3600");
-    headers.set("Vary", "Accept");
+    const headers = new Headers(asset.headers);
     headers.set("Content-Signal", CONTENT_SIGNAL);
-    headers.set("X-Markdown-Tokens", String(estimatedTokens));
-    headers.set("Link", `<${canonicalUrl}>; rel="canonical", </llms.txt>; rel="alternate"; type="text/plain"`);
+    headers.set("Content-Language", language);
+    if (!direct && !headers.get("Vary")?.toLowerCase().split(/,\s*/).includes("accept")) {
+        headers.append("Vary", "Accept");
+    }
+    const canonical = new URL(localizedPath(base, language), env.SITE_URL || site.defaultSiteUrl);
+    const link = direct || negotiate
+        ? `<${canonical}>; rel="canonical"`
+        : `<${md}>; rel="alternate"; type="text/markdown"`;
+    headers.append("Link", `${link}, </llms.txt>; rel="alternate"; type="text/plain"`);
 
-    return new Response(request.method === "HEAD" ? null : markdown, {
-        status: 200,
-        headers,
-    });
+    if (direct || negotiate) {
+        headers.set("Content-Type", "text/markdown; charset=utf-8");
+        headers.set("Cache-Control", "public, max-age=3600");
+    }
+    let body: BodyInit | null = asset.body;
+    if (negotiate) {
+        const markdown = await asset.text();
+        headers.set("X-Markdown-Tokens", String(Math.ceil(markdown.length / 4)));
+        headers.delete("Content-Encoding");
+        headers.delete("Content-Length");
+        body = markdown;
+    }
+    return new Response(request.method === "HEAD" ? null : body, { status: asset.status, headers });
 }

@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 
 import { useLang, useText, type L } from "~/components/demo-text";
 import { ProductIcon } from "~/components/product-icon";

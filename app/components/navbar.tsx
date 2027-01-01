@@ -1,5 +1,5 @@
 import { ChevronDown, Globe, Monitor, Moon, Sun } from "lucide-react";
-import { Link, NavLink, useLocation } from "react-router";
+import { useLocation, useNavigate } from "react-router";
 import { useTranslation } from "react-i18next";
 
 import { Button } from "~/components/ui/button";
@@ -13,7 +13,9 @@ import {
     DropdownMenuRadioItem,
     DropdownMenuTrigger,
 } from "~/components/ui/dropdown-menu";
-import { FALLBACK, LANGUAGES, setLanguage } from "~/lib/i18n";
+import { Link } from "~/components/localized-link";
+import { LANGUAGE_KEY } from "~/lib/i18n";
+import { FALLBACK, LANGUAGES, localizedPath, splitPath } from "~/lib/languages";
 import { PRODUCT_GROUPS } from "~/lib/products";
 import { useTheme } from "~/lib/theme";
 import { cn } from "~/lib/utils";
@@ -27,9 +29,16 @@ const controlButton =
 
 const THEME_ICONS = { system: Monitor, light: Sun, dark: Moon };
 
-export function Navbar() {
+export function Navbar({ onLanguageChange }: { onLanguageChange: (code: string) => void }) {
     const { t, i18n } = useTranslation();
-    const { pathname } = useLocation();
+    const location = useLocation();
+    const { path: pathname } = splitPath(location.pathname);
+    const navigate = useNavigate();
+    const setLanguage = (code: string) => {
+        try { localStorage.setItem(LANGUAGE_KEY, code); } catch { /* storage unavailable */ }
+        onLanguageChange(code);
+        navigate({ pathname: localizedPath(pathname, code), search: location.search, hash: location.hash }, { preventScrollReset: true });
+    };
     const { theme, next, cycle } = useTheme();
     const language = LANGUAGES.find((l) => l.code === i18n.language) ?? LANGUAGES.find((l) => l.code === FALLBACK) ?? LANGUAGES[0];
     const ThemeIcon = THEME_ICONS[theme];
@@ -42,9 +51,9 @@ export function Navbar() {
                     aria-label={t("common.nav.primary")}
                     className="liquid-glass pointer-events-auto flex items-center gap-0.5 rounded-full p-1"
                 >
-                    <NavLink to="/" end className={({ isActive }) => cn(tab, isActive && activeTab)}>
+                    <Link to="/" aria-current={pathname === "/" ? "page" : undefined} className={cn(tab, pathname === "/" && activeTab)}>
                         {t("common.nav.home")}
-                    </NavLink>
+                    </Link>
                     <DropdownMenu modal={false}>
                         <DropdownMenuTrigger className={cn(tab, "group", pathname.startsWith("/products/") && activeTab)}>
                             {t("common.nav.products")}

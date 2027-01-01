@@ -34,7 +34,7 @@ export const DEFAULT_MODEL = "Qwen3.5-2B-6bit";
 export const CONNECTORS: { id: string; name: string; summary: L; installed: boolean }[] = [
     { id: "laurel", name: "Laurel", summary: ["Browse and play the movies, TV shows, and music in your media library.", "浏览并播放媒体库里的电影、电视剧和音乐。", "瀏覽並播放媒體庫裡的電影、電視節目和音樂。"], installed: true },
     { id: "amber", name: "Amber", summary: ["Search the pages, databases, and notes in your knowledge base.", "搜索知识库里的页面、数据库和笔记。", "搜尋知識庫裡的頁面、資料庫和筆記。"], installed: true },
-    { id: "hollow", name: "Hollow", summary: ["Start, stop, and inspect the Linux containers on your Mac.", "启动、停止和查看 Mac 上的 Linux 容器。", "啟動、停止和檢查 Mac 上的 Linux 容器。"], installed: true },
+    { id: "hollow", name: "Hollow", summary: ["Start, stop, and inspect Linux containers.", "启动、停止和查看 Linux 容器。", "啟動、停止和檢查 Linux 容器。"], installed: true },
     { id: "acorn", name: "Acorn", summary: ["Browse and edit the keys in your Redis databases.", "浏览和编辑 Redis 数据库里的 Key。", "瀏覽和編輯 Redis 資料庫裡的 Key。"], installed: true },
     { id: "hazel", name: "Hazel", summary: ["Query your SQL and vector databases and read the results.", "查询 SQL 和向量数据库，并读取结果。", "查詢 SQL 和向量資料庫，並讀取結果。"], installed: true },
 ];
@@ -100,9 +100,9 @@ export const PRESET_TASKS: Task[] = [
         id: "redis-check", title: ["Redis Health Check", "Redis 健康检查", "Redis 健康檢查"],
         schedule: ["Every day at 09:00", "每天 09:00", "每天 09:00"],
         prompt: [
-            "Use Acorn to look at my local Redis server and tell me about any keys that grew a lot since yesterday.",
-            "用 Acorn 看看我本地的 Redis 服务器，告诉我从昨天到现在有哪些 Key 涨得很多。",
-            "用 Acorn 看看我本機的 Redis 伺服器，告訴我從昨天到現在有哪些 Key 成長很多。",
+            "Use Acorn to look at my Redis server and tell me about any keys that grew a lot since yesterday.",
+            "用 Acorn 看看我的 Redis 服务器，告诉我从昨天到现在有哪些 Key 涨得很多。",
+            "用 Acorn 看看我的 Redis 伺服器，告訴我從昨天到現在有哪些 Key 成長很多。",
         ],
         next: ["Next run Monday, 26 Oct at 09:00", "下次运行：10月26日 周一 09:00", "下次執行：10月26日 週一 09:00"], enabled: true,
     },

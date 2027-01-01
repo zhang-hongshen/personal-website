@@ -33,13 +33,15 @@
       "copyright": "Copyright © 2026 Hongshen Zhang. All rights reserved.",
       "contact": "お問い合わせ",
       "links": "フッター"
-    }
+    },
+    "download": "ダウンロード",
+    "requirements": "動作環境を確認"
   },
   "home": {
     "in_development": "開発中",
-    "aspen_label": "ローカルファイル変換",
+    "aspen_label": "ファイル変換",
     "raven_label": "LAN リモートデスクトップ",
-    "otter_label": "iPhone 用ペット日記",
+    "otter_label": "ペット日記",
     "made_for_every_day": "毎日のためのアプリ",
     "all_categories": "すべて",
     "filter_by_category": "カテゴリでアプリを絞り込む",
@@ -49,33 +51,28 @@
     "tell_cedar_what_you_need": "Cedarに頼むか、Robinに話しかけるだけ。Laurelで映画を再生したり、Acornでキーを探したり、Willowでボーカルを整えたり、コンテナを起動したり——ほかのアプリまで代わりに動かします。",
     "coming_soon": "近日公開",
     "meta": {
-      "title": "ローカル AI と開発者向けネイティブ macOS アプリ",
-      "description": "ローカルAI、リアルタイム音声デスクトップ操作、メディア、開発、日々の仕事のためのMacアプリ。"
+      "title": "創作・仕事・開発のためのアプリ",
+      "description": "Hongshen Zhang のアプリシリーズ Siva。音声入力、ノート整理、ボーカルの音程補正、データベース検索、AI による作業の自動化に。"
     },
-    "on_device_ai_assistant": "ローカルAIアシスタント",
     "media_library": "メディアライブラリ",
     "redis_client": "Redisクライアント",
     "vocal_pitch_correction": "ボーカルピッチ補正",
     "linux_containers": "Linuxコンテナ",
-    "notes_and_databases": "ノート＆データベース",
-    "database_client": "データベースクライアント",
+    "database_client": "SQL・ベクトルデータベースクライアント",
     "trackpad_scale": "トラックパッドはかり",
     "scrolling_screenshots": "スクロールスクリーンショット",
-    "file_transfer": "ファイル転送",
-    "local_dictation": "ローカル音声入力",
-    "voice_desktop_assistant": "リアルタイム音声デスクトップアシスタント"
+    "file_transfer": "S3・SFTP・WebDAV ファイル転送",
+    "ai_assistant": "AI アシスタント",
+    "dictation": "音声入力と音声編集",
+    "notes_organization": "ノートと情報整理",
+    "voice_assistant": "AI 音声アシスタント"
   },
   "cedar": {
-    "download_for_macos": "macOS版をダウンロード",
-    "apple_silicon_m1_or_later": "Appleシリコン（M1以降）· macOS 15以降",
     "capable_and_completely_private": "頼れる実力。しかも、完全にプライベート",
-    "models_run_on_device_no": "モデルはすべてローカルで動作。アカウントもサブスクリプションも不要です。",
-    "on_device_models": "ローカルモデル",
     "download_a_model_and_start": "モデルをダウンロードするだけ。設定は一切いりません。",
     "gets_things_done": "実務までこなす",
     "organizes_files_looks_things_up": "内蔵エージェントツールで、ファイル操作、ターミナルコマンド、連携アプリ、画面ワークフローまで自動化します。",
     "images_video_music": "画像・動画・音楽",
-    "generated_on_device_right_in": "画像、動画、音声をローカルで生成し、会話内のインライングリッドにそのまま表示します。",
     "projects": "プロジェクト",
     "conversations_and_files_kept_together": "会話、参照ファイル、永続メモリをプロジェクトごとにひとまとめに管理できます。",
     "quick_entry": "クイックエントリー",
@@ -86,14 +83,12 @@
     "long_conversations_stay_fast_with": "返答中でも次のメッセージをキューに追加でき、長い会話でも軽快なまま使用量も一目でわかります。",
     "cli_eyebrow": "ターミナル",
     "cli_title": "ターミナルでも、そのまま",
-    "cli_body": "Cedar CLI（mc）は、同じローカルモデル、スキル、コネクタをターミナルへ。ファイルパッチ適用、サンドボックス実行、音声入力に対応します。",
+    "cli_body": "Cedar CLI（mc）は、同じモデル、スキル、コネクタをターミナルへ。ファイルパッチ適用、サンドボックス実行、音声入力に対応します。",
     "cli_github": "GitHubでCedar CLIを見る",
     "model_store": "モデルストア",
     "pick_a_model_download_in": "選ぶだけ。ワンクリックでダウンロード",
     "browse_popular_open_models_downloads": "人気のオープンモデルを一覧から選べます。ダウンロードもストレージ管理もすべて自動です。",
     "privacy": "プライバシー",
-    "data_stays_on_the_device": "データは、あなたのMacの中だけ",
-    "conversations_are_processed_on_device": "会話はすべてローカルで処理されます。ネットワークを使うのは、モデルのダウンロードとWeb閲覧のときだけです。",
     "integrations": "アプリ連携",
     "works_your_other_apps_for": "ほかのアプリも、代わりに操作",
     "cedar_connects_to_laurel_and": "Cedar は Laurel、Amber、Hollow、Acorn、Hazel、River、Willow と連携します。映画の再生や、メモリ使用量の多い Redis キーの検索を頼めます。",
@@ -101,7 +96,7 @@
     "example_acorn": "「Acornで一番メモリを使っているキーはどれ？」",
     "meta": {
       "title": "Cedar",
-      "description": "会話、書類処理、画像・動画・音楽生成まで、すべてローカルで完結するプライベートAIアシスタント。"
+      "description": "Cedar は文書の要約、画像・動画・音楽の生成、連携アプリを使った作業の定期実行ができる AI アシスタントです。"
     },
     "example_willow": "「WillowでボーカルをナチュラルスタイルでAuto Tuneして」",
     "example_amber": "「この論文をAmberのリーディングリストに追加して」",
@@ -109,11 +104,15 @@
     "runs_on_its_own_schedule": "決めた時間に、自動で実行",
     "give_it_a_prompt_and_a_time": "プロンプトと時間を設定するだけ。毎日でも毎週でも、連携アプリを使って自動で実行します。今日のノートの要約も、金曜夜の映画選びも。",
     "demo_chat_title": "頼むだけで、アプリが動く",
-    "demo_chat_body": "返答はあなたのMac上のモデルが生成します。ツール呼び出しを開けば、どのアプリを使い、何が返ってきたのかを確認できます。",
-    "tagline": "ローカルAIの力を、あなたのアイデアへ。"
+    "demo_chat_body": "返信内のツール呼び出しを開くと、Cedar が使ったアプリと、それぞれの結果を確認できます。",
+    "tagline": "ひとつの会話で、いくつものアプリを連携。",
+    "no_subscription": "アカウント登録もサブスクリプションも不要です。",
+    "choose_model": "モデルを選択",
+    "create_in_chat": "会話の中で画像や動画、音楽を生成できます。",
+    "offline_chat": "オフラインでも会話",
+    "offline_chat_body": "モデルをダウンロードすれば、オフラインでも会話を続けられます。ウェブ検索には接続が必要です。"
   },
   "laurel": {
-    "apple_silicon_m1_or_later": "Appleシリコン（M1以降）およびIntel · macOS 14以降",
     "add_a_folder_laurel_does": "フォルダを追加するだけ。あとはLaurelにおまかせ",
     "recognition": "自動認識",
     "understands_real_world_file_names": "実際のファイル名をそのまま理解",
@@ -127,20 +126,20 @@
     "resolution_and_source_tags_are": "解像度やソースタグは自動で無視され、シーズンフォルダは「Season 01」「S01」「第一季」などに対応します。手動で修正したマッチも記憶されます。",
     "dialogue_search": "セリフ検索",
     "jump_to_the_scene": "セリフを検索して、そのシーンへ",
-    "search_dialogue_and_versions": "字幕内のセリフを検索すれば、その瞬間へ一発ジャンプ。映画やエピソードの複数バージョンも自動でまとめ、ローカルフォルダ、SMB、WebDAVから再生できます。",
+    "search_dialogue_and_versions": "字幕内のセリフを検索すれば、その瞬間へ一発ジャンプ。映画やエピソードの複数バージョンも自動でまとめ、フォルダ、SMB、WebDAVから再生できます。",
     "library": "ライブラリ",
     "always_in_sync": "いつでも最新の状態に",
     "automatic": "自動同期",
     "new_and_changed_files_are": "追加や変更されたファイルを自動で検出します。",
     "offline_friendly": "オフラインでも安心",
-    "disconnect_a_drive_and_its": "ドライブを取り外しても、作品情報はそのまま残ります。",
+    "offline_folder_details": "フォルダがオフラインでも作品情報を確認できます。",
     "move_freely": "自由に移動",
-    "moves_and_renames_on_the": "同じドライブ内での移動や名前変更でも、紐づけを維持します。",
+    "keep_file_matches": "同じフォルダ内でファイルを移動したり名前を変えたりしても、作品との紐づけはそのままです。",
     "non_destructive": "非破壊設計",
     "removing_a_folder_never_touches": "フォルダをライブラリから外しても、元のファイルには一切触れません。",
     "meta": {
       "title": "Laurel",
-      "description": "映画、ドラマ、音楽のフォルダを、アートワーク・キャスト・同期歌詞・字幕付きの美しいライブラリに変えるMacアプリ。"
+      "description": "Laurel は映画、ドラマ、音楽をまとめて整理できるメディアライブラリです。字幕からシーンを探したり、再生に合わせて歌詞を表示したりできます。"
     },
     "demo_movies_title": "すべての映画を、すぐ再生",
     "demo_movies_body": "ポスター、キャスト、評価を自動で取得。再生を押せば字幕も自動で読み込まれ、途中で止めても前回の続きから再開できます。",
@@ -148,12 +147,11 @@
     "demo_shows_body": "スペシャルを含めエピソードをシーズンごとに自動整理。どこまで観たかもエピソードごとに記憶します。",
     "demo_music_title": "歌に合わせて進む歌詞つき音楽再生",
     "demo_music_body": "曲、アルバム、アーティストから探し、アルバムを再生。歌詞を開けば、歌われているフレーズがリアルタイムにハイライトされます。",
-    "demo_library_body": "「メディア」ではフォルダ内の全ファイルとLaurelの認識結果を一覧できます。ファイルは元の場所のまま動きません。オフラインになったドライブの作品もライブラリに残ります。",
+    "demo_library_body": "「メディア」では、各ファイルに対応する映画、エピソード、曲を確認できます。元のファイルは移動しません。",
     "tagline": "記憶に残るひと言から、あのシーンへ。"
   },
   "acorn": {
     "coming_soon": "近日公開",
-    "requirements": "macOS 26以降",
     "connections": "接続",
     "tls_acl_and_ssh_tunnels": "TLS、ACL、SSHトンネルに対応",
     "connect_with_a_username_pick": "ACLユーザー名で接続し、データベース番号の選択やカラーラベル分けも可能。SSHトンネルはパスワードまたは秘密鍵で認証し、パスワードはキーチェーンに安全に保管します。",
@@ -169,7 +167,7 @@
     "strings_over_1_mb_load": "1 MBを超える文字列は先頭だけを読み込むため瞬時に開け、バイナリ値は読み取り専用として安全に表示します。",
     "meta": {
       "title": "Acorn",
-      "description": "Valkey、Dragonfly、KeyDB、Garnetにも対応する、高速で滑らかなネイティブRedisクライアント。"
+      "description": "Acorn はキーの閲覧、値の編集、メモリ使用量の分析ができる Redis クライアント。Valkey、Dragonfly、KeyDB、Garnet にも対応しています。"
     },
     "demo_browse_title": "キーをツリーで見やすく",
     "demo_browse_body": "コロン区切りでキーをフォルダ状に整理。型を問わず選択して値を編集でき、有効期限（TTL）もその場で設定できます。",
@@ -181,9 +179,8 @@
   },
   "willow": {
     "coming_soon": "近日公開",
-    "requirements": "macOS 15以降 · ステム分離にはAppleシリコンが必要",
     "one_click_or_every_note": "ワンクリックでも、一音ずつでも",
-    "made_for_beginners_with_room": "ローカルでステムを分離し、一音ずつ音程を整え、ミックス全体まで仕上げられます。",
+    "made_for_beginners_with_room": "ステムを分離し、一音ずつ音程を整え、ミックス全体まで仕上げられます。",
     "open_any_recording": "録音データをすぐ開く",
     "wav_mp3_and_m4a": "WAV、MP3、M4Aに対応。ファイルを開くか、ウィンドウにドロップするだけです。",
     "see_your_singing": "歌声を目で見て整える",
@@ -206,7 +203,7 @@
     "snaps_notes_flat_onto_pitch": "音程をフラットに吸着させ、定番のエレクトロニックサウンドに仕上げます。",
     "stems_eyebrow": "ステム＆サンプラー",
     "stems_title": "6つのトラックを、1つのプロジェクトに",
-    "stems_body": "録音をローカルで6つの独立したトラックに分離し、トラックごとのピッチ補正・ソロ・ミックスに対応。サンプラーワークスペースでアレンジを組み、すべてをひとつのプロジェクトファイルに保存できます。",
+    "stems_body": "録音を6つの独立したトラックに分離し、トラックごとのピッチ補正・ソロ・ミックスに対応。サンプラーワークスペースでアレンジを組み、すべてをひとつのプロジェクトファイルに保存できます。",
     "simple_by_default": "迷わないシンプルさ",
     "open_tune_listen_export": "開く、整える、聴く、書き出す",
     "open": "開く",
@@ -218,7 +215,7 @@
     "save_the_result_as_a": "仕上がりを新しいWAVまたはM4Aファイルとして保存します。",
     "meta": {
       "title": "Willow",
-      "description": "ワンクリックのAuto Tuneから一音ずつの手作業調整まで、歌声を思い通りのピッチに仕上げるMacアプリ。"
+      "description": "Willow はボーカルの音程を補正し、録音を6つのトラックに分離できます。ワンクリックで曲全体を調整することも、一音ずつ手直しすることもできます。"
     },
     "demo_hint": "試してみましょう：再生でテイクを聴き、Auto Tuneをオンにしたりスタイルを切り替えたり、音符を上下にドラッグしてもう一度再生。カーブにカーソルを合わせると各音程を確認できます。",
     "tagline": "声の個性そのままに、ぴったりのピッチへ。"
@@ -226,10 +223,9 @@
   "hollow": {
     "meta": {
       "title": "Hollow",
-      "description": "数秒で起動する軽快なMacアプリで、Linuxコンテナをネイティブに実行。"
+      "description": "Hollow は Linux コンテナ、イメージ、ネットワーク、ボリュームの管理ツールです。イメージの取得からポート設定、ログの確認、シェルの起動まで一か所で行えます。"
     },
     "coming_soon": "近日公開",
-    "requirements": "Appleシリコン搭載Mac · macOS 26以降",
     "choose_host_ports_or_leave": "ホストポートを指定するか、非公開のままにできます。",
     "set_cpu_cores_and_memory": "コンテナごとにCPUコア数とメモリを設定できます。",
     "running": "実行中",
@@ -247,26 +243,25 @@
     "ports": "ポート",
     "folders": "フォルダ",
     "resources": "リソース",
-    "pick_a_folder_read_only": "Mac上のフォルダを選択。必要に応じて読み取り専用にもできます。",
+    "pick_a_folder_read_only": "フォルダをマウントし、必要に応じて読み取り専用にできます。",
     "demo_containers_title": "コンテナの実行と管理",
-    "demo_containers_body": "コンテナの開始・一時停止・停止や、ローカルイメージからの作成に対応。コンテナを選べばリソース状況やログ、ファイル一覧の確認、シェルの起動まで行えます。",
+    "demo_containers_body": "コンテナの開始・一時停止・停止や、保存済みイメージからの作成に対応。コンテナを選べばリソース状況やログ、ファイル一覧の確認、シェルの起動まで行えます。",
     "demo_images_title": "イメージ名を入力してプル",
     "demo_images_body": "nginx:latestなどの名前を入力してプル。サイズ、レイヤー、公開ポートを確認でき、そのままコンテナを作成できます。",
     "demo_networks_title": "コンテナ間のネットワーク",
     "demo_networks_body": "ネットワークを作成してコンテナを参加させられます。モードやサブネット、接続中のコンテナ数をひと目で確認できます。",
     "demo_volumes_title": "コンテナを超えて残るボリューム",
     "demo_volumes_body": "ボリュームに保存したデータはコンテナを削除してもそのまま残ります。使用容量もすぐに把握できます。",
-    "tagline": "Linuxコンテナの居場所を、あなたのMacに。"
+    "tagline": "イメージから数クリックでコンテナを起動。"
   },
   "amber": {
     "meta": {
       "title": "Amber",
-      "description": "すべてをローカルに保存するノート＆データベースアプリ。インターネット不要で、アイデアを書き、整理し、つなげられます。"
+      "description": "Amber はノートやプロジェクトを整理するアプリ。ページをつなぎ、メモを表やボードにまとめ、書いた内容をまとめて検索できます。"
     },
     "coming_soon": "近日公開",
-    "requirements": "macOS 15以降 · ローカルAI機能にはAppleシリコンが必要",
     "everything_is_a_block": "すべてがブロック",
-    "write_notes_build_databases_and": "ローカルAIでノートを表に抽出し、文章を推敲し、スマートに集計できます。",
+    "write_notes_build_databases_and": "AIでノートを表に抽出し、文章を推敲し、スマートに集計できます。",
     "pages_and_blocks": "ページとブロック",
     "headings_lists_to_dos_code": "見出し、リスト、To-Do、数式、コード、画像、図表、マインドマップ。「/」と入力するだけで追加できます。",
     "databases": "データベース",
@@ -282,9 +277,7 @@
     "structure_when_you_need_it": "必要なときだけ、構造化",
     "turn_any_page_into_a": "どのページもデータベースに変換できます。すべての行もひとつのページなので、それぞれにノートを書き込めます。データベース同士をつなげば、集計も自動です。",
     "privacy": "プライバシー",
-    "local_first_by_design": "設計からローカルファースト",
-    "stored_locally": "ローカルに保存",
-    "every_page_and_row_is": "すべてのページ、行、ブロックは、あなた自身の単一ファイルとしてローカルに保存されます。",
+    "every_page_and_row_is": "ページも行もブロックも、ひとつのファイルに保存。バックアップも簡単です。",
     "no_network": "通信ゼロ",
     "amber_never_connects_to_the": "Amberはインターネットに一切接続しません。図表の描画も完全にオフラインです。",
     "undo_everything": "すべて元に戻せる",
@@ -292,15 +285,16 @@
     "yours_to_take": "いつでも持ち出せる",
     "export_to_open_formats_whenever": "好きなときにオープン形式へ書き出し可能。ロックインはありません。",
     "demo_hint": "試してみましょう：ページに入力し、「/」でブロックを選び、+で新しいページを追加。タスクボードのカードもドラッグできます。",
-    "tagline": "知識の書庫を、あなたのデバイスの中に。"
+    "tagline": "散らばったノートをつないで、プロジェクトの全体像を。",
+    "your_notes": "ノートはあなたのもの",
+    "single_file": "ひとつのファイル"
   },
   "hazel": {
     "meta": {
       "title": "Hazel",
-      "description": "MySQL、PostgreSQL、SQLite、Qdrant、Milvusに対応する高速なネイティブSQL＆ベクトルデータベースクライアント。"
+      "description": "Hazel は MySQL、PostgreSQL、SQLite、Qdrant、Milvus 対応のデータベースクライアントです。SQL の実行、行の編集、類似ベクトルの検索ができます。"
     },
     "coming_soon": "近日公開",
-    "requirements": "macOS 15以降",
     "sql_next_to_your_rows": "データのすぐ隣に、SQLを",
     "security": "セキュリティ",
     "careful_with_your_credentials": "認証情報を、丁寧に守る",
@@ -322,10 +316,9 @@
   "pebble": {
     "meta": {
       "title": "Pebble",
-      "description": "MacBookの感圧タッチトラックパッドで小さなものを計量できるアプリ。"
+      "description": "Pebble は感圧タッチトラックパッドで小物の重さを量れるアプリです。風袋引き、表示の固定、5つの単位の切り替えや個数の計算ができます。"
     },
     "coming_soon": "近日公開",
-    "requirements": "macOS 15以降 · 感圧タッチトラックパッド搭載のMacBook",
     "a_real_scale_on_your": "デスクの上の本物のはかり",
     "the_force_touch_trackpad_already": "感圧タッチトラックパッドは、押す力をすでに感知しています。Pebbleはその圧力を重さとして表示し、キッチンスケールそのままの操作キーを備えました。",
     "lcd_readout": "液晶ディスプレイ表示",
@@ -353,19 +346,18 @@
     "read_the_weight": "重さを読む",
     "when_the_reading_settles_the": "数値が安定すると「安定」が点灯し、トラックパッドが軽く1回振動します。",
     "demo_hint": "試してみましょう：トラックパッドをクリックして指を置き、デスクのアイテムを載せて、風袋引き・ホールド・クリップの計数・硬貨での校正を体験できます。",
-    "tagline": "MacBookのトラックパッドが、はかりになる。"
+    "tagline": "トラックパッドが、はかりになる。"
   },
   "maple": {
     "meta": {
       "title": "Maple",
-      "description": "スクロールウィンドウを1枚の画像に収め、その場でのマークアップ、テキスト抽出、フローティングピン留めまでこなすMacアプリ。"
+      "description": "Maple はスクロールするウィンドウ全体を1枚の画像に収めます。その場で注釈を加え、テキストを抽出し、画像を手前に固定できます。"
     },
-    "requirements": "macOS 26以降",
     "demo_hint": "スクロールキャプチャで1枚に収めたウィンドウ全体です。自分でスクロールするか、全体図をクリックして移動できます。",
     "everything_from_the_menu_bar": "すべてを、メニューバーから",
     "screenshot_lives_in_the_menu": "ウィンドウ全体をキャプチャし、隠したい情報はサッとなぞって保護できます。",
     "capture": "キャプチャ",
-    "click_a_window_or_drag": "ウィンドウをクリックするか、範囲をドラッグ。どのディスプレイでも、撮影前に選択範囲を移動・リサイズできます。",
+    "click_a_window_or_drag": "ウィンドウをクリックするか、ドラッグして範囲を選択。撮影前に選択範囲の位置や大きさを調整できます。",
     "markup_in_place": "その場でマークアップ",
     "the_overlay_turns_into_an": "範囲を選んだらそのまま編集。ペン、図形、テキスト、モザイクぼかし、背景を自動修復するテキスト消しゴムが使えます。",
     "scrolling_capture": "スクロールキャプチャ",
@@ -382,25 +374,24 @@
     "scroll_however_you_like": "好きな方法でスクロール",
     "any_direction": "あらゆる方向",
     "vertical_or_horizontal_one_scroll": "縦にも横にも。単一の領域でも複数の領域でも対応します。",
-    "any_input": "あらゆる入力",
-    "scroll_wheel_trackpad_dragging_the": "マウスホイール、トラックパッド、スクロールバーのドラッグ、キーボード操作のすべてに対応します。",
+    "any_input": "自分のペースで",
     "auto_scroll": "自動スクロール",
     "on_a_window_auto_scrolls": "ウィンドウ選択時に「自動」を押せば、Mapleが最後まで自動でスクロールします。",
     "never_moves_the_pointer": "ポインタは奪わない",
     "you_stay_in_control_frames": "Mapleはポインタを一切動かしません。あなたのスクロールを見守り、画面が落ち着いた瞬間にフレームをつなぎ合わせます。",
-    "tagline": "ひとスクロールで、全体像までそのまま。"
+    "tagline": "ひとスクロールで、全体像までそのまま。",
+    "scroll_methods": "いつもどおりにスクロール。スクロールバーのドラッグやショートカットも使えます。"
   },
   "river": {
     "meta": {
       "title": "River",
-      "description": "S3、SFTP、WebDAV接続をまたいでファイルを閲覧・転送できるMacアプリ。"
+      "description": "River は S3、SFTP、WebDAV に対応するファイル転送アプリです。サーバー間のコピーや中断した転送の再開、リモートファイルの編集ができます。"
     },
     "coming_soon": "近日公開",
-    "requirements": "macOS 15以降",
     "demo_hint": "試してみましょう：フォルダをダブルクリックしたり、ファイルをアップロードしたり、別の接続へドラッグしてコピーできます。",
     "model_label": "Riverのアプリアイコンに描かれたフェリーの3Dモデル",
-    "remote_files_feel_local": "リモートファイルを、ローカル感覚で",
-    "river_browses_buckets_and_servers": "Finderでローカルファイルを扱うように、リモートフォルダをそのまま閲覧できます。",
+    "all_servers": "すべてのサーバーを一か所に",
+    "river_browses_buckets_and_servers": "接続ごとにタブを開き、リモートフォルダを切り替えながら閲覧できます。",
     "browse_like_finder": "Finderと同じ操作感",
     "tabs_list_icon_and_column": "タブ、リスト・アイコン・カラム表示、その場でのフォルダ展開、戻る／進む、ファイル名クリックでのリネームに対応します。",
     "resumable_transfers": "レジューム対応の転送",
@@ -429,7 +420,7 @@
     "tagline": "サーバー間のファイル移動を、フォルダのように。"
   },
   "about": {
-    "software_engineer_backend_ai_agents": "ソフトウェアエンジニア · バックエンド、AIエージェント、ネイティブmacOSアプリ",
+    "software_engineer_backend_ai_agents": "ソフトウェアエンジニア · バックエンド、AI エージェント、アプリ開発",
     "work_experience": "職務経歴",
     "china_mobile": "チャイナモバイル（中国移動）",
     "bytedance": "ByteDance（バイトダンス）",
@@ -483,8 +474,8 @@
     "languages_certificates": "語学＆資格",
     "last_updated_19_sep_2026": "最終更新：2026年9月19日",
     "meta": {
-      "title": "ソフトウェアエンジニア・macOS 開発者",
-      "description": "Hongshen Zhang の経歴とプロフィール。分散バックエンド、AI エージェント、ネイティブ macOS アプリを専門とするソフトウェアエンジニア。南洋理工大学 機械学習修士、元 ByteDance・Amazon。"
+      "title": "ソフトウェアエンジニア・Siva 開発者",
+      "description": "Hongshen Zhang は Siva を開発したソフトウェアエンジニアです。分散システム、AI エージェント、アプリ開発を専門としています。"
     },
     "bullets": {
       "rednote": [
@@ -500,15 +491,15 @@
         "テスト精度 <span class=\"metric\">86%</span> を達成し、従来の機械学習ベースラインを上回る結果を記録。"
       ],
       "cedar": [
-        "<b>ReAct</b> ベースのエージェントオーケストレーションとツール呼び出し基盤を構築し、検索・ターミナル・Computer Useなどのローカルツールを自律実行。",
-        "Swift + MLX で <b>Stable Diffusion</b>、<b>LTX-Video</b>、<b>MusicGen</b> の推論パイプラインを実装し、オンデバイスでの画像・動画・音声生成を実現。",
-        "KVキャッシュとローリング要約によるコンテキスト管理を実装し、オンデバイス推論と長時間タスクの効率を向上。",
+        "<b>ReAct</b> ベースのエージェントオーケストレーションとツール呼び出し基盤を構築し、検索・ターミナル・Computer Useなどのツールを自律実行。",
+        "Swift + MLX で <b>Stable Diffusion</b>、<b>LTX-Video</b>、<b>MusicGen</b> の推論パイプラインを実装し、画像・動画・音声生成を実現。",
+        "KVキャッシュとローリング要約によるコンテキスト管理を実装し、推論と長時間タスクの効率を向上。",
         "複数形式のファイル解析とベクトル検索を備えた <b>Agentic RAG</b> パイプラインを構築。"
       ],
       "amazon": [
         "Python、Java、AWS を用いて高効率な <b>RAG</b> ワークフローを設計・実装し、大規模ドキュメント検索と高精度な回答生成を実現。",
-        "<b>React Native</b> で対話UIを構築し、Kindleなど入出力リソースに制約のある端末向けに最適化して滑らかで低遅延な操作感を実現。",
-        "ネットワーク通信とメモリ管理のコアネイティブモジュールを <b>C++</b> で開発し、省リソース環境でも高速かつ安定した動作を確保。"
+        "<b>React Native</b> で対話 UI を構築。入出力に制約があっても低遅延でスムーズに質問できるよう最適化。",
+        "ネットワーク通信とメモリ管理のコアモジュールを <b>C++</b> で開発し、省リソース環境でも高速かつ安定した動作を確保。"
       ],
       "bytedance": [
         "<span class=\"lead\">旧Larkシステムの廃止とデータ移行</span>旧Larkシステムの廃止に向けたデータ移行スクリプトを開発・検証。<span class=\"metric\">300社以上</span>・20テーブル・計 <span class=\"metric\">2,000万行</span>のデータを無障害で移行し、運用コストを <span class=\"metric\">30%</span> 削減。",
@@ -520,25 +511,23 @@
   "robin": {
     "meta": {
       "title": "Robin",
-      "description": "画面を見て、声に耳を傾けるローカルリアルタイムデスクトップAIアシスタント。作業中のその場で操作・回答・文章作成まで完結します。"
+      "description": "Robin は画面についての質問に答え、声の指示で選択した文章の編集やアプリの操作ができる音声アシスタントです。"
     },
-    "requirements": "Appleシリコン · macOS 15以降",
     "dictate_anywhere": "起動したらすぐに話せます",
-    "dictate_anywhere_body": "Robin は起動と同時に音声を聞き取ります。音声と画面の内容は Mac 内で処理されます。",
+    "dictate_anywhere_body": "Robin を開いたらすぐに話しかけられます。音声や画面の内容はクラウドに送信されません。",
     "desktop_actions": "カーソルを奪わずに操作",
     "desktop_actions_body": "作業中のその場でクリック、入力、アプリ切り替え、ショートカット実行まで代行。破壊的な操作の前には必ず確認します。",
     "screen_answers": "画面に映るものを、そのまま質問",
     "screen_answers_body": "目の前に開いている内容について尋ねれば、コンパクトなフローティングパネルにすぐ答えが返ってきます。",
     "voice_editing": "声でテキストを編集",
     "voice_editing_body": "文章を選択して変更内容を伝えてください。Robin は依頼したときだけ文章を書き換えます。",
-    "tagline": "画面を見て、声を聴き、デバイス上で操作・回答・執筆まで。"
+    "tagline": "質問も、文章の書き直しも、アプリの切り替えも、声ひとつで。"
   },
   "feather": {
     "meta": {
       "title": "Feather",
-      "description": "話した言葉をその場で自然な文章に整えて入力する、ローカル動作のメニューバー音声入力アプリ。"
+      "description": "Feather は100言語に対応する音声入力アプリ。どのアプリでも句読点を整え、言いよどみを取り除き、選択した文章を声で書き直せます。"
     },
-    "requirements": "Apple シリコン · macOS 15 以降",
     "demo_label": "音声波形が Feather に入り、文字起こしされた文章が流れ出ます。",
     "phrases": [
       "夕方に川辺で会いましょう。",
@@ -547,12 +536,12 @@
     ],
     "dictate_anywhere": "どこでも音声入力",
     "dictate_anywhere_body": "メニューバーまたはグローバルショートカットから、長押しまたはトグルで起動できます。",
-    "hundred_languages": "100言語をローカルで認識",
-    "hundred_languages_body": "話しながら Mac 上でリアルタイム文字起こし。音声はクラウドへ一切送信されません。",
+    "hundred_languages": "100言語に対応",
+    "hundred_languages_body": "話した言葉をその場で文字に。音声をクラウドに送る必要はありません。",
     "automatic_polish": "自動で文章を整える",
     "automatic_polish_body": "貼り付ける前に句読点やスペース、言いよどみや言い直しを自動で整えます。",
     "voice_editing": "声で編集・履歴も確認",
     "voice_editing_body": "選択したテキストを声の指示で書き換えたり、最近の録音を振り返ったりできます。",
-    "tagline": "話すだけで文章に。すべてデバイス上で完結。"
+    "tagline": "思いつくまま話せば、読みやすい文章に。"
   }
 }

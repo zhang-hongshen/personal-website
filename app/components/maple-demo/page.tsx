@@ -62,7 +62,7 @@ export const Doc = memo(function Doc() {
     return (
         <div className="overflow-hidden px-9 pt-7" style={{ height: DOC_H, width: WIN.w }}>
             <p className="text-[28px] font-bold tracking-tight">Maple</p>
-            <p className="mt-2 text-[14px]">{s(["A native macOS menu bar screenshot tool, built for scrolling capture.", "一款原生 SwiftUI 编写的 macOS 菜单栏截图工具，主打滚动截图。", "一款原生 SwiftUI 編寫的 macOS 選單列截圖工具，主打捲動截圖。"])}</p>
+            <p className="mt-2 text-[14px]">{s(["Capture and annotate an entire scrolling window from the menu bar.", "从菜单栏开始滚动截图，整扇窗口一张图就够。", "從選單列開始捲動截圖，整個視窗一張圖就夠。"])}</p>
 
             <div className="mt-5 flex h-[170px] items-end gap-3 rounded-xl bg-linear-to-br from-[#6aa8ff] to-[#3b3fd8] p-4">
                 <div className="h-full flex-1 rounded-lg bg-white/85 p-3 shadow-lg dark:bg-[#1e1e1e]/85"><Lines widths={[60, 90, 75, 85, 40]} /></div>
@@ -87,11 +87,11 @@ export const Doc = memo(function Doc() {
                 ))}
             </div>
 
-            <H2>{s(["Requirements", "系统要求", "系統需求"])}</H2>
+            <H2>{s(["Capture modes", "截图模式", "截圖模式"])}</H2>
             <table className={cn("w-full border text-[13px]", MAC.line)}>
                 <tbody>
-                    <tr className={cn("border-b", MAC.line)}><td className="px-3 py-2">{s(["Run", "运行", "執行"])}</td><td className="px-3 py-2">macOS 26+</td></tr>
-                    <tr><td className="px-3 py-2">{s(["Develop", "开发", "開發"])}</td><td className="px-3 py-2">Xcode 27+</td></tr>
+                    <tr className={cn("border-b", MAC.line)}><td className="px-3 py-2">{s(["Window", "窗口", "視窗"])}</td><td className="px-3 py-2">{s(["All scroll areas", "所有滚动区域", "所有捲動區域"])}</td></tr>
+                    <tr><td className="px-3 py-2">{s(["Region", "选区", "選取範圍"])}</td><td className="px-3 py-2">{s(["Selected area", "指定区域", "指定區域"])}</td></tr>
                 </tbody>
             </table>
             <div className="mt-4"><Lines widths={[95, 70]} /></div>

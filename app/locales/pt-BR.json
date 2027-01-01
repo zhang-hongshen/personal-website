@@ -33,13 +33,15 @@
       "copyright": "Copyright © 2026 Hongshen Zhang. Todos os direitos reservados.",
       "contact": "Contato",
       "links": "Rodapé"
-    }
+    },
+    "download": "Baixar",
+    "requirements": "Ver compatibilidade"
   },
   "home": {
     "in_development": "Em desenvolvimento",
-    "aspen_label": "Conversão local de arquivos",
+    "aspen_label": "Conversão de arquivos",
     "raven_label": "Área de trabalho remota em rede local",
-    "otter_label": "Diário de pets para iPhone",
+    "otter_label": "Diário de pets",
     "made_for_every_day": "Feitos para o dia a dia",
     "all_categories": "Todos",
     "filter_by_category": "Filtrar apps por categoria",
@@ -49,33 +51,28 @@
     "tell_cedar_what_you_need": "Peça ao Cedar ou fale com o Robin, e eles operam seus outros apps por você — reproduzindo um filme no Laurel, consultando chaves no Acorn, afinando um vocal no Willow ou iniciando um contêiner.",
     "coming_soon": "Em breve",
     "meta": {
-      "title": "Apps nativos de macOS para IA local e desenvolvedores",
-      "description": "Apps para Mac de IA local, controle do desktop por voz em tempo real, mídia, desenvolvimento e rotina diária."
+      "title": "Apps para criar, trabalhar e programar",
+      "description": "Conheça o Siva, a coleção de apps de Hongshen Zhang. Dite textos, organize notas, afine vocais, consulte bancos de dados e automatize tarefas com IA."
     },
-    "on_device_ai_assistant": "Assistente de IA local",
     "media_library": "Biblioteca de mídia",
     "redis_client": "Cliente Redis",
     "vocal_pitch_correction": "Correção de afinação vocal",
     "linux_containers": "Contêineres Linux",
-    "notes_and_databases": "Notas e bancos de dados",
-    "database_client": "Cliente de banco de dados",
+    "database_client": "Cliente de bancos SQL e vetoriais",
     "trackpad_scale": "Balança no trackpad",
     "scrolling_screenshots": "Capturas com rolagem",
-    "file_transfer": "Transferência de arquivos",
-    "local_dictation": "Ditado local",
-    "voice_desktop_assistant": "Assistente de voz em tempo real"
+    "file_transfer": "Transferência de arquivos S3, SFTP e WebDAV",
+    "ai_assistant": "Assistente de IA",
+    "dictation": "Ditado e edição por voz",
+    "notes_organization": "Notas e organização",
+    "voice_assistant": "Assistente de voz com IA"
   },
   "cedar": {
-    "download_for_macos": "Baixar para macOS",
-    "apple_silicon_m1_or_later": "Apple Silicon (M1 ou posterior) · macOS 15 ou posterior",
     "capable_and_completely_private": "Capaz. E totalmente privado",
-    "models_run_on_device_no": "Os modelos rodam localmente. Sem conta, sem assinatura.",
-    "on_device_models": "Modelos locais",
     "download_a_model_and_start": "Baixe um modelo e comece. Nada para configurar.",
     "gets_things_done": "Faz acontecer",
     "organizes_files_looks_things_up": "Automatiza arquivos, comandos de terminal, apps conectados e fluxos na tela com ferramentas de agente integradas.",
     "images_video_music": "Imagens, vídeo e música",
-    "generated_on_device_right_in": "Gere imagens, vídeos e áudios localmente em grades integradas, direto na conversa.",
     "projects": "Projetos",
     "conversations_and_files_kept_together": "Mantenha conversas, arquivos de referência e memória persistente reunidos em cada projeto.",
     "quick_entry": "Entrada Rápida",
@@ -86,14 +83,12 @@
     "long_conversations_stay_fast_with": "Enfileire novas mensagens no meio da resposta enquanto conversas longas seguem rápidas e o consumo continua visível.",
     "cli_eyebrow": "Terminal",
     "cli_title": "Também no seu terminal",
-    "cli_body": "A Cedar CLI (mc) leva os mesmos modelos locais, skills e conectores direto para o terminal, com edição de arquivos por patch, comandos em sandbox e entrada por voz.",
+    "cli_body": "A Cedar CLI (mc) leva os mesmos modelos, skills e conectores direto para o terminal, com edição de arquivos por patch, comandos em sandbox e entrada por voz.",
     "cli_github": "Ver Cedar CLI no GitHub",
     "model_store": "Loja de Modelos",
     "pick_a_model_download_in": "Escolha um modelo. Baixe com um clique",
     "browse_popular_open_models_downloads": "Explore modelos abertos populares. Downloads e armazenamento são gerenciados automaticamente.",
     "privacy": "Privacidade",
-    "data_stays_on_the_device": "Seus dados ficam no seu Mac",
-    "conversations_are_processed_on_device": "As conversas são processadas localmente. A rede só é usada para baixar modelos ou navegar na web.",
     "integrations": "Integrações",
     "works_your_other_apps_for": "Opera seus outros apps por você",
     "cedar_connects_to_laurel_and": "Cedar funciona com Laurel, Amber, Hollow, Acorn, Hazel, River e Willow. Peça para reproduzir um filme ou descobrir quais chaves do Redis usam mais memória.",
@@ -101,7 +96,7 @@
     "example_acorn": "“Quais chaves no Acorn usam mais memória?”",
     "meta": {
       "title": "Cedar",
-      "description": "Cedar é um assistente de IA privado que roda totalmente no seu Mac, para conversas, documentos e criação de imagens, vídeos e música."
+      "description": "O Cedar é um assistente de IA que resume documentos, cria imagens, vídeos e músicas e agenda tarefas nos seus apps."
     },
     "example_willow": "“Faça Auto Tune no meu vocal no Willow, estilo Natural”",
     "example_amber": "“Adicione este artigo à minha lista de Leitura no Amber”",
@@ -109,11 +104,15 @@
     "runs_on_its_own_schedule": "Roda no horário que você definir",
     "give_it_a_prompt_and_a_time": "Informe um prompt e um horário. Todos os dias ou toda semana, ele executa a tarefa com seus apps conectados — um resumo das notas de hoje ou um filme para sexta à noite.",
     "demo_chat_title": "Peça, e ele opera seus apps",
-    "demo_chat_body": "As respostas vêm do modelo rodando no seu Mac. Abra as chamadas de ferramenta de uma resposta para ver quais apps foram usados e o que cada um retornou.",
-    "tagline": "Coloque a IA local para trabalhar nas suas ideias."
+    "demo_chat_body": "Expanda as chamadas de ferramentas na resposta para ver quais apps o Cedar usou e o que cada um retornou.",
+    "tagline": "Use seus apps juntos em uma só conversa.",
+    "no_subscription": "Sem conta nem assinatura.",
+    "choose_model": "Escolha seu modelo",
+    "create_in_chat": "Crie imagens, vídeos e músicas na própria conversa.",
+    "offline_chat": "Converse offline",
+    "offline_chat_body": "Depois de baixar um modelo, você pode continuar a conversa offline. As pesquisas na web precisam de conexão."
   },
   "laurel": {
-    "apple_silicon_m1_or_later": "Apple Silicon (M1 ou posterior) e Intel · macOS 14 ou posterior",
     "add_a_folder_laurel_does": "Adicione uma pasta. O Laurel faz o resto",
     "recognition": "Reconhecimento",
     "understands_real_world_file_names": "Entende nomes de arquivos do mundo real",
@@ -127,15 +126,15 @@
     "resolution_and_source_tags_are": "Tags de resolução e fonte são ignoradas, e pastas de temporada podem se chamar Season 01, S01 ou 第一季. Qualquer correção manual fica salva.",
     "dialogue_search": "Busca por falas",
     "jump_to_the_scene": "Busque uma fala, vá direto à cena",
-    "search_dialogue_and_versions": "Pesquise falas dentro das legendas para ir direto ao momento exato. Agrupe várias versões de um filme ou episódio e reproduza de pastas locais, SMB ou WebDAV.",
+    "search_dialogue_and_versions": "Pesquise falas dentro das legendas para ir direto ao momento exato. Agrupe várias versões de um filme ou episódio e reproduza de pastas, SMB ou WebDAV.",
     "library": "Biblioteca",
     "always_in_sync": "Sempre sincronizada",
     "automatic": "Automática",
     "new_and_changed_files_are": "Arquivos novos ou alterados são detectados sozinhos.",
     "offline_friendly": "Pronta para offline",
-    "disconnect_a_drive_and_its": "Desconecte um disco e os detalhes continuam lá.",
+    "offline_folder_details": "Consulte os títulos mesmo quando a pasta estiver offline.",
     "move_freely": "Mova sem medo",
-    "moves_and_renames_on_the": "Arquivos movidos ou renomeados no mesmo disco mantêm a correspondência.",
+    "keep_file_matches": "Renomeie um arquivo ou mova-o dentro da mesma pasta sem perder a correspondência.",
     "non_destructive": "Não destrutivo",
     "removing_a_folder_never_touches": "Remover uma pasta nunca toca nos arquivos originais.",
     "meta": {
@@ -148,12 +147,11 @@
     "demo_shows_body": "Os episódios são agrupados por temporada, incluindo especiais, e cada um lembra onde você parou.",
     "demo_music_title": "Música com letras que acompanham",
     "demo_music_body": "Navegue por faixa, álbum ou artista, toque um álbum e abra Letras para ver cada verso se destacar no ritmo da música.",
-    "demo_library_body": "Mídia lista cada arquivo na pasta e como o Laurel o identificou. Os arquivos continuam onde estão, e mesmo que um disco fique offline, seus títulos permanecem na biblioteca.",
+    "demo_library_body": "Em Mídia, veja qual filme, episódio ou música o Laurel identificou em cada arquivo. Os arquivos ficam no lugar de origem.",
     "tagline": "Encontre a cena pela fala que você lembra."
   },
   "acorn": {
     "coming_soon": "Em breve",
-    "requirements": "macOS 26 ou posterior",
     "connections": "Conexões",
     "tls_acl_and_ssh_tunnels": "TLS, ACL e túneis SSH",
     "connect_with_a_username_pick": "Conecte com usuário ACL, escolha um banco de dados e identifique com uma cor. Túneis SSH autenticam por senha ou chave privada, com senhas protegidas nas Chaves do sistema.",
@@ -169,7 +167,7 @@
     "strings_over_1_mb_load": "Strings acima de 1 MB carregam só o início, para abrir até valores enormes na hora; valores binários ficam somente leitura.",
     "meta": {
       "title": "Acorn",
-      "description": "Acorn é um cliente Redis nativo, rápido e fluido, compatível com Valkey, Dragonfly, KeyDB e Garnet."
+      "description": "O Acorn é um cliente Redis para explorar chaves, editar valores e analisar o uso de memória. Também funciona com Valkey, Dragonfly, KeyDB e Garnet."
     },
     "demo_browse_title": "Chaves em árvore",
     "demo_browse_body": "As chaves são agrupadas em pastas pelos dois-pontos. Escolha uma para editar seu valor, qualquer que seja o tipo, e defina quando ela expira.",
@@ -181,9 +179,8 @@
   },
   "willow": {
     "coming_soon": "Em breve",
-    "requirements": "macOS 15 ou posterior · Apple Silicon para separação de faixas",
     "one_click_or_every_note": "Um clique, ou nota por nota",
-    "made_for_beginners_with_room": "Separe faixas localmente, afine notas individuais ou dê o acabamento final na mixagem.",
+    "made_for_beginners_with_room": "Separe faixas, afine notas individuais ou dê o acabamento final na mixagem.",
     "open_any_recording": "Abra qualquer gravação",
     "wav_mp3_and_m4a": "WAV, MP3 e M4A — abra um arquivo ou arraste para a janela.",
     "see_your_singing": "Veja sua voz na tela",
@@ -206,7 +203,7 @@
     "snaps_notes_flat_onto_pitch": "crava as notas no tom exato para aquele clássico efeito eletrônico.",
     "stems_eyebrow": "Stems e sampler",
     "stems_title": "Seis faixas, um só projeto",
-    "stems_body": "Separe gravações localmente em seis faixas independentes para afinar, solar e mixar cada uma. Monte arranjos no espaço de sampler e salve tudo em um arquivo de projeto.",
+    "stems_body": "Separe gravações em seis faixas independentes para afinar, solar e mixar cada uma. Monte arranjos no espaço de sampler e salve tudo em um arquivo de projeto.",
     "simple_by_default": "Simples por padrão",
     "open_tune_listen_export": "Abra, afine, ouça, exporte",
     "open": "Abrir",
@@ -226,10 +223,9 @@
   "hollow": {
     "meta": {
       "title": "Hollow",
-      "description": "O Hollow roda contêineres Linux nativamente no seu Mac, em um app leve que abre em segundos."
+      "description": "O Hollow gerencia contêineres Linux, imagens, redes e volumes. Baixe imagens, mapeie portas, consulte logs e abra um terminal em um só lugar."
     },
     "coming_soon": "Em breve",
-    "requirements": "macOS 26 ou posterior com Apple Silicon",
     "choose_host_ports_or_leave": "escolha as portas do host ou deixe sem publicar.",
     "set_cpu_cores_and_memory": "defina núcleos de CPU e memória para cada contêiner.",
     "running": "Em execução",
@@ -247,26 +243,25 @@
     "ports": "Portas",
     "folders": "Pastas",
     "resources": "Recursos",
-    "pick_a_folder_read_only": "escolha uma pasta do seu Mac, somente leitura se preferir.",
+    "pick_a_folder_read_only": "monte uma pasta, somente para leitura se preferir.",
     "demo_containers_title": "Execute e gerencie contêineres",
-    "demo_containers_body": "Inicie, pause e pare contêineres ou crie um a partir de uma imagem local. Selecione um para acompanhar estatísticas e logs, explorar seus arquivos ou abrir um shell.",
+    "demo_containers_body": "Inicie, pause e pare contêineres ou crie um a partir de uma imagem salva. Selecione um para acompanhar estatísticas e logs, explorar seus arquivos ou abrir um shell.",
     "demo_images_title": "Baixe uma imagem pelo nome",
     "demo_images_body": "Digite um nome como nginx:latest para fazer o pull. Cada imagem mostra seu tamanho, camadas e portas expostas, pronta para virar um contêiner.",
     "demo_networks_title": "Redes entre contêineres",
     "demo_networks_body": "Crie redes e conecte contêineres a elas. Cada rede tem seu modo e sub-rede próprios e mostra quantos contêineres estão conectados.",
     "demo_volumes_title": "Volumes que sobrevivem aos contêineres",
     "demo_volumes_body": "Guarde dados em um volume para que permaneçam mesmo se o contêiner for apagado. Veja quanto espaço cada um ocupa.",
-    "tagline": "Dê ao Linux um lar no seu Mac."
+    "tagline": "Da imagem ao contêiner em execução em poucos cliques."
   },
   "amber": {
     "meta": {
       "title": "Amber",
-      "description": "Amber é um app de notas e bancos de dados que mantém tudo local. Escreva, organize e conecte suas ideias sem precisar de internet."
+      "description": "O Amber é um app de notas para organizar projetos. Vincule páginas, transforme notas em tabelas ou quadros e pesquise em tudo o que escreveu."
     },
     "coming_soon": "Em breve",
-    "requirements": "macOS 15 ou posterior · Apple Silicon para recursos de IA local",
     "everything_is_a_block": "Tudo é um bloco",
-    "write_notes_build_databases_and": "Transforme notas em tabelas, aprimore textos e faça cálculos inteligentes com IA local.",
+    "write_notes_build_databases_and": "Transforme notas em tabelas, aprimore textos e faça cálculos inteligentes com IA.",
     "pages_and_blocks": "Páginas e blocos",
     "headings_lists_to_dos_code": "Títulos, listas, tarefas, fórmulas, código, imagens, diagramas e mapas mentais — digite “/” para inserir qualquer um.",
     "databases": "Bancos de dados",
@@ -282,9 +277,7 @@
     "structure_when_you_need_it": "Estrutura quando você precisar",
     "turn_any_page_into_a": "Transforme qualquer página em um banco de dados. Cada linha também é uma página e pode guardar suas próprias notas. Conecte bancos de dados e deixe os totais por conta do app.",
     "privacy": "Privacidade",
-    "local_first_by_design": "Local por princípio",
-    "stored_locally": "Armazenado localmente",
-    "every_page_and_row_is": "Cada página, linha e bloco fica salvo no seu Mac, em um único arquivo que pertence a você.",
+    "every_page_and_row_is": "Todas as páginas, linhas e blocos ficam em um arquivo só, fácil de copiar para backup.",
     "no_network": "Sem rede",
     "amber_never_connects_to_the": "O Amber nunca se conecta à internet. Até os diagramas são renderizados offline.",
     "undo_everything": "Desfaça tudo",
@@ -292,15 +285,16 @@
     "yours_to_take": "Livre para levar",
     "export_to_open_formats_whenever": "Exporte para formatos abertos quando quiser. Sem aprisionamento.",
     "demo_hint": "Experimente: digite em uma página, pressione “/” para ver os tipos de bloco, crie uma página com + ou arraste cartões no quadro de Tarefas.",
-    "tagline": "Construa a casa do seu conhecimento, direto no seu dispositivo."
+    "tagline": "Conecte suas notas para ter uma visão completa do projeto.",
+    "your_notes": "Suas notas, suas escolhas",
+    "single_file": "Um só arquivo"
   },
   "hazel": {
     "meta": {
       "title": "Hazel",
-      "description": "Hazel é um cliente nativo e rápido para bancos de dados SQL e vetoriais: MySQL, PostgreSQL, SQLite, Qdrant e Milvus."
+      "description": "O Hazel é um cliente de bancos de dados para MySQL, PostgreSQL, SQLite, Qdrant e Milvus. Execute SQL, edite linhas e busque vetores semelhantes."
     },
     "coming_soon": "Em breve",
-    "requirements": "macOS 15 ou posterior",
     "sql_next_to_your_rows": "SQL ao lado das suas linhas",
     "security": "Segurança",
     "careful_with_your_credentials": "Cuidado com suas credenciais",
@@ -322,10 +316,9 @@
   "pebble": {
     "meta": {
       "title": "Pebble",
-      "description": "Pese objetos pequenos no trackpad Force Touch do seu MacBook com o Pebble."
+      "description": "O Pebble transforma o trackpad Force Touch em uma balança para objetos pequenos. Desconte a tara, congele a leitura, alterne entre cinco unidades ou conte peças pelo peso."
     },
     "coming_soon": "Em breve",
-    "requirements": "macOS 15 ou posterior · MacBook com trackpad Force Touch",
     "a_real_scale_on_your": "Uma balança de verdade na sua mesa",
     "the_force_touch_trackpad_already": "O trackpad Force Touch já sente a intensidade do seu toque. O Pebble lê essa pressão e exibe como peso, com as teclas de uma balança de cozinha.",
     "lcd_readout": "Visor LCD",
@@ -353,19 +346,18 @@
     "read_the_weight": "Leia o peso",
     "when_the_reading_settles_the": "Quando a leitura estabilizar, Stable acende e o trackpad dá um leve toque tátil.",
     "demo_hint": "Experimente: clique no trackpad para apoiar um dedo, coloque itens da mesa sobre ele e use tara, retenção, contagem de clipes ou calibração com a moeda.",
-    "tagline": "O trackpad do seu MacBook agora é uma balança."
+    "tagline": "Seu trackpad vira uma balança."
   },
   "maple": {
     "meta": {
       "title": "Maple",
       "description": "O Maple captura janelas com rolagem em uma única imagem, com anotações no local, extração de texto e alfinetes flutuantes."
     },
-    "requirements": "macOS 26 ou posterior",
     "demo_hint": "Uma janela inteira em uma só imagem, feita com captura por rolagem. Role você mesmo ou clique na visão geral para ir direto a um trecho.",
     "everything_from_the_menu_bar": "Tudo direto da barra de menus",
     "screenshot_lives_in_the_menu": "Capture a janela inteira e cubra detalhes que você prefere manter privados.",
     "capture": "Captura",
-    "click_a_window_or_drag": "Clique em uma janela ou arraste para selecionar uma área. Mova ou redimensione a seleção antes de capturar, em qualquer tela.",
+    "click_a_window_or_drag": "Clique em uma janela ou arraste para selecionar uma área. Mova ou redimensione a seleção antes de capturar.",
     "markup_in_place": "Marcação no local",
     "the_overlay_turns_into_an": "Assim que escolher uma área, anote ali mesmo: caneta, formas, texto, mosaico de desfoque e borracha instantânea de texto com preenchimento de fundo.",
     "scrolling_capture": "Captura com rolagem",
@@ -382,13 +374,13 @@
     "scroll_however_you_like": "Role do jeito que preferir",
     "any_direction": "Qualquer direção",
     "vertical_or_horizontal_one_scroll": "Vertical ou horizontal, em uma ou várias áreas roláveis.",
-    "any_input": "Qualquer comando",
-    "scroll_wheel_trackpad_dragging_the": "Roda do mouse, trackpad, arrastar a barra de rolagem ou teclado — tudo funciona.",
+    "any_input": "No seu ritmo",
     "auto_scroll": "Automático",
     "on_a_window_auto_scrolls": "Em uma janela, clique em Auto e o Maple rola até o fim para você.",
     "never_moves_the_pointer": "Sem mexer no cursor",
     "you_stay_in_control_frames": "O Maple nunca move o ponteiro. Ele acompanha sua rolagem e une os quadros conforme se estabilizam.",
-    "tagline": "Capture a história inteira em uma rolagem."
+    "tagline": "Capture a história inteira em uma rolagem.",
+    "scroll_methods": "Role como de costume, arraste a barra de rolagem ou use atalhos."
   },
   "river": {
     "meta": {
@@ -396,11 +388,10 @@
       "description": "O River permite navegar e transferir arquivos entre conexões S3, SFTP e WebDAV."
     },
     "coming_soon": "Em breve",
-    "requirements": "macOS 15 ou posterior",
     "demo_hint": "Experimente: dê um clique duplo em uma pasta, envie um arquivo ou arraste um para outra conexão para copiá-lo lá.",
     "model_label": "Modelo 3D da balsa do ícone do app River",
-    "remote_files_feel_local": "Arquivos remotos com cara de locais",
-    "river_browses_buckets_and_servers": "Navegue por pastas remotas do mesmo jeito que navega por arquivos locais no Finder.",
+    "all_servers": "Todos os seus servidores em um só lugar",
+    "river_browses_buckets_and_servers": "Abra cada conexão em uma aba e alterne entre as pastas remotas.",
     "browse_like_finder": "Navegue como no Finder",
     "tabs_list_icon_and_column": "Abas, visualizações em lista, ícones e colunas, pastas expansíveis no lugar, voltar e avançar, e renomeação clicando no nome.",
     "resumable_transfers": "Transferências retomáveis",
@@ -429,7 +420,7 @@
     "tagline": "Mova arquivos entre servidores como se fossem pastas."
   },
   "about": {
-    "software_engineer_backend_ai_agents": "Engenheiro de Software · Backend, Agentes de IA e apps nativos para macOS",
+    "software_engineer_backend_ai_agents": "Engenheiro de software · Backend, agentes de IA e aplicativos",
     "work_experience": "Experiência Profissional",
     "china_mobile": "China Mobile",
     "bytedance": "ByteDance",
@@ -483,8 +474,8 @@
     "languages_certificates": "Idiomas e Certificados",
     "last_updated_19_sep_2026": "Última atualização: 19 set 2026",
     "meta": {
-      "title": "Engenheiro de software e desenvolvedor macOS",
-      "description": "Currículo e perfil de Hongshen Zhang — engenheiro de software especializado em backend distribuído, agentes de IA e apps nativos para macOS. M.Sc. em Machine Learning (NTU), ex-ByteDance e Amazon."
+      "title": "Engenheiro de software e criador do Siva",
+      "description": "Hongshen Zhang é engenheiro de software e criador do Siva. Trabalha com sistemas distribuídos, agentes de IA e desenvolvimento de aplicativos."
     },
     "bullets": {
       "rednote": [
@@ -500,15 +491,15 @@
         "Alcancei <span class=\"metric\">86%</span> de acurácia em teste, superando baselines tradicionais de ML."
       ],
       "cedar": [
-        "Construí um sistema de orquestração de agentes e chamada de ferramentas baseado em <b>ReAct</b>, que utiliza de forma autônoma ferramentas locais como busca, terminal e Computer Use.",
-        "Implementei pipelines de inferência para <b>Stable Diffusion</b>, <b>LTX-Video</b> e <b>MusicGen</b> em Swift + MLX para geração de imagens, vídeos e áudio no dispositivo.",
-        "Implementei cache KV e sumarização contínua para gerenciamento de contexto, melhorando a inferência local e tarefas de longa duração.",
+        "Construí um sistema de orquestração de agentes e chamada de ferramentas baseado em <b>ReAct</b>, que utiliza de forma autônoma ferramentas como busca, terminal e Computer Use.",
+        "Implementei pipelines de inferência para <b>Stable Diffusion</b>, <b>LTX-Video</b> e <b>MusicGen</b> em Swift + MLX para geração de imagens, vídeos e áudio.",
+        "Implementei cache KV e sumarização contínua para gerenciamento de contexto, melhorando a inferência e tarefas de longa duração.",
         "Criei um pipeline de <b>Agentic RAG</b> com parsing de arquivos multiformato e recuperação vetorial."
       ],
       "amazon": [
         "Projetei e implementei um fluxo eficiente de <b>RAG</b> com Python, Java e AWS para recuperação de documentos em larga escala e respostas inteligentes.",
-        "Desenvolvi uma interface conversacional em <b>React Native</b>, otimizada para dispositivos com entrada e saída limitadas, como o Kindle, com interação fluida e baixa latência.",
-        "Desenvolvi módulos nativos centrais em <b>C++</b> para rede e gerenciamento de memória, mantendo o app rápido e estável em dispositivos com recursos limitados."
+        "Criei uma interface de conversa em <b>React Native</b> com baixa latência mesmo com restrições de entrada e saída.",
+        "Desenvolvi módulos em <b>C++</b> para redes e gerenciamento de memória, garantindo estabilidade e rapidez com recursos limitados."
       ],
       "bytedance": [
         "<span class=\"lead\">Desativação do sistema legado do Lark e migração de dados</span>Desenvolvi e testei scripts de migração de dados para desativar o sistema legado do Lark. Migrei dados de <span class=\"metric\">300+ empresas</span> em 20 tabelas e <span class=\"metric\">20 milhões de linhas</span> sem incidentes, reduzindo os custos de manutenção em <span class=\"metric\">30%</span>.",
@@ -520,25 +511,23 @@
   "robin": {
     "meta": {
       "title": "Robin",
-      "description": "Um assistente de IA local em tempo real para desktop que vê sua tela e ouve sua voz para agir, responder e escrever onde você já trabalha."
+      "description": "O Robin responde a perguntas sobre o que aparece na tela, edita o texto selecionado e controla apps por voz."
     },
-    "requirements": "Apple Silicon · macOS 15 ou posterior",
     "dictate_anywhere": "Pronto ao abrir o app",
-    "dictate_anywhere_body": "Robin começa a ouvir quando você abre o app. O áudio e o conteúdo da tela ficam no Mac.",
+    "dictate_anywhere_body": "Abra o Robin e comece a falar. Sua voz e o conteúdo da tela não são enviados para a nuvem.",
     "desktop_actions": "Aja sem perder o cursor",
     "desktop_actions_body": "Clique, digite, alterne entre apps e dispare atalhos direto onde você está trabalhando, com confirmação antes de ações destrutivas.",
     "screen_answers": "Pergunte sobre o que está na tela",
     "screen_answers_body": "Tire dúvidas sobre o que estiver aberto à sua frente e receba respostas imediatas em um painel flutuante compacto.",
     "voice_editing": "Edite por voz",
     "voice_editing_body": "Selecione um texto e diga o que deseja mudar. Robin só reescreve quando você pede.",
-    "tagline": "Vê sua tela, ouve sua voz — age, responde e escreve no seu Mac."
+    "tagline": "Faça uma pergunta, edite uma frase ou troque de app por voz."
   },
   "feather": {
     "meta": {
       "title": "Feather",
-      "description": "Ditado local na barra de menus que transforma pensamentos falados em texto bem escrito direto onde você trabalha."
+      "description": "O Feather transcreve sua fala em 100 idiomas. Dite em qualquer app, ajuste a pontuação, remova vícios de linguagem e revise o texto por voz."
     },
-    "requirements": "Apple Silicon · macOS 15 ou posterior",
     "demo_label": "Uma onda sonora entra no Feather e as palavras transcritas fluem para fora.",
     "phrases": [
       "Me encontre perto do rio.",
@@ -547,12 +536,12 @@
     ],
     "dictate_anywhere": "Dite em qualquer lugar",
     "dictate_anywhere_body": "Acione pela barra de menus ou por um atalho global, nos modos segurar para falar ou alternar.",
-    "hundred_languages": "100 idiomas localmente",
-    "hundred_languages_body": "Transcreve sua fala em tempo real direto no Mac, sem enviar nenhum áudio para a nuvem.",
+    "hundred_languages": "100 idiomas",
+    "hundred_languages_body": "O texto aparece enquanto você fala, sem enviar o áudio para a nuvem.",
     "automatic_polish": "Polimento automático",
     "automatic_polish_body": "Ajusta pontuação, espaçamento, vícios de linguagem e autocorreções antes de colar.",
     "voice_editing": "Edite por voz",
     "voice_editing_body": "Selecione um texto e revise-o com comandos falados, ou revisite gravações recentes.",
-    "tagline": "Transforme fala em texto, tudo no dispositivo."
+    "tagline": "Fale do seu jeito e receba um texto bem escrito."
   }
 }

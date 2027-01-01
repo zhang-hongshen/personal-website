@@ -4,7 +4,7 @@ import { PebbleCounterPreview } from "~/components/feature-widgets";
 import { Glyph } from "~/components/glyph";
 import { PebbleDemo } from "~/components/pebble-demo";
 import {
-    DownloadButton, FeatureGrid, Hero, Points, ProductMeta, Section, SectionLead, SectionTitle, Statement,
+    FeatureGrid, Hero, Points, ProductPage, Section, SectionLead, SectionTitle, Statement,
     type Feature,
 } from "~/components/sections";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -30,14 +30,8 @@ const STEPS = [
 export default function Pebble() {
     const { t } = useTranslation();
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="pebble" />
-            <Hero
-                id="pebble"
-                tint="#ff6b4a 16%"
-                action={<DownloadButton repo="zhang-hongshen/Pinch" />}
-                note={t("pebble.requirements")}
-            >
+        <ProductPage id="pebble">
+            <Hero id="pebble" tint="#ff6b4a 16%">
                 <PebbleDemo className="mt-16" />
                 <p className="mt-5 text-center text-[13px] text-faint">{t("pebble.demo_hint")}</p>
             </Hero>
@@ -57,6 +51,6 @@ export default function Pebble() {
             <Section className="pt-6">
                 <Points points={STEPS} steps />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

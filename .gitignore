@@ -4,3 +4,7 @@
 node_modules/
 build/
 .react-router/
+/.agents/
+/AGENTS.md
+/CLAUDE.md
+/scripts/export-river-model.py

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router";
+import { Link } from "~/components/localized-link";
 import { useTranslation } from "react-i18next";
 
 import aspenLight from "~/assets/aspen/icon-light.svg";
@@ -13,8 +13,8 @@ import { ProductRing } from "~/components/product-ring";
 import { PageMeta } from "~/components/seo";
 import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
-import { CATEGORIES, PRODUCT_GROUPS, PRODUCT_LABEL_KEYS, type Category } from "~/lib/products";
-import { buildHomeJsonLd, SERIES, SITE_NAME } from "~/lib/site";
+import { CATEGORIES, PRODUCT_GROUPS, type Category } from "~/lib/products";
+import { getProductSeo, SERIES } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 type Filter = "all" | Category;
@@ -25,26 +25,6 @@ const PREVIEWS = [
     { name: "Otter", category: "productivity", label: "home.otter_label", light: otter, dark: otter },
 ] as const;
 
-const HOME_KEYWORDS = [
-    SERIES,
-    "Hongshen Zhang",
-    "macOS apps",
-    "local AI macOS",
-    "Apple Silicon apps",
-    "Cedar",
-    "Robin",
-    "Feather",
-    "Acorn",
-    "Hazel",
-    "Hollow",
-    "Laurel",
-    "Willow",
-    "Amber",
-    "River",
-    "Pebble",
-    "Maple",
-];
-
 export default function Home() {
     const { t } = useTranslation();
     const [filter, setFilter] = useState<Filter>("all");
@@ -53,13 +33,7 @@ export default function Home() {
 
     return (
         <main id="main-content" tabIndex={-1} className="pb-12">
-            <PageMeta
-                title={`${SERIES} · ${SITE_NAME} — ${t("home.meta.title")}`}
-                description={t("home.meta.description")}
-                path="/"
-                keywords={HOME_KEYWORDS}
-                jsonLd={buildHomeJsonLd()}
-            />
+            <PageMeta page="home" />
 
             <section className="pt-16 pb-12 text-center">
                 <div className="wrap">
@@ -113,7 +87,7 @@ export default function Home() {
                                             <ProductIcon id={p.id} className="-m-1 size-[80px] sm:size-[88px]" width={80} height={80} />
                                             <div>
                                                 <h3 className="text-2xl font-bold">{p.name}</h3>
-                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(PRODUCT_LABEL_KEYS[p.id])}</p>
+                                                <p className="mt-1 text-[15px] text-muted-foreground">{t(getProductSeo(p.id).labelKey)}</p>
                                             </div>
                                         </Link>
                                         <p className="text-muted-foreground">{t(`${p.id}.tagline`)}</p>

@@ -1,10 +1,9 @@
 import { useState } from "react";
-import { useTranslation } from "react-i18next";
 
 import { AcornPatternDeletePreview } from "~/components/feature-widgets";
 import { AcornDemo, type AcornStop } from "~/components/acorn-demo";
 import {
-    DownloadButton, Hero, Points, ProductMeta, Section, Statement,
+    Hero, Points, ProductPage, Section, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -25,17 +24,10 @@ const POINTS = [
 ];
 
 export default function Acorn() {
-    const { t } = useTranslation();
     const [stop, setStop] = useState<AcornStop>("browse");
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="acorn" />
-            <Hero
-                id="acorn"
-                tint="#d6293e 18%"
-                action={<DownloadButton repo="zhang-hongshen/Keel" />}
-                note={t("acorn.requirements")}
-            >
+        <ProductPage id="acorn">
+            <Hero id="acorn" tint="#d6293e 18%">
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>
                     <AcornDemo tour={{ stop, onStop: setStop }} />
                 </FeatureTour>
@@ -50,6 +42,6 @@ export default function Acorn() {
             <Section className="pt-6">
                 <Points points={POINTS} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }

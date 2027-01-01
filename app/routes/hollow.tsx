@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 
 import { HollowDemo, type HollowStop } from "~/components/hollow-demo";
 import {
-    DownloadButton, Eyebrow, Hero, Points, ProductMeta, Section, Split, Statement,
+    Eyebrow, Hero, Points, ProductPage, Section, Split, Statement,
 } from "~/components/sections";
 import { FeatureTour, type TourStop } from "~/components/tour";
 import { getProduct, type AccentHandle } from "~/lib/products";
@@ -45,14 +45,8 @@ export default function Hollow() {
     );
     const toggle = (name: string) => setRunning((r) => ({ ...r, [name]: !r[name] }));
     return (
-        <main id="main-content" tabIndex={-1} className="pb-12">
-            <ProductMeta id="hollow" />
-            <Hero
-                id="hollow"
-                tint="#339eff 18%"
-                action={<DownloadButton repo="zhang-hongshen/Container" />}
-                note={t("hollow.requirements")}
-            >
+        <ProductPage id="hollow">
+            <Hero id="hollow" tint="#339eff 18%">
                 <FeatureTour className="mt-16" stops={STOPS} stop={stop} onStop={setStop}>
                     <HollowDemo tour={{ stop, onStop: setStop }} />
                 </FeatureTour>
@@ -108,6 +102,6 @@ export default function Hollow() {
             <Section className="pt-6">
                 <Points points={STEPS} steps columns={3} />
             </Section>
-        </main>
+        </ProductPage>
     );
 }
