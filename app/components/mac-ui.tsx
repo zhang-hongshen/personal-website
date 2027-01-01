@@ -6,7 +6,7 @@ import { CAPSULE, MAC_FONT, TOOL, TOOL_ITEM } from "./mac-window";
 import { SFSymbol, type SymbolName } from "./sf-symbol";
 
 // Pieces of a macOS 26 window with the system's own colors and accent, for the demos of apps that
-// use them as they are (Quaero, Keel, Container).
+// use them as they are (Hazel, Acorn, Hollow).
 
 export const MAC = {
     sidebar: "bg-[#efeeec] dark:bg-[#2a2928]",

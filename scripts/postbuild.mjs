@@ -259,7 +259,7 @@ function renderResumeMarkdown() {
     const a = siteData.author;
     const bytedanceBullets = (en.about.bullets.bytedance || []).map(stripHtml);
     const amazonBullets = (en.about.bullets.amazon || []).map(stripHtml);
-    const modelcraftBullets = (en.about.bullets.modelcraft || []).map(stripHtml);
+    const cedarBullets = (en.about.bullets.cedar || []).map(stripHtml);
     const sentimentBullets = (en.about.bullets.sentiment || []).map(stripHtml);
     const rednoteBullets = (en.about.bullets.rednote || []).map(stripHtml);
     const honors = en.about.honors || [];
@@ -292,11 +292,11 @@ function renderResumeMarkdown() {
         "",
         "## Selected Projects",
         "",
-        "### ModelCraft (Jan 2024 – Present)",
-        `- Website: ${pageUrl("/products/modelcraft")}`,
+        "### Cedar (Jan 2024 – Present)",
+        `- Website: ${pageUrl("/products/cedar")}`,
         `- Repository: https://github.com/zhang-hongshen/ModelCraft`,
         `- Stack: Swift, SwiftUI, SwiftData, MLX`,
-        ...modelcraftBullets.map((b) => `- ${b}`),
+        ...cedarBullets.map((b) => `- ${b}`),
         "",
         "### Sentiment Analysis for Financial News (Mar 2025)",
         `- Stack: Python, PyTorch, Hugging Face Transformers`,
@@ -340,9 +340,9 @@ function renderResumeMarkdown() {
 function renderHomeMarkdown() {
     const comparisonRows = products.map((p) => {
         const ecosystem = p.connectedTo?.length
-            ? "AI Hub (controls 6 apps)"
+            ? `AI Hub (controls ${p.connectedTo.length} apps)`
             : p.connectedBy?.length
-                ? "Controlled by ModelCraft & Vox"
+                ? `Controlled by ${p.connectedBy.map((id) => products.find((entry) => entry.id === id)?.name).join(" & ")}`
                 : "Standalone";
         return `| [${p.name}](${p.url}) | ${CATEGORY_LABELS[p.category]} | ${escapeTableCell(p.role)} | ${escapeTableCell(p.requirements)} | ${ecosystem} |`;
     });
@@ -356,11 +356,11 @@ function renderHomeMarkdown() {
     });
 
     return [
-        `# ${siteData.siteName} — Native macOS Apps for Local AI & Developers`,
+        `# ${siteData.series} · ${siteData.siteName} — Native macOS Apps for Local AI & Developers`,
         "",
         `> ${en.home.meta.description}`,
         "",
-        `Built by [${siteData.author.name}](${pageUrl("/resume")}) (${siteData.author.github}). All 12 apps are free-to-download native macOS DMG releases focused on on-device privacy, fast native performance, and clean desktop workflows.`,
+        `Built by [${siteData.author.name}](${pageUrl("/resume")}) (${siteData.author.github}). The 12 released Siva apps are free-to-download native macOS DMG releases focused on on-device privacy, fast native performance, and clean desktop workflows.`,
         "",
         "## All 12 macOS Apps at a Glance",
         "",
@@ -371,9 +371,11 @@ function renderHomeMarkdown() {
         ...sections.flatMap((s) => [s, ""]),
         "## App Ecosystem: One Conversation, Every App",
         "",
-        `${en.home.tell_modelcraft_what_you_need}`,
+        `${en.home.tell_cedar_what_you_need}`,
         "",
-        "Connected apps controlled by **ModelCraft** and **Vox**: Arthub, Keel, TuneStudio, Container, Cellar, and Quaero.",
+        "In development: Aspen for local file conversion, Raven for LAN remote desktop, and Otter for pet diaries on iPhone.",
+        "",
+        "Cedar and Robin control Laurel, Acorn, Willow, Hollow, Amber and Hazel. Cedar also connects to River.",
         "",
         "## Machine-Readable Documentation",
         "",
@@ -408,16 +410,16 @@ const llmsSections = CATEGORY_ORDER.map((cat) => {
 });
 
 const llmsTxt = [
-    `# ${siteData.siteName}`,
+    `# ${siteData.series} · ${siteData.siteName}`,
     "",
     `> Native macOS applications for local AI, real-time voice desktop control, developer tools, media, and everyday utilities — built by ${siteData.author.name} (${siteData.author.headline}).`,
     "",
-    `All 12 products are free-to-download native macOS DMG apps distributed via GitHub Releases with no account or subscription. ModelCraft and Vox act as local AI hubs that orchestrate Arthub, Keel, TuneStudio, Container, Cellar, and Quaero directly on device. Canonical HTML pages also support HTTP content negotiation via \`Accept: text/markdown\`.`,
+    `The 12 released Siva apps are free-to-download native macOS DMG apps distributed via GitHub Releases with no account or subscription. Cedar and Robin act as local AI hubs that orchestrate Laurel, Acorn, Willow, Hollow, Amber, and Hazel directly on device. Canonical HTML pages also support HTTP content negotiation via \`Accept: text/markdown\`.`,
     "",
     ...llmsSections.flatMap((s) => [s, ""]),
     "## About & Overview",
     "",
-    `- [Home Overview](${mdUrl("/")}): Summary table and ecosystem overview for all 12 macOS apps (${pageUrl("/")})`,
+    `- [Home Overview](${mdUrl("/")}): Summary table and ecosystem overview for the 12 released Siva apps (${pageUrl("/")})`,
     `- [About Hongshen Zhang / Resume](${mdUrl("/resume")}): Engineering experience (ByteDance, Amazon, China Mobile), NTU M.Sc. Machine Learning, macOS apps, projects, and skills (${pageUrl("/resume")})`,
     "",
     "## Optional",
@@ -432,7 +434,7 @@ writeFileSync(new URL("llms.txt", out), llmsTxt, "utf8");
 
 // --- 8. llms-full.txt (single-file complete knowledge base) ---
 const llmsFullTxt = [
-    `# ${siteData.siteName} — Complete Website Reference`,
+    `# ${siteData.series} · ${siteData.siteName} — Complete Website Reference`,
     "",
     `> Canonical URL: ${SITE_URL}/ · Updated: ${LAST_UPDATED}`,
     "",

@@ -13,6 +13,21 @@ type PagesContext = {
     next: () => Promise<Response>;
 };
 
+const previousProducts: Record<string, string> = {
+    modelcraft: "cedar",
+    vox: "robin",
+    cellar: "amber",
+    ferry: "river",
+    steno: "feather",
+    screenshot: "maple",
+    arthub: "laurel",
+    container: "hollow",
+    keel: "acorn",
+    pinch: "pebble",
+    quaero: "hazel",
+    tunestudio: "willow",
+};
+
 const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=yes";
 
 /** Parse an HTTP Accept header and return whether text/markdown is explicitly preferred over text/html. */
@@ -59,12 +74,18 @@ export async function onRequest(context: PagesContext): Promise<Response> {
         return next();
     }
 
+    const url = new URL(request.url);
+    const legacy = /^\/products\/([a-z]+)(\.md|\/)?$/.exec(url.pathname);
+    if (legacy && Object.hasOwn(previousProducts, legacy[1])) {
+        url.pathname = `/products/${previousProducts[legacy[1]]}${legacy[2] === ".md" ? ".md" : "/"}`;
+        return Response.redirect(url.toString(), 301);
+    }
+
     const accept = request.headers.get("Accept") ?? "";
     if (!prefersMarkdown(accept)) {
         return next();
     }
 
-    const url = new URL(request.url);
     const mdPath = markdownPathFor(url.pathname);
     if (!mdPath) {
         return next();

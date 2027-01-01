@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="layer0" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(21,49,43)"/><stop offset="1" stop-color="rgb(5,18,18)"/></linearGradient>
+<linearGradient id="layer1" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(22,198,155)"/><stop offset="1" stop-color="rgb(8,120,109)"/></linearGradient>
+<linearGradient id="layer2" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(61,241,187)"/><stop offset="1" stop-color="rgb(9,180,135)"/></linearGradient>
+<linearGradient id="layer3" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(179,255,147)"/><stop offset="1" stop-color="rgb(27,217,152)"/></linearGradient>
+<filter id="depth" x="-25%" y="-30%" width="150%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#04182a" flood-opacity=".24"/></filter>
+<clipPath id="mask"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#layer0)" filter="url(#depth)"/>
+<g clip-path="url(#mask)"><g transform="translate(100 100) scale(.8046875)"><g filter="url(#depth)"><path fill="url(#layer1)" d="M482 501Q512 481 542 501L796 685C827 710 805 757 767 749L566 710V786C566 844 458 844 458 786V710L257 749C219 757 197 710 228 685Z"/></g>
+<g filter="url(#depth)"><path fill="url(#layer2)" d="M478 367Q512 347 546 367L745 542C770 563 750 608 715 601L526 552Q512 548 498 552L309 601C274 608 254 563 279 542Z"/></g>
+<g filter="url(#depth)"><path fill="url(#layer3)" d="M473 218Q512 166 551 218L694 400C714 428 690 461 659 454L526 415Q512 411 498 415L365 454C334 461 310 428 330 400Z"/></g>
+</g></g>
+</svg>

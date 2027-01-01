@@ -8,54 +8,54 @@ import { cn } from "~/lib/utils";
 import { ProductIcon } from "./product-icon";
 
 type ActionPreview = {
-    modelcraft: L;
-    vox: L;
+    cedar: L;
+    robin: L;
     tool: string;
     outcome: L;
 };
 
 const ACTIONS: Record<string, ActionPreview> = {
-    arthub: {
-        modelcraft: ["Play the next episode of the show I'm watching in Arthub.", "在 Arthub 里播放我在追的剧的下一集。", "在 Arthub 裡播放我在追的劇的下一集。"],
-        vox: ["“Play the next episode in Arthub”", "「在 Arthub 里放下一集」", "「在 Arthub 裡播下一集」"],
-        tool: "Arthub · playback.resume",
+    laurel: {
+        cedar: ["Play the next episode of the show I'm watching in Laurel.", "在 Laurel 里播放我在追的剧的下一集。", "在 Laurel 裡播放我在追的劇的下一集。"],
+        robin: ["“Play the next episode in Laurel”", "「在 Laurel 里放下一集」", "「在 Laurel 裡播下一集」"],
+        tool: "Laurel · playback.resume",
         outcome: ["Playing S01E04 from 00:00 · English subtitles on", "已开始播放 第 1 季第 4 集 · 自动开启字幕", "已開始播放 第 1 季第 4 集 · 自動開啟字幕"],
     },
-    keel: {
-        modelcraft: ["Which keys in Keel are taking up the most memory?", "Keel 里哪些 Key 最占内存？", "Keel 裡哪些 Key 最佔記憶體？"],
-        vox: ["“Check the largest Redis keys in Keel”", "「帮我在 Keel 里查最占内存的 Key」", "「幫我在 Keel 裡查最佔記憶體的 Key」"],
-        tool: "Keel · redis.topMemory",
+    acorn: {
+        cedar: ["Which keys in Acorn are taking up the most memory?", "Acorn 里哪些 Key 最占内存？", "Acorn 裡哪些 Key 最佔記憶體？"],
+        robin: ["“Check the largest Redis keys in Acorn”", "「帮我在 Acorn 里查最占内存的 Key」", "「幫我在 Acorn 裡查最佔記憶體的 Key」"],
+        tool: "Acorn · redis.topMemory",
         outcome: ["session:feed (48.2 MB) · cache:home (19.6 MB)", "session:feed（48.2 MB）· cache:home（19.6 MB）", "session:feed（48.2 MB）· cache:home（19.6 MB）"],
     },
-    tunestudio: {
-        modelcraft: ["Apply a natural Auto-Tune pass to my vocal track in TuneStudio.", "用 TuneStudio 给我的人声做一次自然风格的 Auto Tune。", "用 TuneStudio 給我的人聲做一次自然風格的 Auto Tune。"],
-        vox: ["“Tune the chorus vocal gently in C major”", "「用 TuneStudio 把副歌人声按 C 大调自然修一下」", "「用 TuneStudio 把副歌人聲按 C 大調自然修一下」"],
-        tool: "TuneStudio · pitch.correct",
+    willow: {
+        cedar: ["Apply a natural Auto-Tune pass to my vocal track in Willow.", "用 Willow 给我的人声做一次自然风格的 Auto Tune。", "用 Willow 給我的人聲做一次自然風格的 Auto Tune。"],
+        robin: ["“Tune the chorus vocal gently in C major”", "「用 Willow 把副歌人声按 C 大调自然修一下」", "「用 Willow 把副歌人聲按 C 大調自然修一下」"],
+        tool: "Willow · pitch.correct",
         outcome: ["Corrected 14 notes · Key C Major · Retune 35 ms", "已修正 14 个音符 · C 大调 · 保留自然颤音", "已修正 14 個音符 · C 大調 · 保留自然顫音"],
     },
-    container: {
-        modelcraft: ["Start the local Postgres 17 container and check its port.", "启动本地的 Postgres 17 容器并确认端口。", "啟動本機的 Postgres 17 容器並確認連接埠。"],
-        vox: ["“Spin up Postgres in Container”", "「把 Container 里的 Postgres 启起来」", "「把 Container 裡的 Postgres 啟起來」"],
-        tool: "Container · runtime.start",
+    hollow: {
+        cedar: ["Start the local Postgres 17 container and check its port.", "启动本地的 Postgres 17 容器并确认端口。", "啟動本機的 Postgres 17 容器並確認連接埠。"],
+        robin: ["“Spin up Postgres in Hollow”", "「把 Hollow 里的 Postgres 启起来」", "「把 Hollow 裡的 Postgres 啟起來」"],
+        tool: "Hollow · runtime.start",
         outcome: ["postgres:17 running · localhost:5432 ready in 0.8s", "postgres:17 已启动 · localhost:5432 就绪（0.8s）", "postgres:17 已啟動 · localhost:5432 就緒（0.8s）"],
     },
-    cellar: {
-        modelcraft: ["Save this paper to my Cellar reading list with tag AI.", "把这篇论文加到 Cellar 的阅读清单里，打上 AI 标签。", "把這篇論文加到 Cellar 的閱讀清單裡，加上 AI 標籤。"],
-        vox: ["“Add this link to my Cellar reading list”", "「把当前页面存到 Cellar 阅读清单」", "「把目前頁面存到 Cellar 閱讀清單」"],
-        tool: "Cellar · database.insert",
+    amber: {
+        cedar: ["Save this paper to my Amber reading list with tag AI.", "把这篇论文加到 Amber 的阅读清单里，打上 AI 标签。", "把這篇論文加到 Amber 的閱讀清單裡，加上 AI 標籤。"],
+        robin: ["“Add this link to my Amber reading list”", "「把当前页面存到 Amber 阅读清单」", "「把目前頁面存到 Amber 閱讀清單」"],
+        tool: "Amber · database.insert",
         outcome: ["Added to Reading List · Status: To Read · #AI", "已写入「阅读清单」· 状态：待读 · #AI", "已寫入「閱讀清單」· 狀態：待讀 · #AI"],
     },
-    quaero: {
-        modelcraft: ["Show the 5 most recent orders from production read-replica in Quaero.", "用 Quaero 查一下最近 5 条订单记录。", "用 Quaero 查一下最近 5 筆訂單紀錄。"],
-        vox: ["“Query today's signups in Quaero”", "「在 Quaero 里查一下今天的新增用户数」", "「在 Quaero 裡查一下今天的新增用戶數」"],
-        tool: "Quaero · sql.query",
+    hazel: {
+        cedar: ["Show the 5 most recent orders from production read-replica in Hazel.", "用 Hazel 查一下最近 5 条订单记录。", "用 Hazel 查一下最近 5 筆訂單紀錄。"],
+        robin: ["“Query today's signups in Hazel”", "「在 Hazel 里查一下今天的新增用户数」", "「在 Hazel 裡查一下今天的新增用戶數」"],
+        tool: "Hazel · sql.query",
         outcome: ["5 rows returned · 3.1 ms · Read-only connection", "返回 5 条记录 · 耗时 3.1 ms · 只读连接", "傳回 5 筆紀錄 · 耗時 3.1 ms · 唯讀連線"],
     },
 };
 
 // Draws one or more hub products in the middle with every other connected product on an
 // orbit around them, linked by flowing lines. Clicking a hub or any orbiting app previews
-// how ModelCraft or Vox controls it.
+// how Cedar or Robin controls it.
 export function ProductRing({ hub: hubId, hubs: hubIds, className }: { hub?: string; hubs?: string[]; className?: string }) {
     const s = useText();
     const ids = hubIds?.length ? hubIds : hubId ? [hubId] : [PRODUCTS[0].id];
@@ -68,7 +68,7 @@ export function ProductRing({ hub: hubId, hubs: hubIds, className }: { hub?: str
 
     const others = PRODUCTS.filter((p) => !hubSet.has(p.id) && p.ring !== false);
     const [selectedHubId, setSelectedHubId] = useState(activeHubs[0].id);
-    const [selectedAppId, setSelectedAppId] = useState(others[0]?.id ?? "arthub");
+    const [selectedAppId, setSelectedAppId] = useState(others[0]?.id ?? "laurel");
 
     const selectedHub = activeHubs.find((h) => h.id === selectedHubId) ?? activeHubs[0];
     const selectedApp = others.find((p) => p.id === selectedAppId) ?? others[0];
@@ -206,7 +206,7 @@ export function ProductRing({ hub: hubId, hubs: hubIds, className }: { hub?: str
                     </div>
 
                     <p className="mt-3.5 text-[15px] font-medium text-foreground">
-                        {selectedHub.id === "vox" ? s(preview.vox) : s(preview.modelcraft)}
+                        {selectedHub.id === "robin" ? s(preview.robin) : s(preview.cedar)}
                     </p>
 
                     <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-muted/50 px-3.5 py-2.5">

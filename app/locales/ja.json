@@ -36,13 +36,17 @@
     }
   },
   "home": {
+    "in_development": "開発中",
+    "aspen_label": "ローカルファイル変換",
+    "raven_label": "LAN リモートデスクトップ",
+    "otter_label": "iPhone 用ペット日記",
     "made_for_every_day": "毎日のためのアプリ",
     "all_categories": "すべて",
     "filter_by_category": "カテゴリでアプリを絞り込む",
     "learn_more": "詳しく見る",
     "better_together": "連携でもっと便利に",
     "one_conversation_every_app": "ひとつの会話で、すべてのアプリを操作",
-    "tell_modelcraft_what_you_need": "ModelCraftに頼むか、Voxに話しかけるだけ。Arthubで映画を再生したり、Keelでキーを探したり、TuneStudioでボーカルを整えたり、コンテナを起動したり——ほかのアプリまで代わりに動かします。",
+    "tell_cedar_what_you_need": "Cedarに頼むか、Robinに話しかけるだけ。Laurelで映画を再生したり、Acornでキーを探したり、Willowでボーカルを整えたり、コンテナを起動したり——ほかのアプリまで代わりに動かします。",
     "coming_soon": "近日公開",
     "meta": {
       "title": "ローカル AI と開発者向けネイティブ macOS アプリ",
@@ -61,7 +65,7 @@
     "local_dictation": "ローカル音声入力",
     "voice_desktop_assistant": "リアルタイム音声デスクトップアシスタント"
   },
-  "modelcraft": {
+  "cedar": {
     "download_for_macos": "macOS版をダウンロード",
     "apple_silicon_m1_or_later": "Appleシリコン（M1以降）· macOS 15以降",
     "capable_and_completely_private": "頼れる実力。しかも、完全にプライベート",
@@ -82,8 +86,8 @@
     "long_conversations_stay_fast_with": "返答中でも次のメッセージをキューに追加でき、長い会話でも軽快なまま使用量も一目でわかります。",
     "cli_eyebrow": "ターミナル",
     "cli_title": "ターミナルでも、そのまま",
-    "cli_body": "ModelCraft CLI（mc）は、同じローカルモデル、スキル、コネクタをターミナルへ。ファイルパッチ適用、サンドボックス実行、音声入力に対応します。",
-    "cli_github": "GitHubでModelCraft CLIを見る",
+    "cli_body": "Cedar CLI（mc）は、同じローカルモデル、スキル、コネクタをターミナルへ。ファイルパッチ適用、サンドボックス実行、音声入力に対応します。",
+    "cli_github": "GitHubでCedar CLIを見る",
     "model_store": "モデルストア",
     "pick_a_model_download_in": "選ぶだけ。ワンクリックでダウンロード",
     "browse_popular_open_models_downloads": "人気のオープンモデルを一覧から選べます。ダウンロードもストレージ管理もすべて自動です。",
@@ -92,15 +96,15 @@
     "conversations_are_processed_on_device": "会話はすべてローカルで処理されます。ネットワークを使うのは、モデルのダウンロードとWeb閲覧のときだけです。",
     "integrations": "アプリ連携",
     "works_your_other_apps_for": "ほかのアプリも、代わりに操作",
-    "modelcraft_connects_to_arthub_and": "ModelCraftはArthub、Cellar、Container、Keel、Quaeroと連携し、あなたに代わって操作します。見たい映画を伝えれば再生を始め、キーについて尋ねればRedisを検索。対応アプリはさらに増えていきます。",
-    "example_arthub": "「Arthubで観ているドラマの次のエピソードを再生して」",
-    "example_keel": "「Keelで一番メモリを使っているキーはどれ？」",
+    "cedar_connects_to_laurel_and": "Cedar は Laurel、Amber、Hollow、Acorn、Hazel、River、Willow と連携します。映画の再生や、メモリ使用量の多い Redis キーの検索を頼めます。",
+    "example_laurel": "「Laurelで観ているドラマの次のエピソードを再生して」",
+    "example_acorn": "「Acornで一番メモリを使っているキーはどれ？」",
     "meta": {
-      "title": "ModelCraft",
+      "title": "Cedar",
       "description": "会話、書類処理、画像・動画・音楽生成まで、すべてローカルで完結するプライベートAIアシスタント。"
     },
-    "example_tunestudio": "「TuneStudioでボーカルをナチュラルスタイルでAuto Tuneして」",
-    "example_cellar": "「この論文をCellarのリーディングリストに追加して」",
+    "example_willow": "「WillowでボーカルをナチュラルスタイルでAuto Tuneして」",
+    "example_amber": "「この論文をAmberのリーディングリストに追加して」",
     "scheduled_tasks": "スケジュールタスク",
     "runs_on_its_own_schedule": "決めた時間に、自動で実行",
     "give_it_a_prompt_and_a_time": "プロンプトと時間を設定するだけ。毎日でも毎週でも、連携アプリを使って自動で実行します。今日のノートの要約も、金曜夜の映画選びも。",
@@ -108,9 +112,9 @@
     "demo_chat_body": "返答はあなたのMac上のモデルが生成します。ツール呼び出しを開けば、どのアプリを使い、何が返ってきたのかを確認できます。",
     "tagline": "ローカルAIの力を、あなたのアイデアへ。"
   },
-  "arthub": {
+  "laurel": {
     "apple_silicon_m1_or_later": "Appleシリコン（M1以降）およびIntel · macOS 14以降",
-    "add_a_folder_arthub_does": "フォルダを追加するだけ。あとはArthubにおまかせ",
+    "add_a_folder_laurel_does": "フォルダを追加するだけ。あとはLaurelにおまかせ",
     "recognition": "自動認識",
     "understands_real_world_file_names": "実際のファイル名をそのまま理解",
     "file_episode_1": "シーズン1 · エピソード1",
@@ -135,7 +139,7 @@
     "non_destructive": "非破壊設計",
     "removing_a_folder_never_touches": "フォルダをライブラリから外しても、元のファイルには一切触れません。",
     "meta": {
-      "title": "Arthub",
+      "title": "Laurel",
       "description": "映画、ドラマ、音楽のフォルダを、アートワーク・キャスト・同期歌詞・字幕付きの美しいライブラリに変えるMacアプリ。"
     },
     "demo_movies_title": "すべての映画を、すぐ再生",
@@ -144,10 +148,10 @@
     "demo_shows_body": "スペシャルを含めエピソードをシーズンごとに自動整理。どこまで観たかもエピソードごとに記憶します。",
     "demo_music_title": "歌に合わせて進む歌詞つき音楽再生",
     "demo_music_body": "曲、アルバム、アーティストから探し、アルバムを再生。歌詞を開けば、歌われているフレーズがリアルタイムにハイライトされます。",
-    "demo_library_body": "「メディア」ではフォルダ内の全ファイルとArthubの認識結果を一覧できます。ファイルは元の場所のまま動きません。オフラインになったドライブの作品もライブラリに残ります。",
+    "demo_library_body": "「メディア」ではフォルダ内の全ファイルとLaurelの認識結果を一覧できます。ファイルは元の場所のまま動きません。オフラインになったドライブの作品もライブラリに残ります。",
     "tagline": "記憶に残るひと言から、あのシーンへ。"
   },
-  "keel": {
+  "acorn": {
     "coming_soon": "近日公開",
     "requirements": "macOS 26以降",
     "connections": "接続",
@@ -164,7 +168,7 @@
     "large_values_handled": "巨大な値も軽快に",
     "strings_over_1_mb_load": "1 MBを超える文字列は先頭だけを読み込むため瞬時に開け、バイナリ値は読み取り専用として安全に表示します。",
     "meta": {
-      "title": "Keel",
+      "title": "Acorn",
       "description": "Valkey、Dragonfly、KeyDB、Garnetにも対応する、高速で滑らかなネイティブRedisクライアント。"
     },
     "demo_browse_title": "キーをツリーで見やすく",
@@ -175,7 +179,7 @@
     "demo_console_body": "キーの横で任意のRedisコマンドを実行し、Pub/Subをリアルタイム購読、キーのインポート／エクスポートも自在。専用接続で動くため、ブロッキングコマンドでもブラウザが止まりません。",
     "tagline": "十万のRedisキーから、目的の1件へ。"
   },
-  "tunestudio": {
+  "willow": {
     "coming_soon": "近日公開",
     "requirements": "macOS 15以降 · ステム分離にはAppleシリコンが必要",
     "one_click_or_every_note": "ワンクリックでも、一音ずつでも",
@@ -213,15 +217,15 @@
     "press_space_to_play_not": "スペースキーで再生。やり直したいときは⌘Zですぐ戻せます。",
     "save_the_result_as_a": "仕上がりを新しいWAVまたはM4Aファイルとして保存します。",
     "meta": {
-      "title": "TuneStudio",
+      "title": "Willow",
       "description": "ワンクリックのAuto Tuneから一音ずつの手作業調整まで、歌声を思い通りのピッチに仕上げるMacアプリ。"
     },
     "demo_hint": "試してみましょう：再生でテイクを聴き、Auto Tuneをオンにしたりスタイルを切り替えたり、音符を上下にドラッグしてもう一度再生。カーブにカーソルを合わせると各音程を確認できます。",
     "tagline": "声の個性そのままに、ぴったりのピッチへ。"
   },
-  "container": {
+  "hollow": {
     "meta": {
-      "title": "Container",
+      "title": "Hollow",
       "description": "数秒で起動する軽快なMacアプリで、Linuxコンテナをネイティブに実行。"
     },
     "coming_soon": "近日公開",
@@ -254,9 +258,9 @@
     "demo_volumes_body": "ボリュームに保存したデータはコンテナを削除してもそのまま残ります。使用容量もすぐに把握できます。",
     "tagline": "Linuxコンテナの居場所を、あなたのMacに。"
   },
-  "cellar": {
+  "amber": {
     "meta": {
-      "title": "Cellar",
+      "title": "Amber",
       "description": "すべてをローカルに保存するノート＆データベースアプリ。インターネット不要で、アイデアを書き、整理し、つなげられます。"
     },
     "coming_soon": "近日公開",
@@ -282,7 +286,7 @@
     "stored_locally": "ローカルに保存",
     "every_page_and_row_is": "すべてのページ、行、ブロックは、あなた自身の単一ファイルとしてローカルに保存されます。",
     "no_network": "通信ゼロ",
-    "cellar_never_connects_to_the": "Cellarはインターネットに一切接続しません。図表の描画も完全にオフラインです。",
+    "amber_never_connects_to_the": "Amberはインターネットに一切接続しません。図表の描画も完全にオフラインです。",
     "undo_everything": "すべて元に戻せる",
     "edits_deletes_and_whole_imports": "編集も削除も、丸ごとのインポートも、⌘Zでいつでも取り消せます。",
     "yours_to_take": "いつでも持ち出せる",
@@ -290,9 +294,9 @@
     "demo_hint": "試してみましょう：ページに入力し、「/」でブロックを選び、+で新しいページを追加。タスクボードのカードもドラッグできます。",
     "tagline": "知識の書庫を、あなたのデバイスの中に。"
   },
-  "quaero": {
+  "hazel": {
     "meta": {
-      "title": "Quaero",
+      "title": "Hazel",
       "description": "MySQL、PostgreSQL、SQLite、Qdrant、Milvusに対応する高速なネイティブSQL＆ベクトルデータベースクライアント。"
     },
     "coming_soon": "近日公開",
@@ -315,15 +319,15 @@
     "demo_vector_body": "コレクションをテーブル感覚で開け、各ベクトルをひと目で傾向がわかるカラーストリップで表示。右クリックすれば類似度の高い行をすぐ探せます。",
     "tagline": "クエリから、明快な答えへ。"
   },
-  "pinch": {
+  "pebble": {
     "meta": {
-      "title": "Pinch",
+      "title": "Pebble",
       "description": "MacBookの感圧タッチトラックパッドで小さなものを計量できるアプリ。"
     },
     "coming_soon": "近日公開",
     "requirements": "macOS 15以降 · 感圧タッチトラックパッド搭載のMacBook",
     "a_real_scale_on_your": "デスクの上の本物のはかり",
-    "the_force_touch_trackpad_already": "感圧タッチトラックパッドは、押す力をすでに感知しています。Pinchはその圧力を重さとして表示し、キッチンスケールそのままの操作キーを備えました。",
+    "the_force_touch_trackpad_already": "感圧タッチトラックパッドは、押す力をすでに感知しています。Pebbleはその圧力を重さとして表示し、キッチンスケールそのままの操作キーを備えました。",
     "lcd_readout": "液晶ディスプレイ表示",
     "slanted_seven_segment_digits_a": "斜体の7セグメント数字、安定インジケータ、正味表示まで、電子はかりそのままの佇まいです。",
     "tare": "風袋引き（Tare）",
@@ -337,7 +341,7 @@
     "five_units": "5つの単位",
     "grams_ounces_carats_troy_ounces": "グラム、オンス、カラット、トロイオンス、グレーンに対応。最大1,000 gまで計量できます。",
     "count_instead_of_weigh": "重さではなく、個数を数える",
-    "press_tare_add_ten_identical": "カウントモードをオンにしてTareを押し、同じものを10個載せてもう一度Tareを押すだけ。Pinchが1個あたりの重さを記憶し、以降は個数で表示します。各キーのショートカットは設定から変更できます。",
+    "press_tare_add_ten_identical": "カウントモードをオンにしてTareを押し、同じものを10個載せてもう一度Tareを押すだけ。Pebbleが1個あたりの重さを記憶し、以降は個数で表示します。各キーのショートカットは設定から変更できます。",
     "how_it_works": "使い方",
     "four_steps_to_a_reading": "4ステップで計量",
     "rest_a_finger": "指を置く",
@@ -351,9 +355,9 @@
     "demo_hint": "試してみましょう：トラックパッドをクリックして指を置き、デスクのアイテムを載せて、風袋引き・ホールド・クリップの計数・硬貨での校正を体験できます。",
     "tagline": "MacBookのトラックパッドが、はかりになる。"
   },
-  "screenshot": {
+  "maple": {
     "meta": {
-      "title": "Screenshot",
+      "title": "Maple",
       "description": "スクロールウィンドウを1枚の画像に収め、その場でのマークアップ、テキスト抽出、フローティングピン留めまでこなすMacアプリ。"
     },
     "requirements": "macOS 26以降",
@@ -381,22 +385,22 @@
     "any_input": "あらゆる入力",
     "scroll_wheel_trackpad_dragging_the": "マウスホイール、トラックパッド、スクロールバーのドラッグ、キーボード操作のすべてに対応します。",
     "auto_scroll": "自動スクロール",
-    "on_a_window_auto_scrolls": "ウィンドウ選択時に「自動」を押せば、Screenshotが最後まで自動でスクロールします。",
+    "on_a_window_auto_scrolls": "ウィンドウ選択時に「自動」を押せば、Mapleが最後まで自動でスクロールします。",
     "never_moves_the_pointer": "ポインタは奪わない",
-    "you_stay_in_control_frames": "Screenshotはポインタを一切動かしません。あなたのスクロールを見守り、画面が落ち着いた瞬間にフレームをつなぎ合わせます。",
+    "you_stay_in_control_frames": "Mapleはポインタを一切動かしません。あなたのスクロールを見守り、画面が落ち着いた瞬間にフレームをつなぎ合わせます。",
     "tagline": "ひとスクロールで、全体像までそのまま。"
   },
-  "ferry": {
+  "river": {
     "meta": {
-      "title": "Ferry",
+      "title": "River",
       "description": "S3、SFTP、WebDAV接続をまたいでファイルを閲覧・転送できるMacアプリ。"
     },
     "coming_soon": "近日公開",
     "requirements": "macOS 15以降",
     "demo_hint": "試してみましょう：フォルダをダブルクリックしたり、ファイルをアップロードしたり、別の接続へドラッグしてコピーできます。",
-    "model_label": "Ferryのアプリアイコンに描かれたフェリーの3Dモデル",
+    "model_label": "Riverのアプリアイコンに描かれたフェリーの3Dモデル",
     "remote_files_feel_local": "リモートファイルを、ローカル感覚で",
-    "ferry_browses_buckets_and_servers": "Finderでローカルファイルを扱うように、リモートフォルダをそのまま閲覧できます。",
+    "river_browses_buckets_and_servers": "Finderでローカルファイルを扱うように、リモートフォルダをそのまま閲覧できます。",
     "browse_like_finder": "Finderと同じ操作感",
     "tabs_list_icon_and_column": "タブ、リスト・アイコン・カラム表示、その場でのフォルダ展開、戻る／進む、ファイル名クリックでのリネームに対応します。",
     "resumable_transfers": "レジューム対応の転送",
@@ -411,7 +415,7 @@
     "passwords_keys_and_passphrases_never": "パスワード、秘密鍵、パスフレーズはファイルに書き出されず、接続設定のエクスポートにも含まれません。",
     "drag_between_servers": "サーバー間でドラッグ",
     "copy_across_connections": "接続をまたいでコピー",
-    "paste_or_drag_between_tabs": "タブやウィンドウ間でペーストまたはドラッグ。同一サーバー内ならサーバー側でコピーし、異なるサーバー間ではFerryが転送を橋渡しします。",
+    "paste_or_drag_between_tabs": "タブやウィンドウ間でペーストまたはドラッグ。同一サーバー内ならサーバー側でコピーし、異なるサーバー間ではRiverが転送を橋渡しします。",
     "protocols": "プロトコル",
     "one_interface_for_every_protocol": "どのプロトコルも、同じインターフェースで",
     "s3": "S3",
@@ -495,7 +499,7 @@
         "クロスエントロピー損失にL2正則化と早期終了を組み合わせ、過学習を抑えて汎化性能を改善。",
         "テスト精度 <span class=\"metric\">86%</span> を達成し、従来の機械学習ベースラインを上回る結果を記録。"
       ],
-      "modelcraft": [
+      "cedar": [
         "<b>ReAct</b> ベースのエージェントオーケストレーションとツール呼び出し基盤を構築し、検索・ターミナル・Computer Useなどのローカルツールを自律実行。",
         "Swift + MLX で <b>Stable Diffusion</b>、<b>LTX-Video</b>、<b>MusicGen</b> の推論パイプラインを実装し、オンデバイスでの画像・動画・音声生成を実現。",
         "KVキャッシュとローリング要約によるコンテキスト管理を実装し、オンデバイス推論と長時間タスクの効率を向上。",
@@ -513,29 +517,29 @@
       ]
     }
   },
-  "vox": {
+  "robin": {
     "meta": {
-      "title": "Vox",
+      "title": "Robin",
       "description": "画面を見て、声に耳を傾けるローカルリアルタイムデスクトップAIアシスタント。作業中のその場で操作・回答・文章作成まで完結します。"
     },
     "requirements": "Appleシリコン · macOS 15以降",
-    "dictate_anywhere": "いつでも、すぐそばに",
-    "dictate_anywhere_body": "メニューバーやグローバルショートカットから、プッシュトゥトークまたはトグルでライブセッションを開始。クラウドへのアップロードは一切ありません。",
+    "dictate_anywhere": "起動したらすぐに話せます",
+    "dictate_anywhere_body": "Robin は起動と同時に音声を聞き取ります。音声と画面の内容は Mac 内で処理されます。",
     "desktop_actions": "カーソルを奪わずに操作",
     "desktop_actions_body": "作業中のその場でクリック、入力、アプリ切り替え、ショートカット実行まで代行。破壊的な操作の前には必ず確認します。",
     "screen_answers": "画面に映るものを、そのまま質問",
     "screen_answers_body": "目の前に開いている内容について尋ねれば、コンパクトなフローティングパネルにすぐ答えが返ってきます。",
-    "voice_editing": "声で書き、声で直す",
-    "voice_editing_body": "言語をまたいで自然な文章を音声入力できるほか、選択したテキストを声の指示だけで書き直せます。",
+    "voice_editing": "声でテキストを編集",
+    "voice_editing_body": "文章を選択して変更内容を伝えてください。Robin は依頼したときだけ文章を書き換えます。",
     "tagline": "画面を見て、声を聴き、デバイス上で操作・回答・執筆まで。"
   },
-  "steno": {
+  "feather": {
     "meta": {
-      "title": "Steno",
+      "title": "Feather",
       "description": "話した言葉をその場で自然な文章に整えて入力する、ローカル動作のメニューバー音声入力アプリ。"
     },
     "requirements": "Apple シリコン · macOS 15 以降",
-    "demo_label": "音声波形が Steno に入り、文字起こしされた文章が流れ出ます。",
+    "demo_label": "音声波形が Feather に入り、文字起こしされた文章が流れ出ます。",
     "phrases": [
       "夕方に川辺で会いましょう。",
       "スケッチブックを持ってきて。",

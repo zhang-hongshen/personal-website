@@ -1,7 +1,8 @@
 {
   "defaultSiteUrl": "https://zhanghongshen.com",
   "siteName": "Hongshen Zhang",
-  "lastUpdated": "2026-12-29",
+  "series": "Siva",
+  "lastUpdated": "2027-01-01",
   "ogImage": "/assets/site/og-image.png",
   "ogImageWidth": 1200,
   "ogImageHeight": 630,
@@ -52,8 +53,8 @@
     ]
   },
   "products": {
-    "modelcraft": {
-      "name": "ModelCraft",
+    "cedar": {
+      "name": "Cedar",
       "category": "ai",
       "role": "Local AI assistant",
       "repo": "zhang-hongshen/ModelCraft",
@@ -63,7 +64,8 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "Apple silicon (M1 or later)",
       "keywords": [
-        "ModelCraft",
+        "Cedar",
+        "Siva",
         "local AI assistant",
         "macOS AI app",
         "on-device LLM",
@@ -71,27 +73,27 @@
         "private AI assistant",
         "local image video music generation",
         "AI agent tools",
-        "ModelCraft CLI"
+        "Cedar CLI"
       ],
-      "connectedTo": ["arthub", "cellar", "container", "keel", "quaero", "tunestudio"],
+      "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow", "river"],
       "featureKeys": [
-        ["modelcraft.demo_chat_title", "modelcraft.demo_chat_body"],
-        ["modelcraft.works_your_other_apps_for", "modelcraft.modelcraft_connects_to_arthub_and"],
-        ["modelcraft.pick_a_model_download_in", "modelcraft.browse_popular_open_models_downloads"],
-        ["modelcraft.runs_on_its_own_schedule", "modelcraft.give_it_a_prompt_and_a_time"],
-        ["modelcraft.on_device_models", "modelcraft.download_a_model_and_start"],
-        ["modelcraft.gets_things_done", "modelcraft.organizes_files_looks_things_up"],
-        ["modelcraft.images_video_music", "modelcraft.generated_on_device_right_in"],
-        ["modelcraft.projects", "modelcraft.conversations_and_files_kept_together"],
-        ["modelcraft.quick_entry", "modelcraft.summon_quick_entry_anywhere"],
-        ["modelcraft.long_conversations", "modelcraft.long_conversations_stay_fast_with"],
-        ["modelcraft.cli_title", "modelcraft.cli_body"],
-        ["modelcraft.data_stays_on_the_device", "modelcraft.conversations_are_processed_on_device"]
+        ["cedar.demo_chat_title", "cedar.demo_chat_body"],
+        ["cedar.works_your_other_apps_for", "cedar.cedar_connects_to_laurel_and"],
+        ["cedar.pick_a_model_download_in", "cedar.browse_popular_open_models_downloads"],
+        ["cedar.runs_on_its_own_schedule", "cedar.give_it_a_prompt_and_a_time"],
+        ["cedar.on_device_models", "cedar.download_a_model_and_start"],
+        ["cedar.gets_things_done", "cedar.organizes_files_looks_things_up"],
+        ["cedar.images_video_music", "cedar.generated_on_device_right_in"],
+        ["cedar.projects", "cedar.conversations_and_files_kept_together"],
+        ["cedar.quick_entry", "cedar.summon_quick_entry_anywhere"],
+        ["cedar.long_conversations", "cedar.long_conversations_stay_fast_with"],
+        ["cedar.cli_title", "cedar.cli_body"],
+        ["cedar.data_stays_on_the_device", "cedar.conversations_are_processed_on_device"]
       ],
-      "requirementsKey": "modelcraft.apple_silicon_m1_or_later"
+      "requirementsKey": "cedar.apple_silicon_m1_or_later"
     },
-    "vox": {
-      "name": "Vox",
+    "robin": {
+      "name": "Robin",
       "category": "ai",
       "role": "Real-time voice desktop assistant",
       "repo": "zhang-hongshen/Vox",
@@ -100,24 +102,24 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "Apple silicon",
       "keywords": [
-        "Vox",
+        "Robin",
         "real-time voice desktop assistant",
         "macOS voice control",
         "on-device voice AI",
         "screen-aware AI assistant",
         "Apple Silicon voice assistant"
       ],
-      "connectedTo": ["arthub", "cellar", "container", "keel", "quaero", "tunestudio"],
+      "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow"],
       "featureKeys": [
-        ["vox.dictate_anywhere", "vox.dictate_anywhere_body"],
-        ["vox.desktop_actions", "vox.desktop_actions_body"],
-        ["vox.screen_answers", "vox.screen_answers_body"],
-        ["vox.voice_editing", "vox.voice_editing_body"]
+        ["robin.dictate_anywhere", "robin.dictate_anywhere_body"],
+        ["robin.desktop_actions", "robin.desktop_actions_body"],
+        ["robin.screen_answers", "robin.screen_answers_body"],
+        ["robin.voice_editing", "robin.voice_editing_body"]
       ],
-      "requirementsKey": "vox.requirements"
+      "requirementsKey": "robin.requirements"
     },
-    "steno": {
-      "name": "Steno",
+    "feather": {
+      "name": "Feather",
       "category": "ai",
       "role": "Local dictation",
       "repo": "zhang-hongshen/Steno",
@@ -126,7 +128,7 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "Apple silicon",
       "keywords": [
-        "Steno",
+        "Feather",
         "local dictation macOS",
         "offline speech to text Mac",
         "menu bar dictation",
@@ -134,15 +136,15 @@
         "voice editing"
       ],
       "featureKeys": [
-        ["steno.dictate_anywhere", "steno.dictate_anywhere_body"],
-        ["steno.hundred_languages", "steno.hundred_languages_body"],
-        ["steno.automatic_polish", "steno.automatic_polish_body"],
-        ["steno.voice_editing", "steno.voice_editing_body"]
+        ["feather.dictate_anywhere", "feather.dictate_anywhere_body"],
+        ["feather.hundred_languages", "feather.hundred_languages_body"],
+        ["feather.automatic_polish", "feather.automatic_polish_body"],
+        ["feather.voice_editing", "feather.voice_editing_body"]
       ],
-      "requirementsKey": "steno.requirements"
+      "requirementsKey": "feather.requirements"
     },
-    "arthub": {
-      "name": "Arthub",
+    "laurel": {
+      "name": "Laurel",
       "category": "media",
       "role": "Media library",
       "repo": "zhang-hongshen/Arthub",
@@ -151,30 +153,30 @@
       "operatingSystem": "macOS 14 or later",
       "processorRequirements": "Apple silicon (M1 or later) and Intel",
       "keywords": [
-        "Arthub",
+        "Laurel",
         "macOS media library",
         "local movie and TV show organizer",
         "subtitle dialogue search",
         "synced lyrics music player",
         "SMB WebDAV media player"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["arthub.demo_movies_title", "arthub.demo_movies_body"],
-        ["arthub.demo_shows_title", "arthub.demo_shows_body"],
-        ["arthub.demo_music_title", "arthub.demo_music_body"],
-        ["arthub.add_a_folder_arthub_does", "arthub.demo_library_body"],
-        ["arthub.understands_real_world_file_names", "arthub.resolution_and_source_tags_are"],
-        ["arthub.jump_to_the_scene", "arthub.search_dialogue_and_versions"],
-        ["arthub.automatic", "arthub.new_and_changed_files_are"],
-        ["arthub.offline_friendly", "arthub.disconnect_a_drive_and_its"],
-        ["arthub.move_freely", "arthub.moves_and_renames_on_the"],
-        ["arthub.non_destructive", "arthub.removing_a_folder_never_touches"]
+        ["laurel.demo_movies_title", "laurel.demo_movies_body"],
+        ["laurel.demo_shows_title", "laurel.demo_shows_body"],
+        ["laurel.demo_music_title", "laurel.demo_music_body"],
+        ["laurel.add_a_folder_laurel_does", "laurel.demo_library_body"],
+        ["laurel.understands_real_world_file_names", "laurel.resolution_and_source_tags_are"],
+        ["laurel.jump_to_the_scene", "laurel.search_dialogue_and_versions"],
+        ["laurel.automatic", "laurel.new_and_changed_files_are"],
+        ["laurel.offline_friendly", "laurel.disconnect_a_drive_and_its"],
+        ["laurel.move_freely", "laurel.moves_and_renames_on_the"],
+        ["laurel.non_destructive", "laurel.removing_a_folder_never_touches"]
       ],
-      "requirementsKey": "arthub.apple_silicon_m1_or_later"
+      "requirementsKey": "laurel.apple_silicon_m1_or_later"
     },
-    "keel": {
-      "name": "Keel",
+    "acorn": {
+      "name": "Acorn",
       "category": "developer",
       "role": "Redis client",
       "repo": "zhang-hongshen/Keel",
@@ -182,7 +184,7 @@
       "applicationSubCategory": "Redis GUI Client",
       "operatingSystem": "macOS 26 or later",
       "keywords": [
-        "Keel",
+        "Acorn",
         "native Redis client macOS",
         "Redis GUI Mac",
         "Valkey client",
@@ -192,21 +194,21 @@
         "Redis SSH tunnel",
         "Redis memory analysis"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["keel.demo_browse_title", "keel.demo_browse_body"],
-        ["keel.demo_insights_title", "keel.demo_insights_body"],
-        ["keel.demo_console_title", "keel.demo_console_body"],
-        ["keel.tls_acl_and_ssh_tunnels", "keel.connect_with_a_username_pick"],
-        ["keel.confirm_first", "keel.deletes_flushdb_and_other_dangerous"],
-        ["keel.preview_then_delete", "keel.delete_by_pattern_shows_the"],
-        ["keel.transactional_edits", "keel.changes_to_a_value_are"],
-        ["keel.large_values_handled", "keel.strings_over_1_mb_load"]
+        ["acorn.demo_browse_title", "acorn.demo_browse_body"],
+        ["acorn.demo_insights_title", "acorn.demo_insights_body"],
+        ["acorn.demo_console_title", "acorn.demo_console_body"],
+        ["acorn.tls_acl_and_ssh_tunnels", "acorn.connect_with_a_username_pick"],
+        ["acorn.confirm_first", "acorn.deletes_flushdb_and_other_dangerous"],
+        ["acorn.preview_then_delete", "acorn.delete_by_pattern_shows_the"],
+        ["acorn.transactional_edits", "acorn.changes_to_a_value_are"],
+        ["acorn.large_values_handled", "acorn.strings_over_1_mb_load"]
       ],
-      "requirementsKey": "keel.requirements"
+      "requirementsKey": "acorn.requirements"
     },
-    "tunestudio": {
-      "name": "TuneStudio",
+    "willow": {
+      "name": "Willow",
       "category": "media",
       "role": "Vocal pitch correction",
       "repo": "zhang-hongshen/TuneStudio",
@@ -215,37 +217,37 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "Apple silicon for stem separation",
       "keywords": [
-        "TuneStudio",
+        "Willow",
         "vocal pitch correction macOS",
         "Auto Tune Mac app",
         "local stem separation",
         "pitch curve editor",
         "non-destructive vocal tuning"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["tunestudio.open_any_recording", "tunestudio.wav_mp3_and_m4a"],
-        ["tunestudio.see_your_singing", "tunestudio.a_pitch_curve_over_a"],
-        ["tunestudio.auto_tune_in_one_click", "tunestudio.natural_balanced_or_robotic"],
-        ["tunestudio.fine_tune_by_hand", "tunestudio.drag_notes_up_or_down"],
-        ["tunestudio.non_destructive", "tunestudio.your_original_file_is_never"],
-        ["tunestudio.export", "tunestudio.wav_for_best_quality_or"],
-        ["tunestudio.natural", "tunestudio.gently_nudges_notes_toward_pitch"],
-        ["tunestudio.balanced", "tunestudio.puts_every_held_note_on"],
-        ["tunestudio.robotic", "tunestudio.snaps_notes_flat_onto_pitch"],
-        ["tunestudio.stems_title", "tunestudio.stems_body"]
+        ["willow.open_any_recording", "willow.wav_mp3_and_m4a"],
+        ["willow.see_your_singing", "willow.a_pitch_curve_over_a"],
+        ["willow.auto_tune_in_one_click", "willow.natural_balanced_or_robotic"],
+        ["willow.fine_tune_by_hand", "willow.drag_notes_up_or_down"],
+        ["willow.non_destructive", "willow.your_original_file_is_never"],
+        ["willow.export", "willow.wav_for_best_quality_or"],
+        ["willow.natural", "willow.gently_nudges_notes_toward_pitch"],
+        ["willow.balanced", "willow.puts_every_held_note_on"],
+        ["willow.robotic", "willow.snaps_notes_flat_onto_pitch"],
+        ["willow.stems_title", "willow.stems_body"]
       ],
-      "stepsTitleKey": "tunestudio.open_tune_listen_export",
+      "stepsTitleKey": "willow.open_tune_listen_export",
       "stepsKeys": [
-        ["tunestudio.open", "tunestudio.choose_a_recording_of_a"],
-        ["tunestudio.tune", "tunestudio.click_auto_tune_in_the"],
-        ["tunestudio.listen", "tunestudio.press_space_to_play_not"],
-        ["tunestudio.export", "tunestudio.save_the_result_as_a"]
+        ["willow.open", "willow.choose_a_recording_of_a"],
+        ["willow.tune", "willow.click_auto_tune_in_the"],
+        ["willow.listen", "willow.press_space_to_play_not"],
+        ["willow.export", "willow.save_the_result_as_a"]
       ],
-      "requirementsKey": "tunestudio.requirements"
+      "requirementsKey": "willow.requirements"
     },
-    "container": {
-      "name": "Container",
+    "hollow": {
+      "name": "Hollow",
       "category": "developer",
       "role": "Linux containers",
       "repo": "zhang-hongshen/Container",
@@ -254,33 +256,33 @@
       "operatingSystem": "macOS 26 or later",
       "processorRequirements": "Apple silicon",
       "keywords": [
-        "Container",
+        "Hollow",
         "Linux containers on Mac",
         "native macOS container app",
         "Apple Silicon Linux containers",
         "OCI image manager",
         "lightweight container runtime GUI"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["container.demo_containers_title", "container.demo_containers_body"],
-        ["container.demo_images_title", "container.demo_images_body"],
-        ["container.demo_networks_title", "container.demo_networks_body"],
-        ["container.demo_volumes_title", "container.demo_volumes_body"],
-        ["container.ports", "container.choose_host_ports_or_leave"],
-        ["container.folders", "container.pick_a_folder_read_only"],
-        ["container.resources", "container.set_cpu_cores_and_memory"]
+        ["hollow.demo_containers_title", "hollow.demo_containers_body"],
+        ["hollow.demo_images_title", "hollow.demo_images_body"],
+        ["hollow.demo_networks_title", "hollow.demo_networks_body"],
+        ["hollow.demo_volumes_title", "hollow.demo_volumes_body"],
+        ["hollow.ports", "hollow.choose_host_ports_or_leave"],
+        ["hollow.folders", "hollow.pick_a_folder_read_only"],
+        ["hollow.resources", "hollow.set_cpu_cores_and_memory"]
       ],
-      "stepsTitleKey": "container.pull_create_run",
+      "stepsTitleKey": "hollow.pull_create_run",
       "stepsKeys": [
-        ["container.pull", "container.type_an_image_name_like"],
-        ["container.create", "container.ports_and_volumes_are_already"],
-        ["container.run", "container.click_create_and_start_and"]
+        ["hollow.pull", "hollow.type_an_image_name_like"],
+        ["hollow.create", "hollow.ports_and_volumes_are_already"],
+        ["hollow.run", "hollow.click_create_and_start_and"]
       ],
-      "requirementsKey": "container.requirements"
+      "requirementsKey": "hollow.requirements"
     },
-    "cellar": {
-      "name": "Cellar",
+    "amber": {
+      "name": "Amber",
       "category": "productivity",
       "role": "Notes and databases",
       "repo": "zhang-hongshen/Cellar",
@@ -289,31 +291,31 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "Apple silicon for local AI features",
       "keywords": [
-        "Cellar",
+        "Amber",
         "local-first notes app macOS",
         "offline Notion alternative Mac",
         "block editor with databases",
         "Obsidian vault import",
         "private knowledge base"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["cellar.pages_and_blocks", "cellar.headings_lists_to_dos_code"],
-        ["cellar.databases", "cellar.custom_properties_relations_rollups_and"],
-        ["cellar.saved_views", "cellar.table_board_and_list_views"],
-        ["cellar.quick_search", "cellar.k_finds_any_page_or"],
-        ["cellar.import", "cellar.bring_in_markdown_obsidian_vaults"],
-        ["cellar.export", "cellar.pages_to_markdown_html_or"],
-        ["cellar.structure_when_you_need_it", "cellar.turn_any_page_into_a"],
-        ["cellar.stored_locally", "cellar.every_page_and_row_is"],
-        ["cellar.no_network", "cellar.cellar_never_connects_to_the"],
-        ["cellar.undo_everything", "cellar.edits_deletes_and_whole_imports"],
-        ["cellar.yours_to_take", "cellar.export_to_open_formats_whenever"]
+        ["amber.pages_and_blocks", "amber.headings_lists_to_dos_code"],
+        ["amber.databases", "amber.custom_properties_relations_rollups_and"],
+        ["amber.saved_views", "amber.table_board_and_list_views"],
+        ["amber.quick_search", "amber.k_finds_any_page_or"],
+        ["amber.import", "amber.bring_in_markdown_obsidian_vaults"],
+        ["amber.export", "amber.pages_to_markdown_html_or"],
+        ["amber.structure_when_you_need_it", "amber.turn_any_page_into_a"],
+        ["amber.stored_locally", "amber.every_page_and_row_is"],
+        ["amber.no_network", "amber.amber_never_connects_to_the"],
+        ["amber.undo_everything", "amber.edits_deletes_and_whole_imports"],
+        ["amber.yours_to_take", "amber.export_to_open_formats_whenever"]
       ],
-      "requirementsKey": "cellar.requirements"
+      "requirementsKey": "amber.requirements"
     },
-    "quaero": {
-      "name": "Quaero",
+    "hazel": {
+      "name": "Hazel",
       "category": "developer",
       "role": "Database client",
       "repo": "zhang-hongshen/Quaero",
@@ -321,7 +323,7 @@
       "applicationSubCategory": "SQL & Vector Database Client",
       "operatingSystem": "macOS 15 or later",
       "keywords": [
-        "Quaero",
+        "Hazel",
         "macOS SQL database client",
         "PostgreSQL GUI Mac",
         "MySQL client Mac",
@@ -330,20 +332,20 @@
         "Milvus client",
         "vector database client"
       ],
-      "connectedBy": ["modelcraft", "vox"],
+      "connectedBy": ["cedar", "robin"],
       "featureKeys": [
-        ["quaero.demo_sql_title", "quaero.demo_sql_body"],
-        ["quaero.sql_next_to_your_rows", "quaero.demo_console_body"],
-        ["quaero.demo_vector_title", "quaero.demo_vector_body"],
-        ["quaero.passwords_in_keychain", "quaero.passwords_are_kept_in_the"],
-        ["quaero.tls_when_you_want_it", "quaero.require_encryption_or_verify_the"],
-        ["quaero.no_dependencies", "quaero.the_mysql_and_postgresql_protocols"],
-        ["quaero.null_is_null", "quaero.sql_null_shows_as_a"]
+        ["hazel.demo_sql_title", "hazel.demo_sql_body"],
+        ["hazel.sql_next_to_your_rows", "hazel.demo_console_body"],
+        ["hazel.demo_vector_title", "hazel.demo_vector_body"],
+        ["hazel.passwords_in_keychain", "hazel.passwords_are_kept_in_the"],
+        ["hazel.tls_when_you_want_it", "hazel.require_encryption_or_verify_the"],
+        ["hazel.no_dependencies", "hazel.the_mysql_and_postgresql_protocols"],
+        ["hazel.null_is_null", "hazel.sql_null_shows_as_a"]
       ],
-      "requirementsKey": "quaero.requirements"
+      "requirementsKey": "hazel.requirements"
     },
-    "pinch": {
-      "name": "Pinch",
+    "pebble": {
+      "name": "Pebble",
       "category": "productivity",
       "role": "Trackpad scale",
       "repo": "zhang-hongshen/Pinch",
@@ -352,32 +354,32 @@
       "operatingSystem": "macOS 15 or later",
       "processorRequirements": "MacBook with a Force Touch trackpad",
       "keywords": [
-        "Pinch",
+        "Pebble",
         "MacBook Force Touch trackpad scale",
         "weigh small objects on MacBook",
         "macOS digital scale",
         "trackpad weight scale"
       ],
       "featureKeys": [
-        ["pinch.lcd_readout", "pinch.slanted_seven_segment_digits_a"],
-        ["pinch.tare", "pinch.zero_the_reading_with_whatever"],
-        ["pinch.hold", "pinch.freeze_the_reading_and_keep"],
-        ["pinch.counting_mode", "pinch.weigh_ten_pieces_once_and"],
-        ["pinch.count_instead_of_weigh", "pinch.press_tare_add_ten_identical"],
-        ["pinch.calibration", "pinch.calibrate_with_one_known_weight"],
-        ["pinch.five_units", "pinch.grams_ounces_carats_troy_ounces"]
+        ["pebble.lcd_readout", "pebble.slanted_seven_segment_digits_a"],
+        ["pebble.tare", "pebble.zero_the_reading_with_whatever"],
+        ["pebble.hold", "pebble.freeze_the_reading_and_keep"],
+        ["pebble.counting_mode", "pebble.weigh_ten_pieces_once_and"],
+        ["pebble.count_instead_of_weigh", "pebble.press_tare_add_ten_identical"],
+        ["pebble.calibration", "pebble.calibrate_with_one_known_weight"],
+        ["pebble.five_units", "pebble.grams_ounces_carats_troy_ounces"]
       ],
-      "stepsTitleKey": "pinch.four_steps_to_a_reading",
+      "stepsTitleKey": "pebble.four_steps_to_a_reading",
       "stepsKeys": [
-        ["pinch.rest_a_finger", "pinch.rest_one_finger_lightly_on"],
-        ["pinch.tare_it", "pinch.press_tare_so_your_finger"],
-        ["pinch.add_the_object", "pinch.place_the_object_on_your"],
-        ["pinch.read_the_weight", "pinch.when_the_reading_settles_the"]
+        ["pebble.rest_a_finger", "pebble.rest_one_finger_lightly_on"],
+        ["pebble.tare_it", "pebble.press_tare_so_your_finger"],
+        ["pebble.add_the_object", "pebble.place_the_object_on_your"],
+        ["pebble.read_the_weight", "pebble.when_the_reading_settles_the"]
       ],
-      "requirementsKey": "pinch.requirements"
+      "requirementsKey": "pebble.requirements"
     },
-    "screenshot": {
-      "name": "Screenshot",
+    "maple": {
+      "name": "Maple",
       "category": "productivity",
       "role": "Scrolling screenshots",
       "repo": "zhang-hongshen/Screenshot",
@@ -385,7 +387,7 @@
       "applicationSubCategory": "Scrolling Screenshot & Markup Tool",
       "operatingSystem": "macOS 26 or later",
       "keywords": [
-        "Screenshot",
+        "Maple",
         "macOS scrolling screenshot",
         "capture long window Mac",
         "in-place screenshot markup",
@@ -393,22 +395,23 @@
         "floating pinned screenshots"
       ],
       "featureKeys": [
-        ["screenshot.capture", "screenshot.click_a_window_or_drag"],
-        ["screenshot.markup_in_place", "screenshot.the_overlay_turns_into_an"],
-        ["screenshot.scrolling_capture", "screenshot.scroll_the_way_you_always"],
-        ["screenshot.like_an_endless_screen", "screenshot.the_result_looks_like_the"],
-        ["screenshot.preview_and_edit", "screenshot.a_thumbnail_floats_in_the"],
-        ["screenshot.combine", "screenshot.drag_several_screenshots_together_edges"],
-        ["screenshot.memory_only", "screenshot.no_history_no_cloud_sync"],
-        ["screenshot.any_direction", "screenshot.vertical_or_horizontal_one_scroll"],
-        ["screenshot.any_input", "screenshot.scroll_wheel_trackpad_dragging_the"],
-        ["screenshot.auto_scroll", "screenshot.on_a_window_auto_scrolls"],
-        ["screenshot.never_moves_the_pointer", "screenshot.you_stay_in_control_frames"]
+        ["maple.capture", "maple.click_a_window_or_drag"],
+        ["maple.markup_in_place", "maple.the_overlay_turns_into_an"],
+        ["maple.scrolling_capture", "maple.scroll_the_way_you_always"],
+        ["maple.like_an_endless_screen", "maple.the_result_looks_like_the"],
+        ["maple.preview_and_edit", "maple.a_thumbnail_floats_in_the"],
+        ["maple.combine", "maple.drag_several_screenshots_together_edges"],
+        ["maple.memory_only", "maple.no_history_no_cloud_sync"],
+        ["maple.any_direction", "maple.vertical_or_horizontal_one_scroll"],
+        ["maple.any_input", "maple.scroll_wheel_trackpad_dragging_the"],
+        ["maple.auto_scroll", "maple.on_a_window_auto_scrolls"],
+        ["maple.never_moves_the_pointer", "maple.you_stay_in_control_frames"]
       ],
-      "requirementsKey": "screenshot.requirements"
+      "requirementsKey": "maple.requirements"
     },
-    "ferry": {
-      "name": "Ferry",
+    "river": {
+      "name": "River",
+      "connectedBy": ["cedar"],
       "category": "developer",
       "role": "File transfer",
       "repo": "zhang-hongshen/Ferry",
@@ -416,7 +419,7 @@
       "applicationSubCategory": "S3, SFTP & WebDAV File Transfer Client",
       "operatingSystem": "macOS 15 or later",
       "keywords": [
-        "Ferry",
+        "River",
         "macOS S3 client",
         "SFTP client Mac",
         "WebDAV file manager",
@@ -425,18 +428,18 @@
         "resumable server file transfer"
       ],
       "featureKeys": [
-        ["ferry.browse_like_finder", "ferry.tabs_list_icon_and_column"],
-        ["ferry.resumable_transfers", "ferry.a_queue_with_retries_and"],
-        ["ferry.edit_in_place", "ferry.open_a_remote_file_in"],
-        ["ferry.inspector", "ferry.attributes_thumbnails_and_s3_metadata"],
-        ["ferry.share_links", "ferry.presigned_s3_links_valid_for"],
-        ["ferry.secrets_in_the_keychain", "ferry.passwords_keys_and_passphrases_never"],
-        ["ferry.copy_across_connections", "ferry.paste_or_drag_between_tabs"],
-        ["ferry.s3", "ferry.aws_and_any_s3_compatible"],
-        ["ferry.sftp", "ferry.password_or_ed25519_and_ecdsa"],
-        ["ferry.webdav", "ferry.nextcloud_and_other_webdav_servers"]
+        ["river.browse_like_finder", "river.tabs_list_icon_and_column"],
+        ["river.resumable_transfers", "river.a_queue_with_retries_and"],
+        ["river.edit_in_place", "river.open_a_remote_file_in"],
+        ["river.inspector", "river.attributes_thumbnails_and_s3_metadata"],
+        ["river.share_links", "river.presigned_s3_links_valid_for"],
+        ["river.secrets_in_the_keychain", "river.passwords_keys_and_passphrases_never"],
+        ["river.copy_across_connections", "river.paste_or_drag_between_tabs"],
+        ["river.s3", "river.aws_and_any_s3_compatible"],
+        ["river.sftp", "river.password_or_ed25519_and_ecdsa"],
+        ["river.webdav", "river.nextcloud_and_other_webdav_servers"]
       ],
-      "requirementsKey": "ferry.requirements"
+      "requirementsKey": "river.requirements"
     }
   }
 }

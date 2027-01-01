@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="layer0" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(19,22,43)"/><stop offset="1" stop-color="rgb(7,8,21)"/></linearGradient>
+<linearGradient id="layer1" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(60,71,133)"/><stop offset="1" stop-color="rgb(33,40,87)"/></linearGradient>
+<linearGradient id="layer2" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(139,124,255)"/><stop offset="1" stop-color="rgb(88,76,235)"/></linearGradient>
+<linearGradient id="layer3" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(165,243,255)"/><stop offset="1" stop-color="rgb(56,189,248)"/></linearGradient>
+<filter id="depth" x="-25%" y="-30%" width="150%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#04182a" flood-opacity=".24"/></filter>
+<clipPath id="mask"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#layer0)" filter="url(#depth)"/>
+<g clip-path="url(#mask)"><g transform="translate(100 100) scale(.8046875)"><g filter="url(#depth)"><circle cx="512" cy="512" r="344" fill="url(#layer1)"/></g>
+<g filter="url(#depth)"><path fill="url(#layer2)" fill-rule="evenodd" d="M229 657C318 638 394 585 459 519L564 402C606 352 679 352 724 391L792 410Q807 417 795 427L730 456C718 599 600 706 449 695L305 745Q271 757 294 720L328 679L238 682Q202 676 229 657ZM674 425a18 18 0 1 1-36 0 18 18 0 0 1 36 0Z"/></g>
+<g filter="url(#depth)"><path fill="url(#layer3)" d="M303 287C419 291 547 350 594 452C646 569 516 640 423 557C353 495 306 397 281 317Q273 287 303 287Z"/></g>
+</g></g>
+</svg>

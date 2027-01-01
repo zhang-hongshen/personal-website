@@ -36,13 +36,17 @@
     }
   },
   "home": {
+    "in_development": "En desarrollo",
+    "aspen_label": "Conversión local de archivos",
+    "raven_label": "Escritorio remoto por LAN",
+    "otter_label": "Diario de mascotas para iPhone",
     "made_for_every_day": "Hechas para cada día",
     "all_categories": "Todas",
     "filter_by_category": "Filtrar apps por categoría",
     "learn_more": "Más información",
     "better_together": "Mejor juntas",
     "one_conversation_every_app": "Una conversación, todas tus apps",
-    "tell_modelcraft_what_you_need": "Pídeselo a ModelCraft o háblale a Vox, y manejarán tus otras apps por ti: reproducir una película en Arthub, consultar claves en Keel, afinar una voz en TuneStudio o iniciar un contenedor.",
+    "tell_cedar_what_you_need": "Pídeselo a Cedar o háblale a Robin, y manejarán tus otras apps por ti: reproducir una película en Laurel, consultar claves en Acorn, afinar una voz en Willow o iniciar un contenedor.",
     "coming_soon": "Próximamente",
     "meta": {
       "title": "Apps nativas de macOS para IA local y desarrolladores",
@@ -61,7 +65,7 @@
     "local_dictation": "Dictado local",
     "voice_desktop_assistant": "Asistente de escritorio por voz en tiempo real"
   },
-  "modelcraft": {
+  "cedar": {
     "download_for_macos": "Descargar para macOS",
     "apple_silicon_m1_or_later": "Apple Silicon (M1 o posterior) · macOS 15 o posterior",
     "capable_and_completely_private": "Potente. Y totalmente privado",
@@ -82,8 +86,8 @@
     "long_conversations_stay_fast_with": "Encola mensajes de seguimiento a mitad de una respuesta mientras las conversaciones largas siguen siendo ágiles y el uso permanece visible.",
     "cli_eyebrow": "Terminal",
     "cli_title": "También en tu terminal",
-    "cli_body": "ModelCraft CLI (mc) lleva los mismos modelos locales, habilidades y conectores directo a tu terminal, con parches de archivos, comandos en sandbox y entrada de voz.",
-    "cli_github": "Ver ModelCraft CLI en GitHub",
+    "cli_body": "Cedar CLI (mc) lleva los mismos modelos locales, habilidades y conectores directo a tu terminal, con parches de archivos, comandos en sandbox y entrada de voz.",
+    "cli_github": "Ver Cedar CLI en GitHub",
     "model_store": "Tienda de modelos",
     "pick_a_model_download_in": "Elige un modelo. Descárgalo con un clic",
     "browse_popular_open_models_downloads": "Explora modelos abiertos populares. Las descargas y el almacenamiento se gestionan automáticamente.",
@@ -92,15 +96,15 @@
     "conversations_are_processed_on_device": "Las conversaciones se procesan en local. La red solo se usa para descargar modelos o navegar por la web.",
     "integrations": "Integraciones",
     "works_your_other_apps_for": "Usa tus otras apps por ti",
-    "modelcraft_connects_to_arthub_and": "ModelCraft se conecta con Arthub, Cellar, Container, Keel y Quaero y actúa en tu nombre. Pídele una película y empezará a reproducirse; pregúntale por una clave y la buscará en Redis. Pronto llegarán más apps.",
-    "example_arthub": "«Reproduce el siguiente episodio de mi serie en Arthub»",
-    "example_keel": "«¿Qué claves en Keel consumen más memoria?»",
+    "cedar_connects_to_laurel_and": "Cedar funciona con Laurel, Amber, Hollow, Acorn, Hazel, River y Willow. Pídele que reproduzca una película o que busque las claves de Redis que más memoria consumen.",
+    "example_laurel": "«Reproduce el siguiente episodio de mi serie en Laurel»",
+    "example_acorn": "«¿Qué claves en Acorn consumen más memoria?»",
     "meta": {
-      "title": "ModelCraft",
-      "description": "ModelCraft es un asistente de IA privado que se ejecuta íntegramente en local, para conversar, trabajar con documentos y crear imágenes, vídeo y música."
+      "title": "Cedar",
+      "description": "Cedar es un asistente de IA privado que se ejecuta íntegramente en local, para conversar, trabajar con documentos y crear imágenes, vídeo y música."
     },
-    "example_tunestudio": "«Afina mi voz en TuneStudio con estilo Natural»",
-    "example_cellar": "«Añade este artículo a mi lista de lectura en Cellar»",
+    "example_willow": "«Afina mi voz en Willow con estilo Natural»",
+    "example_amber": "«Añade este artículo a mi lista de lectura en Amber»",
     "scheduled_tasks": "Tareas programadas",
     "runs_on_its_own_schedule": "Se ejecuta a su propio ritmo",
     "give_it_a_prompt_and_a_time": "Indícale una instrucción y una hora. Cada día o cada semana, ejecuta la tarea con tus apps conectadas: un resumen de tus notas de hoy o una película para el viernes por la noche.",
@@ -108,9 +112,9 @@
     "demo_chat_body": "Las respuestas llegan desde el modelo en tu Mac. Abre las llamadas a herramientas de una respuesta para ver qué apps utilizó y qué devolvió cada una.",
     "tagline": "Pon la IA local al servicio de tus ideas."
   },
-  "arthub": {
+  "laurel": {
     "apple_silicon_m1_or_later": "Apple Silicon (M1 o posterior) e Intel · macOS 14 o posterior",
-    "add_a_folder_arthub_does": "Añade una carpeta. Arthub hace el resto",
+    "add_a_folder_laurel_does": "Añade una carpeta. Laurel hace el resto",
     "recognition": "Reconocimiento",
     "understands_real_world_file_names": "Entiende nombres de archivo reales",
     "file_episode_1": "Temporada 1 · Episodio 1",
@@ -135,8 +139,8 @@
     "non_destructive": "No destructiva",
     "removing_a_folder_never_touches": "Quitar una carpeta nunca toca los archivos originales.",
     "meta": {
-      "title": "Arthub",
-      "description": "Arthub convierte tus carpetas de películas, series y música en una biblioteca con carátulas, reparto, letras sincronizadas y subtítulos."
+      "title": "Laurel",
+      "description": "Laurel convierte tus carpetas de películas, series y música en una biblioteca con carátulas, reparto, letras sincronizadas y subtítulos."
     },
     "demo_movies_title": "Cada película, lista para ver",
     "demo_movies_body": "Cada título incluye póster, reparto y valoraciones. Pulsa Reproducir y los subtítulos cargan solos; si paras a medias, retoma justo donde lo dejaste.",
@@ -144,10 +148,10 @@
     "demo_shows_body": "Los episodios se agrupan por temporada, especiales incluidos, y cada uno recuerda por dónde ibas.",
     "demo_music_title": "Música con letras que te siguen el ritmo",
     "demo_music_body": "Explora por canción, álbum o artista, reproduce un álbum y abre Letras para ver iluminarse cada verso al compás.",
-    "demo_library_body": "Multimedia enumera cada archivo de la carpeta y cómo lo reconoció Arthub. Los archivos no se mueven de sitio y una unidad desconectada mantiene sus títulos en la biblioteca.",
+    "demo_library_body": "Multimedia enumera cada archivo de la carpeta y cómo lo reconoció Laurel. Los archivos no se mueven de sitio y una unidad desconectada mantiene sus títulos en la biblioteca.",
     "tagline": "Encuentra la escena a partir de la frase que recuerdas."
   },
-  "keel": {
+  "acorn": {
     "coming_soon": "Próximamente",
     "requirements": "macOS 26 o posterior",
     "connections": "Conexiones",
@@ -164,8 +168,8 @@
     "large_values_handled": "Valores grandes bajo control",
     "strings_over_1_mb_load": "Las cadenas de más de 1 MB cargan solo el principio para abrirse al instante; los valores binarios se mantienen en solo lectura.",
     "meta": {
-      "title": "Keel",
-      "description": "Keel es un cliente nativo para Redis rápido y fluido, compatible con Valkey, Dragonfly, KeyDB y Garnet."
+      "title": "Acorn",
+      "description": "Acorn es un cliente nativo para Redis rápido y fluido, compatible con Valkey, Dragonfly, KeyDB y Garnet."
     },
     "demo_browse_title": "Claves en forma de árbol",
     "demo_browse_body": "Las claves se agrupan en carpetas según los dos puntos. Selecciona cualquiera para editar su valor, sea del tipo que sea, y definir cuándo caduca.",
@@ -175,7 +179,7 @@
     "demo_console_body": "Ejecuta cualquier comando Redis en la consola junto a tus claves, suscríbete a canales Pub/Sub en tiempo real o importa y exporta claves — con su propia conexión para que los comandos bloqueantes nunca detengan el navegador.",
     "tagline": "Encuentra tu clave de Redis entre cien mil."
   },
-  "tunestudio": {
+  "willow": {
     "coming_soon": "Próximamente",
     "requirements": "macOS 15 o posterior · Apple Silicon para separación de pistas",
     "one_click_or_every_note": "Un clic, o nota por nota",
@@ -213,16 +217,16 @@
     "press_space_to_play_not": "Pulsa Espacio para reproducir. ¿No te convence? ⌘Z te lleva atrás.",
     "save_the_result_as_a": "Guarda el resultado como un nuevo archivo WAV o M4A.",
     "meta": {
-      "title": "TuneStudio",
-      "description": "TuneStudio afina tu voz: Auto Tune en un clic o ajusta cada nota a mano."
+      "title": "Willow",
+      "description": "Willow afina tu voz: Auto Tune en un clic o ajusta cada nota a mano."
     },
     "demo_hint": "Pruébalo: pulsa Reproducir para oír la toma, activa Auto Tune o elige un estilo, arrastra una nota arriba o abajo y vuelve a escucharla. Pasa el cursor sobre la curva para ver cada tono.",
     "tagline": "Encuentra tu afinación sin perder tu voz."
   },
-  "container": {
+  "hollow": {
     "meta": {
-      "title": "Container",
-      "description": "Container ejecuta contenedores Linux de forma nativa en tu Mac, en una app ligera que abre en segundos."
+      "title": "Hollow",
+      "description": "Hollow ejecuta contenedores Linux de forma nativa en tu Mac, en una app ligera que abre en segundos."
     },
     "coming_soon": "Próximamente",
     "requirements": "macOS 26 o posterior en Apple Silicon",
@@ -254,10 +258,10 @@
     "demo_volumes_body": "Guarda los datos en un volumen y permanecerán aunque borres el contenedor. Consulta cuánto espacio ocupa cada uno.",
     "tagline": "Dale a Linux un hogar en tu Mac."
   },
-  "cellar": {
+  "amber": {
     "meta": {
-      "title": "Cellar",
-      "description": "Cellar es una app de notas y bases de datos que guarda todo en local. Escribe, organiza y conecta tus ideas sin necesidad de internet."
+      "title": "Amber",
+      "description": "Amber es una app de notas y bases de datos que guarda todo en local. Escribe, organiza y conecta tus ideas sin necesidad de internet."
     },
     "coming_soon": "Próximamente",
     "requirements": "macOS 15 o posterior · Apple Silicon para funciones de IA local",
@@ -282,7 +286,7 @@
     "stored_locally": "Guardado en local",
     "every_page_and_row_is": "Cada página, fila y bloque se guarda localmente, en un único archivo que es tuyo.",
     "no_network": "Sin conexión",
-    "cellar_never_connects_to_the": "Cellar nunca se conecta a internet. Incluso los diagramas se dibujan sin conexión.",
+    "amber_never_connects_to_the": "Amber nunca se conecta a internet. Incluso los diagramas se dibujan sin conexión.",
     "undo_everything": "Deshazlo todo",
     "edits_deletes_and_whole_imports": "Ediciones, borrados e importaciones completas vuelven atrás con ⌘Z.",
     "yours_to_take": "Siempre tuyo",
@@ -290,10 +294,10 @@
     "demo_hint": "Pruébalo: escribe en una página, pulsa «/» para ver los tipos de bloque, añade una página con + o arrastra tarjetas en el tablero de Tareas.",
     "tagline": "Crea un hogar para tu conocimiento, directo en tu dispositivo."
   },
-  "quaero": {
+  "hazel": {
     "meta": {
-      "title": "Quaero",
-      "description": "Quaero es un cliente nativo rápido para bases de datos SQL y vectoriales: MySQL, PostgreSQL, SQLite, Qdrant y Milvus."
+      "title": "Hazel",
+      "description": "Hazel es un cliente nativo rápido para bases de datos SQL y vectoriales: MySQL, PostgreSQL, SQLite, Qdrant y Milvus."
     },
     "coming_soon": "Próximamente",
     "requirements": "macOS 15 o posterior",
@@ -315,15 +319,15 @@
     "demo_vector_body": "Las colecciones se abren como tablas y cada vector aparece como una franja de color legible de un vistazo. Haz clic secundario en una para encontrar las filas más similares.",
     "tagline": "Convierte una consulta en una respuesta clara."
   },
-  "pinch": {
+  "pebble": {
     "meta": {
-      "title": "Pinch",
-      "description": "Pesa objetos pequeños en el trackpad Force Touch de tu MacBook con Pinch."
+      "title": "Pebble",
+      "description": "Pesa objetos pequeños en el trackpad Force Touch de tu MacBook con Pebble."
     },
     "coming_soon": "Próximamente",
     "requirements": "macOS 15 o posterior · MacBook con trackpad Force Touch",
     "a_real_scale_on_your": "Una báscula real sobre tu escritorio",
-    "the_force_touch_trackpad_already": "El trackpad Force Touch ya detecta con cuánta fuerza presionas. Pinch lee esa presión y la muestra como peso, con los mismos botones de una báscula de cocina.",
+    "the_force_touch_trackpad_already": "El trackpad Force Touch ya detecta con cuánta fuerza presionas. Pebble lee esa presión y la muestra como peso, con los mismos botones de una báscula de cocina.",
     "lcd_readout": "Pantalla LCD",
     "slanted_seven_segment_digits_a": "Dígitos inclinados de siete segmentos, indicador de Estable y marca Neto, igual que una báscula electrónica.",
     "tare": "Tara",
@@ -331,13 +335,13 @@
     "hold": "Retener",
     "freeze_the_reading_and_keep": "Congela la lectura y mantenla en pantalla después de levantar el dedo.",
     "counting_mode": "Modo conteo",
-    "weigh_ten_pieces_once_and": "Pesa diez piezas una vez y Pinch te dirá cuántas hay sobre el trackpad.",
+    "weigh_ten_pieces_once_and": "Pesa diez piezas una vez y Pebble te dirá cuántas hay sobre el trackpad.",
     "calibration": "Calibración",
     "calibrate_with_one_known_weight": "Calibra con un único peso conocido, como una moneda. El resultado se guarda para la próxima vez.",
     "five_units": "Cinco unidades",
     "grams_ounces_carats_troy_ounces": "Gramos, onzas, quilates, onzas troy y granos, hasta 1000 g.",
     "count_instead_of_weigh": "Cuenta en lugar de pesar",
-    "press_tare_add_ten_identical": "Activa el modo conteo, pulsa Tara, coloca diez piezas idénticas y vuelve a pulsar Tara. Pinch aprende el peso de una pieza y muestra unidades enteras a partir de entonces. Cada tecla tiene un atajo personalizable en Ajustes.",
+    "press_tare_add_ten_identical": "Activa el modo conteo, pulsa Tara, coloca diez piezas idénticas y vuelve a pulsar Tara. Pebble aprende el peso de una pieza y muestra unidades enteras a partir de entonces. Cada tecla tiene un atajo personalizable en Ajustes.",
     "how_it_works": "Cómo funciona",
     "four_steps_to_a_reading": "Cuatro pasos para pesar",
     "rest_a_finger": "Apoya un dedo",
@@ -351,10 +355,10 @@
     "demo_hint": "Pruébalo: haz clic en el trackpad para apoyar un dedo, coloca objetos del escritorio encima, y luego tara, retén, cuenta clips o calibra con la moneda.",
     "tagline": "El trackpad de tu MacBook es una báscula."
   },
-  "screenshot": {
+  "maple": {
     "meta": {
-      "title": "Screenshot",
-      "description": "Screenshot captura ventanas con desplazamiento en una sola imagen, con marcación en el acto, extracción de texto y notas fijadas."
+      "title": "Maple",
+      "description": "Maple captura ventanas con desplazamiento en una sola imagen, con marcación en el acto, extracción de texto y notas fijadas."
     },
     "requirements": "macOS 26 o posterior",
     "demo_hint": "Una ventana entera en una sola imagen, hecha con captura con desplazamiento. Desplázala tú mismo o haz clic en la vista general para saltar.",
@@ -381,22 +385,22 @@
     "any_input": "Cualquier control",
     "scroll_wheel_trackpad_dragging_the": "Rueda del ratón, trackpad, arrastrar la barra o usar el teclado: todo cuenta.",
     "auto_scroll": "Automático",
-    "on_a_window_auto_scrolls": "En una ventana, pulsa Auto y Screenshot se desplaza hasta el final por ti.",
+    "on_a_window_auto_scrolls": "En una ventana, pulsa Auto y Maple se desplaza hasta el final por ti.",
     "never_moves_the_pointer": "Sin tocar el cursor",
-    "you_stay_in_control_frames": "Screenshot nunca mueve el puntero. Observa cómo te desplazas y une los fotogramas cuando se detienen.",
+    "you_stay_in_control_frames": "Maple nunca mueve el puntero. Observa cómo te desplazas y une los fotogramas cuando se detienen.",
     "tagline": "Captura toda la historia de un solo desplazamiento."
   },
-  "ferry": {
+  "river": {
     "meta": {
-      "title": "Ferry",
-      "description": "Ferry te permite explorar y transferir archivos entre conexiones S3, SFTP y WebDAV."
+      "title": "River",
+      "description": "River te permite explorar y transferir archivos entre conexiones S3, SFTP y WebDAV."
     },
     "coming_soon": "Próximamente",
     "requirements": "macOS 15 o posterior",
     "demo_hint": "Pruébalo: haz doble clic en una carpeta, sube un archivo o arrastra uno sobre otra conexión para copiarlo allí.",
-    "model_label": "Modelo 3D del ferri del icono de Ferry",
+    "model_label": "Modelo 3D del ferri del icono de River",
     "remote_files_feel_local": "Archivos remotos que se sienten locales",
-    "ferry_browses_buckets_and_servers": "Explora carpetas remotas igual que navegas archivos locales en el Finder.",
+    "river_browses_buckets_and_servers": "Explora carpetas remotas igual que navegas archivos locales en el Finder.",
     "browse_like_finder": "Navega como en el Finder",
     "tabs_list_icon_and_column": "Pestañas, vistas de lista, iconos y columnas, carpetas que se despliegan en el sitio, adelante y atrás, y renombrado con un clic en el nombre.",
     "resumable_transfers": "Transferencias reanudables",
@@ -411,7 +415,7 @@
     "passwords_keys_and_passphrases_never": "Contraseñas, claves y frases de paso nunca tocan un archivo, y al exportar conexiones quedan excluidas.",
     "drag_between_servers": "Arrastra entre servidores",
     "copy_across_connections": "Copia entre conexiones",
-    "paste_or_drag_between_tabs": "Pega o arrastra entre pestañas y ventanas. En el mismo servidor, los archivos se copian en el servidor; entre servidores distintos, Ferry los traslada de uno a otro.",
+    "paste_or_drag_between_tabs": "Pega o arrastra entre pestañas y ventanas. En el mismo servidor, los archivos se copian en el servidor; entre servidores distintos, River los traslada de uno a otro.",
     "protocols": "Protocolos",
     "one_interface_for_every_protocol": "Una sola interfaz para cada protocolo",
     "s3": "S3",
@@ -495,7 +499,7 @@
         "Usé pérdida de entropía cruzada con regularización L2 y parada temprana para frenar el sobreajuste y mejorar la generalización.",
         "Alcancé un <span class=\"metric\">86%</span> de precisión en pruebas, superando a los modelos base de ML tradicionales."
       ],
-      "modelcraft": [
+      "cedar": [
         "Construí un sistema de orquestación de agentes y llamada a herramientas basado en <b>ReAct</b> que utiliza de forma autónoma herramientas locales como búsqueda, terminal y Computer Use.",
         "Implementé pipelines de inferencia para <b>Stable Diffusion</b>, <b>LTX-Video</b> y <b>MusicGen</b> en Swift + MLX para la generación local de imágenes, vídeo y audio.",
         "Implementé caché KV y resumen continuo para la gestión de contexto, mejorando la inferencia en el dispositivo y las tareas prolongadas.",
@@ -513,29 +517,29 @@
       ]
     }
   },
-  "vox": {
+  "robin": {
     "meta": {
-      "title": "Vox",
+      "title": "Robin",
       "description": "Un asistente de IA local de escritorio en tiempo real que ve tu pantalla y escucha tu voz para actuar, responder y escribir justo donde trabajas."
     },
     "requirements": "Apple Silicon · macOS 15 o posterior",
-    "dictate_anywhere": "Siempre a tu alcance",
-    "dictate_anywhere_body": "Inicia una sesión en directo desde la barra de menús o con un atajo global — Pulsar para hablar o Alternar — sin subir nada a la nube.",
+    "dictate_anywhere": "Listo al abrir la app",
+    "dictate_anywhere_body": "Robin empieza a escuchar al abrir la app. El audio y el contenido de la pantalla se quedan en tu Mac.",
     "desktop_actions": "Actúa sin quitarte el cursor",
     "desktop_actions_body": "Haz clic, escribe, cambia de app y lanza atajos justo donde trabajas, con confirmación antes de acciones destructivas.",
     "screen_answers": "Pregunta sobre lo que hay en pantalla",
     "screen_answers_body": "Haz preguntas sobre lo que tienes abierto delante y recibe respuestas al instante en un panel flotante compacto.",
-    "voice_editing": "Dicta y edita con la voz",
-    "voice_editing_body": "Dicta textos bien redactados en varios idiomas, o selecciona texto existente y reescríbelo con instrucciones habladas.",
+    "voice_editing": "Edita con la voz",
+    "voice_editing_body": "Selecciona un texto y di qué quieres cambiar. Robin solo lo reescribe cuando se lo pides.",
     "tagline": "Ve tu pantalla, escucha tu voz: actúa, responde y escribe en local."
   },
-  "steno": {
+  "feather": {
     "meta": {
-      "title": "Steno",
+      "title": "Feather",
       "description": "Dictado local en la barra de menús que convierte tus ideas habladas en texto pulido justo donde trabajas."
     },
     "requirements": "Apple Silicon · macOS 15 o posterior",
-    "demo_label": "Una onda de voz entra en Steno y las palabras transcritas fluyen hacia afuera.",
+    "demo_label": "Una onda de voz entra en Feather y las palabras transcritas fluyen hacia afuera.",
     "phrases": [
       "Nos vemos junto al río.",
       "Trae tu cuaderno de dibujo.",

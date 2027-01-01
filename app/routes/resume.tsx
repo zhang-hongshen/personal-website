@@ -156,7 +156,7 @@ export default function Resume() {
                 description={t("about.meta.description")}
                 path="/resume/"
                 type="profile"
-                keywords={[AUTHOR.name, AUTHOR.alternateName, "Software Engineer", "Backend Engineer", "AI Agents", "macOS Developer", "ModelCraft", "ByteDance", "Amazon", "Nanyang Technological University"]}
+                keywords={[AUTHOR.name, AUTHOR.alternateName, "Software Engineer", "Backend Engineer", "AI Agents", "macOS Developer", "Cedar", "ByteDance", "Amazon", "Nanyang Technological University"]}
                 imageAlt={`${SITE_NAME} — ${t("about.software_engineer_backend_ai_agents")}`}
                 jsonLd={buildResumeJsonLd()}
             />
@@ -207,11 +207,11 @@ export default function Resume() {
                             <div className="grid gap-7">
                                 <Entry
                                     hue="#c8672e"
-                                    mark={<ProductIcon id="modelcraft" width={34} height={34} />}
-                                    title="ModelCraft"
+                                    mark={<ProductIcon id="cedar" width={34} height={34} />}
+                                    title="Cedar"
                                     href="https://github.com/zhang-hongshen/ModelCraft"
                                     when={t("about.jan_2024_present")}
-                                    bullets="about.bullets.modelcraft"
+                                    bullets="about.bullets.cedar"
                                     stack={[["swift", "Swift"], "SwiftUI", "SwiftData", "MLX"]}
                                 />
                                 <Entry

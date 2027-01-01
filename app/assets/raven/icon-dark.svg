@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="layer0" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(34,41,57)"/><stop offset="1" stop-color="rgb(12,15,24)"/></linearGradient>
+<filter id="depth" x="-25%" y="-30%" width="150%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#04182a" flood-opacity=".24"/></filter>
+<clipPath id="mask"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#layer0)" filter="url(#depth)"/>
+<g clip-path="url(#mask)"><g transform="translate(100 100) scale(.8046875)"><g filter="url(#depth)"><g fill="none"><defs>
+    <linearGradient id="remoteBgDark" x1="332" y1="172" x2="852" y2="588" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="40%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="remoteSheenDark" cx="732" cy="224" r="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.54"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="remoteHeaderDark" x1="592" y1="172" x2="592" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <clipPath id="remoteClipDark">
+      <rect x="332" y="172" width="520" height="416" rx="80"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#remoteClipDark)">
+    <rect x="332" y="172" width="520" height="416" rx="80" fill="url(#remoteBgDark)"/>
+    <rect x="332" y="172" width="520" height="416" rx="80" fill="url(#remoteSheenDark)"/>
+    <rect x="332" y="172" width="520" height="80" fill="url(#remoteHeaderDark)"/>
+  </g></g></g>
+<g filter="url(#depth)"><g fill="none"><defs>
+    <linearGradient id="localBgDark" x1="172" y1="412" x2="692" y2="828" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.94"/>
+    </linearGradient>
+    <radialGradient id="localSheenDark" cx="270" cy="480" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="localClipDark">
+      <rect x="172" y="412" width="520" height="416" rx="80"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#localClipDark)">
+    <rect x="172" y="412" width="520" height="416" rx="80" fill="url(#localBgDark)"/>
+    <rect x="172" y="412" width="520" height="416" rx="80" fill="url(#localSheenDark)"/>
+  </g></g></g>
+<g filter="url(#depth)"><g fill="none"><defs>
+    <linearGradient id="trackDark" x1="512" y1="436" x2="512" y2="564" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="slotDark" x1="429" y1="481" x2="429" y2="519" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.50"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="360" y="436" width="304" height="128" rx="64" fill="url(#trackDark)"/>
+  <rect x="390" y="481" width="78" height="38" rx="19" fill="url(#slotDark)"/>
+  <circle cx="414" cy="500" r="9" fill="#94A3B8" fill-opacity="0.68"/></g></g>
+<g filter="url(#depth)"><g fill="none"><defs>
+    <linearGradient id="boltDark" x1="563" y1="452" x2="563" y2="548" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <radialGradient id="ledDark" cx="592" cy="493" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="45%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="478" y="452" width="170" height="96" rx="48" fill="url(#boltDark)"/>
+
+  <rect x="514" y="478" width="9" height="44" rx="4.5" fill="#64748B" fill-opacity="0.72"/>
+  <rect x="532" y="478" width="9" height="44" rx="4.5" fill="#64748B" fill-opacity="0.72"/>
+
+  <circle cx="598" cy="500" r="22" fill="url(#ledDark)"/>
+  <circle cx="591" cy="493" r="7" fill="#FFFFFF" fill-opacity="0.88"/></g></g>
+</g></g>
+</svg>

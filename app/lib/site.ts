@@ -29,6 +29,7 @@ const rawEnvUrl =
 
 export const SITE_URL = rawEnvUrl.replace(/\/+$/, "");
 export const SITE_NAME = siteData.siteName;
+export const SERIES = siteData.series;
 export const LAST_UPDATED = siteData.lastUpdated;
 export const AUTHOR = siteData.author;
 export const OG_IMAGE = {
@@ -132,6 +133,7 @@ function buildProductSummaryItem(id: ProductSeoId) {
         "@type": "SoftwareApplication",
         "@id": `${pageUrl}#app`,
         name: meta.name,
+        brand: { "@type": "Brand", name: SERIES },
         url: pageUrl,
         description: getEnValue(`${id}.meta.description`),
         applicationCategory: meta.applicationCategory,
@@ -172,7 +174,7 @@ export function buildHomeJsonLd() {
                 mainEntity: {
                     "@type": "ItemList",
                     "@id": `${pageUrl}#apps`,
-                    name: "Native macOS Applications by Hongshen Zhang",
+                    name: "Siva apps by Hongshen Zhang",
                     numberOfItems: productIds.length,
                     itemListElement: productIds.map((id, index) => ({
                         "@type": "ListItem",
@@ -209,6 +211,7 @@ export function buildProductJsonLd(id: string) {
         "@type": "SoftwareApplication",
         "@id": `${pageUrl}#app`,
         name: meta.name,
+        brand: { "@type": "Brand", name: SERIES },
         url: pageUrl,
         description,
         applicationCategory: meta.applicationCategory,
@@ -356,7 +359,7 @@ export function buildResumeJsonLd() {
             {
                 "@type": "ItemList",
                 "@id": `${pageUrl}#apps`,
-                name: "Native macOS Applications by Hongshen Zhang",
+                name: "Siva apps by Hongshen Zhang",
                 numberOfItems: productIds.length,
                 itemListElement: productIds.map((id, index) => ({
                     "@type": "ListItem",

@@ -6,7 +6,7 @@ import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
 import { getProduct, PRODUCT_LABEL_KEYS } from "~/lib/products";
 import { useLatestRelease } from "~/lib/release";
-import { buildProductJsonLd, getProductSeo, SITE_NAME } from "~/lib/site";
+import { buildProductJsonLd, getProductSeo, SERIES, SITE_NAME } from "~/lib/site";
 import { cn } from "~/lib/utils";
 import { Glyph } from "./glyph";
 import { ProductIcon } from "./product-icon";
@@ -41,7 +41,7 @@ export function ProductMeta({ id }: { id: string }) {
     const roleKey = PRODUCT_LABEL_KEYS[id];
     const name = t(`${id}.meta.title`);
     const role = roleKey ? t(roleKey) : seo.role;
-    const title = `${name} — ${role} · ${SITE_NAME}`;
+    const title = `${name} — ${role} · ${SERIES} · ${SITE_NAME}`;
     const description = t(`${id}.meta.description`);
 
     return (
@@ -75,7 +75,7 @@ export function DownloadButton({ repo }: { repo: string }) {
         <Button asChild>
             <a href={href}>
                 <DownloadIcon />
-                {t("modelcraft.download_for_macos")}
+                {t("cedar.download_for_macos")}
             </a>
         </Button>
     );
@@ -154,7 +154,7 @@ export function Split({ reverse, children }: { reverse?: boolean; children: Reac
     );
 }
 
-/** Screenshot with a light and a dark variant (already framed, on a transparent background). */
+/** Maple with a light and a dark variant (already framed, on a transparent background). */
 export function Shot({ light, dark, alt, width, height, className, eager }: {
     light: string; dark: string; alt: string; width: number; height: number; className?: string; eager?: boolean;
 }) {

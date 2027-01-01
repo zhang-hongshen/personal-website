@@ -36,13 +36,17 @@
     }
   },
   "home": {
+    "in_development": "開發中",
+    "aspen_label": "本機檔案轉換與處理",
+    "raven_label": "區域網路遠端桌面",
+    "otter_label": "iPhone 寵物日記",
     "made_for_every_day": "為日常而生",
     "all_categories": "全部",
     "filter_by_category": "依分類篩選應用",
     "learn_more": "進一步了解",
     "better_together": "連動",
     "one_conversation_every_app": "一次對話，調動所有 App",
-    "tell_modelcraft_what_you_need": "告訴 ModelCraft 或向 Vox 開口，它們會替你操作其他 App：在 Arthub 裡播放電影、在 Keel 裡查找 Key、在 TuneStudio 裡修音，或啟動一個容器。",
+    "tell_cedar_what_you_need": "告訴 Cedar 或向 Robin 開口，它們會替你操作其他 App：在 Laurel 裡播放電影、在 Acorn 裡查找 Key、在 Willow 裡修音，或啟動一個容器。",
     "coming_soon": "即將推出",
     "meta": {
       "title": "本機 AI 與開發者原生 macOS 應用",
@@ -61,7 +65,7 @@
     "local_dictation": "本機聽寫",
     "voice_desktop_assistant": "即時語音桌面助理"
   },
-  "modelcraft": {
+  "cedar": {
     "download_for_macos": "下載 macOS 版",
     "apple_silicon_m1_or_later": "Apple 晶片（M1 及後續機型）· macOS 15 或以上版本",
     "capable_and_completely_private": "強大，而且私密",
@@ -82,8 +86,8 @@
     "long_conversations_stay_fast_with": "回覆過程中隨時排隊傳送後續訊息，長對話依然流暢，用量一目了然。",
     "cli_eyebrow": "終端機",
     "cli_title": "也在你的終端機裡",
-    "cli_body": "ModelCraft CLI（mc）將相同的本機模型、技能與連接器帶進終端機，支援檔案修改、沙盒指令執行與語音輸入。",
-    "cli_github": "在 GitHub 查看 ModelCraft CLI",
+    "cli_body": "Cedar CLI（mc）將相同的本機模型、技能與連接器帶進終端機，支援檔案修改、沙盒指令執行與語音輸入。",
+    "cli_github": "在 GitHub 查看 Cedar CLI",
     "model_store": "模型商店",
     "pick_a_model_download_in": "挑選模型，一鍵下載",
     "browse_popular_open_models_downloads": "瀏覽熱門開源模型，下載與儲存統一管理。",
@@ -92,15 +96,15 @@
     "conversations_are_processed_on_device": "對話全程在本機處理，僅在下載模型或瀏覽網頁時連網。",
     "integrations": "連動",
     "works_your_other_apps_for": "替你操作其他 App",
-    "modelcraft_connects_to_arthub_and": "ModelCraft 可與 Arthub、Cellar、Container、Keel、Quaero 連動，直接替你動手：說想看哪部電影，它就開始播放；問起某個 Key，它就去 Redis 裡查。更多 App 將陸續支援。",
-    "example_arthub": "「在 Arthub 裡播放我在追的影集的下一集」",
-    "example_keel": "「Keel 裡哪些 Key 最占記憶體？」",
+    "cedar_connects_to_laurel_and": "Cedar 可與 Laurel、Amber、Hollow、Acorn、Hazel、River 和 Willow 協作。你可以請它播放電影，或查出哪些 Redis 鍵佔用最多記憶體。",
+    "example_laurel": "「在 Laurel 裡播放我在追的影集的下一集」",
+    "example_acorn": "「Acorn 裡哪些 Key 最占記憶體？」",
     "meta": {
-      "title": "ModelCraft",
-      "description": "ModelCraft 是完全在本機執行的私人 AI 助理，可用於對話、處理文件，以及生成圖像、影片與音樂。"
+      "title": "Cedar",
+      "description": "Cedar 是完全在本機執行的私人 AI 助理，可用於對話、處理文件，以及生成圖像、影片與音樂。"
     },
-    "example_tunestudio": "「用 TuneStudio 幫我的人聲做一次自然風格的 Auto Tune」",
-    "example_cellar": "「把這篇論文加到 Cellar 的閱讀清單裡」",
+    "example_willow": "「用 Willow 幫我的人聲做一次自然風格的 Auto Tune」",
+    "example_amber": "「把這篇論文加到 Amber 的閱讀清單裡」",
     "scheduled_tasks": "排程任務",
     "runs_on_its_own_schedule": "時間一到，自己開工",
     "give_it_a_prompt_and_a_time": "寫下要做的事，排好時間。每天或每週，它都會結合已連接的 App 準時完成：彙整今天的筆記，替你挑一部週五晚上的電影。",
@@ -108,9 +112,9 @@
     "demo_chat_body": "回覆由你 Mac 上的模型生成。展開回覆裡的工具呼叫，看看它用了哪些 App、每一步拿到了什麼。",
     "tagline": "把想法交給你的本機 AI 助手。"
   },
-  "arthub": {
+  "laurel": {
     "apple_silicon_m1_or_later": "Apple 晶片（M1 及後續機型）與 Intel 晶片 · macOS 14 或以上版本",
-    "add_a_folder_arthub_does": "加入資料夾，其餘交給 Arthub",
+    "add_a_folder_laurel_does": "加入資料夾，其餘交給 Laurel",
     "recognition": "智慧辨識",
     "understands_real_world_file_names": "讀懂各種命名方式",
     "file_episode_1": "第 1 季 · 第 1 集",
@@ -135,8 +139,8 @@
     "non_destructive": "絕不更動原始檔案",
     "removing_a_folder_never_touches": "移除資料夾不會更動原始檔案。",
     "meta": {
-      "title": "Arthub",
-      "description": "Arthub 將電影、影集與音樂資料夾整理成影音資料庫，配齊海報、演職員、同步歌詞與字幕。"
+      "title": "Laurel",
+      "description": "Laurel 將電影、影集與音樂資料夾整理成影音資料庫，配齊海報、演職員、同步歌詞與字幕。"
     },
     "demo_movies_title": "每部電影，打開就能看",
     "demo_movies_body": "每部電影都附有海報、演員和評分。按下播放，字幕自動載入；看到一半停下，下次從原處接著播。",
@@ -144,10 +148,10 @@
     "demo_shows_body": "每一集都按季歸好，特別篇也不例外，每集都記得你看到哪裡。",
     "demo_music_title": "音樂，歌詞跟著唱",
     "demo_music_body": "依歌曲、專輯或藝人瀏覽，播放一張專輯，再打開歌詞，每一句唱到時都會亮起。",
-    "demo_library_body": "「媒體」列出資料夾裡的每個檔案，以及 Arthub 把它辨識成什麼。檔案原地不動；磁碟離線了，上面的影片和歌曲也仍留在資料庫中。",
+    "demo_library_body": "「媒體」列出資料夾裡的每個檔案，以及 Laurel 把它辨識成什麼。檔案原地不動；磁碟離線了，上面的影片和歌曲也仍留在資料庫中。",
     "tagline": "記得一句台詞，就找得到那一幕。"
   },
-  "keel": {
+  "acorn": {
     "coming_soon": "即將推出",
     "requirements": "macOS 26 或更新版本",
     "connections": "連線",
@@ -164,8 +168,8 @@
     "large_values_handled": "大值無壓力",
     "strings_over_1_mb_load": "超過 1 MB 的字串只載入開頭，再大的值也能秒開；二進位值唯讀。",
     "meta": {
-      "title": "Keel",
-      "description": "Keel 是一款快速流暢的原生 Redis 用戶端，相容 Valkey、Dragonfly、KeyDB 與 Garnet。"
+      "title": "Acorn",
+      "description": "Acorn 是一款快速流暢的原生 Redis 用戶端，相容 Valkey、Dragonfly、KeyDB 與 Garnet。"
     },
     "demo_browse_title": "Key 以樹狀排列",
     "demo_browse_body": "Key 依冒號分組成資料夾。選取一個即可編輯它的值，不管什麼類型，還能設定到期時間。",
@@ -175,7 +179,7 @@
     "demo_console_body": "在 Key 旁邊的主控台裡執行任何 Redis 指令、即時訂閱 Pub/Sub 頻道，或匯入匯出鍵。它使用獨立的連線，阻塞指令也不會卡住瀏覽器。",
     "tagline": "十萬個 Redis 鍵，直達你要的那一個。"
   },
-  "tunestudio": {
+  "willow": {
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本 · 音軌分離需要 Apple 晶片",
     "one_click_or_every_note": "一鍵修音，或逐個音符",
@@ -213,16 +217,16 @@
     "press_space_to_play_not": "按空白鍵播放。不滿意？⌘Z 就能回到之前。",
     "save_the_result_as_a": "把結果另存為新的 WAV 或 M4A 檔案。",
     "meta": {
-      "title": "TuneStudio",
-      "description": "TuneStudio 幫你把歌聲修準：一鍵 Auto Tune，或親手調整每一個音符。"
+      "title": "Willow",
+      "description": "Willow 幫你把歌聲修準：一鍵 Auto Tune，或親手調整每一個音符。"
     },
     "demo_hint": "試試看：按播放聽原聲，打開 Auto Tune 或換一種風格，把一個音符上下拖動，再播放一次。把指標移到曲線上可以看每一處的音高。",
     "tagline": "音準交給它，唱腔留給你。"
   },
-  "container": {
+  "hollow": {
     "meta": {
-      "title": "Container",
-      "description": "Container 讓 Linux 容器原生跑在 Mac 上，App 輕快，幾秒就能打開。"
+      "title": "Hollow",
+      "description": "Hollow 讓 Linux 容器原生跑在 Mac 上，App 輕快，幾秒就能打開。"
     },
     "coming_soon": "即將推出",
     "requirements": "需要 macOS 26 或更新版本，Apple 晶片",
@@ -254,10 +258,10 @@
     "demo_volumes_body": "資料放在卷宗裡，刪掉容器也不會遺失。每個卷宗用了多少空間一目了然。",
     "tagline": "讓 Linux 容器在 Mac 上安家。"
   },
-  "cellar": {
+  "amber": {
     "meta": {
-      "title": "Cellar",
-      "description": "Cellar 是一款筆記與資料庫 App，所有內容都保存在本機。書寫、整理、連結你的想法，無需連網。"
+      "title": "Amber",
+      "description": "Amber 是一款筆記與資料庫 App，所有內容都保存在本機。書寫、整理、連結你的想法，無需連網。"
     },
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本 · 本機 AI 功能需要 Apple 晶片",
@@ -282,7 +286,7 @@
     "stored_locally": "全部存在本機",
     "every_page_and_row_is": "每個頁面、每一列、每個區塊都保存在本機，集中在一個屬於你的檔案裡。",
     "no_network": "不連網",
-    "cellar_never_connects_to_the": "Cellar 從不連上網際網路，圖表也離線繪製。",
+    "amber_never_connects_to_the": "Amber 從不連上網際網路，圖表也離線繪製。",
     "undo_everything": "一切皆可還原",
     "edits_deletes_and_whole_imports": "編輯、刪除，乃至整次匯入，都能用 ⌘Z 還原。",
     "yours_to_take": "資料隨你帶走",
@@ -290,10 +294,10 @@
     "demo_hint": "試試看：在頁面裡打字，輸入「/」換區塊類型，點 + 新增頁面，或者在任務看板上拖曳卡片。",
     "tagline": "讓零散筆記，在本機自成一庫。"
   },
-  "quaero": {
+  "hazel": {
     "meta": {
-      "title": "Quaero",
-      "description": "Quaero 是一款快速流暢的原生資料庫用戶端，支援 SQL 與向量資料庫：MySQL、PostgreSQL、SQLite、Qdrant 和 Milvus。"
+      "title": "Hazel",
+      "description": "Hazel 是一款快速流暢的原生資料庫用戶端，支援 SQL 與向量資料庫：MySQL、PostgreSQL、SQLite、Qdrant 和 Milvus。"
     },
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本",
@@ -315,15 +319,15 @@
     "demo_vector_body": "集合像表格一樣打開，每個向量都顯示成一條色帶，一眼就能看懂。按右鍵點向量即可尋找最相似的列。",
     "tagline": "敲下查詢，看見答案。"
   },
-  "pinch": {
+  "pebble": {
     "meta": {
-      "title": "Pinch",
-      "description": "用 Pinch 在 MacBook 的力度觸控式軌跡板上秤量小物件。"
+      "title": "Pebble",
+      "description": "用 Pebble 在 MacBook 的力度觸控式軌跡板上秤量小物件。"
     },
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或以上版本 · 配備壓感觸控式軌跡板的 MacBook",
     "a_real_scale_on_your": "桌上的一台真秤",
-    "the_force_touch_trackpad_already": "壓感觸控式軌跡板本來就能感知你按得多用力。Pinch 讀取這份壓力並換算成重量，還配上了廚房秤上的那幾個按鍵。",
+    "the_force_touch_trackpad_already": "壓感觸控式軌跡板本來就能感知你按得多用力。Pebble 讀取這份壓力並換算成重量，還配上了廚房秤上的那幾個按鍵。",
     "lcd_readout": "液晶讀數",
     "slanted_seven_segment_digits_a": "傾斜的七段數字、穩定指示燈和淨重標記，和電子秤一模一樣。",
     "tare": "扣重",
@@ -331,13 +335,13 @@
     "hold": "鎖定",
     "freeze_the_reading_and_keep": "凍結讀數，抬起手指後依然留在螢幕上。",
     "counting_mode": "計數模式",
-    "weigh_ten_pieces_once_and": "先秤一次 10 個，Pinch 就能告訴你板上有幾個。",
+    "weigh_ten_pieces_once_and": "先秤一次 10 個，Pebble 就能告訴你板上有幾個。",
     "calibration": "校正",
     "calibrate_with_one_known_weight": "用一個已知重量的物件（例如一枚硬幣）校正，結果會儲存下來。",
     "five_units": "五種單位",
     "grams_ounces_carats_troy_ounces": "公克、盎司、克拉、金衡盎司和格令，最大 1000 公克。",
     "count_instead_of_weigh": "不秤重，直接數個數",
-    "press_tare_add_ten_identical": "開啟計數模式，按扣重，放上 10 個相同的物件，再按一次扣重。Pinch 記下單個的重量，之後直接顯示個數。每個按鍵都有快速鍵，可在設定裡修改。",
+    "press_tare_add_ten_identical": "開啟計數模式，按扣重，放上 10 個相同的物件，再按一次扣重。Pebble 記下單個的重量，之後直接顯示個數。每個按鍵都有快速鍵，可在設定裡修改。",
     "how_it_works": "使用方式",
     "four_steps_to_a_reading": "四步得出讀數",
     "rest_a_finger": "放上手指",
@@ -351,10 +355,10 @@
     "demo_hint": "試試看：點一下觸控板放上手指，把桌上的東西放上去，然後扣重、鎖定讀數、數迴紋針，或者用硬幣校正。",
     "tagline": "把 MacBook 觸控板變成一台小秤。"
   },
-  "screenshot": {
+  "maple": {
     "meta": {
-      "title": "Screenshot",
-      "description": "Screenshot 支援捲動長截圖、原地標註、文字擷取與懸浮貼圖。"
+      "title": "Maple",
+      "description": "Maple 支援捲動長截圖、原地標註、文字擷取與懸浮貼圖。"
     },
     "requirements": "macOS 26 或以上版本",
     "demo_hint": "捲動截圖得到的整窗長圖。可以自己捲動，或點按右側縮圖跳轉。",
@@ -381,22 +385,22 @@
     "any_input": "任意方式",
     "scroll_wheel_trackpad_dragging_the": "滾輪、觸控式軌跡板、拖動捲軸、鍵盤捲動都能辨識。",
     "auto_scroll": "自動",
-    "on_a_window_auto_scrolls": "擷取視窗時點「自動」，Screenshot 會替你一路捲到底。",
+    "on_a_window_auto_scrolls": "擷取視窗時點「自動」，Maple 會替你一路捲到底。",
     "never_moves_the_pointer": "不碰你的指標",
-    "you_stay_in_control_frames": "Screenshot 從不移動指標。它看著你捲動，等畫面穩定後再拼接。",
+    "you_stay_in_control_frames": "Maple 從不移動指標。它看著你捲動，等畫面穩定後再拼接。",
     "tagline": "一路捲動，一張長圖。"
   },
-  "ferry": {
+  "river": {
     "meta": {
-      "title": "Ferry",
-      "description": "用 Ferry 瀏覽並傳輸 S3、SFTP 與 WebDAV 上的檔案。"
+      "title": "River",
+      "description": "用 River 瀏覽並傳輸 S3、SFTP 與 WebDAV 上的檔案。"
     },
     "coming_soon": "即將推出",
     "requirements": "macOS 15 或更新版本",
     "demo_hint": "試試看：按兩下打開檔案夾、上傳檔案，或把檔案拖到另一個連線上拷貝過去。",
-    "model_label": "Ferry App 圖示中渡輪的 3D 模型",
+    "model_label": "River App 圖示中渡輪的 3D 模型",
     "remote_files_feel_local": "遠端檔案，用起來像本機",
-    "ferry_browses_buckets_and_servers": "像在 Finder 裡瀏覽本機檔案一樣瀏覽遠端檔案夾。",
+    "river_browses_buckets_and_servers": "像在 Finder 裡瀏覽本機檔案一樣瀏覽遠端檔案夾。",
     "browse_like_finder": "像 Finder 一樣瀏覽",
     "tabs_list_icon_and_column": "分頁，列表、圖像和直欄顯示方式，檔案夾原地展開，前進後退，點名稱就能重新命名。",
     "resumable_transfers": "可續傳的傳輸",
@@ -411,7 +415,7 @@
     "passwords_keys_and_passphrases_never": "密碼、私鑰和密語從不寫進檔案，匯出連線時也不會帶上。",
     "drag_between_servers": "在伺服器之間拖曳",
     "copy_across_connections": "跨連線拷貝",
-    "paste_or_drag_between_tabs": "在分頁和視窗之間貼上或拖曳。同一台伺服器上直接在伺服器端拷貝；不同伺服器之間由 Ferry 幫你搬過去。",
+    "paste_or_drag_between_tabs": "在分頁和視窗之間貼上或拖曳。同一台伺服器上直接在伺服器端拷貝；不同伺服器之間由 River 幫你搬過去。",
     "protocols": "協定",
     "one_interface_for_every_protocol": "所有協定，同一套介面",
     "s3": "S3",
@@ -503,7 +507,7 @@
         "使用 CrossEntropy 損失函數，結合 L2 正規化與提前停止策略，有效緩解過擬合，提升模型泛化能力。",
         "模型在測試集上準確率達到 <span class=\"metric\">86%</span>，優於傳統機器學習模型。"
       ],
-      "modelcraft": [
+      "cedar": [
         "基於 <b>ReAct</b> 建構 Agent 任務編排與工具呼叫系統，支援自主呼叫搜尋、終端機、Computer Use 等本機工具。",
         "基於 Swift + MLX 實作 <b>Stable Diffusion</b>、<b>LTX-Video</b>、<b>MusicGen</b> 等模型推論 Pipeline，支援本機圖像、影片及音訊生成。",
         "實作 KV Cache、滾動摘要等上下文管理機制，最佳化端側推論與長任務執行效率。",
@@ -522,29 +526,29 @@
     },
     "certificate": "全國計算機等級考試二級合格證書"
   },
-  "vox": {
+  "robin": {
     "meta": {
-      "title": "Vox",
+      "title": "Robin",
       "description": "本機即時桌面 AI 助理：看得見螢幕、聽得懂你的聲音，全程離線替你操控桌面、看螢幕問答與潤飾寫作。"
     },
     "requirements": "Apple 晶片 · macOS 15 或以上版本",
-    "dictate_anywhere": "隨時呼出，全程離線",
-    "dictate_anywhere_body": "透過選單列或全域快速鍵啟動即時對話，支援按住說話或單擊切換，畫面與音訊零上傳。",
+    "dictate_anywhere": "開啟就能說",
+    "dictate_anywhere_body": "開啟 Robin 後就能直接說出指令。語音和螢幕內容都在 Mac 本機處理。",
     "desktop_actions": "動手操作，不搶游標",
     "desktop_actions_body": "替你點擊、輸入、切換 App 與觸發快速鍵，不搶佔滑鼠；涉及敏感操作前主動確認。",
     "screen_answers": "看螢幕問答，即問即答",
     "screen_answers_body": "對著螢幕上正在看的內容隨時開口提問，答案在精巧浮動面板中即時呈現。",
-    "voice_editing": "潤飾聽寫與語音改寫",
-    "voice_editing_body": "跨語言自然開口即成潤飾文字，也可選取既有段落，用一句話原地改寫。",
+    "voice_editing": "語音修改文字",
+    "voice_editing_body": "選取一段文字，說出修改需求。只有在你明確要求時，Robin 才會改寫原文。",
     "tagline": "看得見螢幕、聽得懂聲音，在本機直接替你操作、回答與寫作。"
   },
-  "steno": {
+  "feather": {
     "meta": {
-      "title": "Steno",
+      "title": "Feather",
       "description": "本機選單列聽寫工具，開口即成潤飾後的文字，直接輸入到你正在工作的地方。"
     },
     "requirements": "Apple 晶片 · macOS 15 或以上版本",
-    "demo_label": "語音波形流入 Steno，轉寫的文字沿曲線流出。",
+    "demo_label": "語音波形流入 Feather，轉寫的文字沿曲線流出。",
     "phrases": [
       "傍晚，河邊見。",
       "帶上你的速寫本。",

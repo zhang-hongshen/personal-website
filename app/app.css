@@ -389,7 +389,7 @@
     animation: ring-flow 2.7s linear infinite;
 }
 .ring-flow-active { stroke-width: 1.05; }
-/* A Dock icon bouncing while its app is being used (ModelCraft demo). */
+/* A Dock icon bouncing while its app is being used (Cedar demo). */
 .dock-bounce { animation: dock-bounce 0.7s ease-out 2; }
 @keyframes dock-bounce {
     0%, 100% { transform: translateY(0); }
@@ -398,7 +398,7 @@
     80% { transform: translateY(-10%); }
 }
 @media (prefers-reduced-motion: reduce) { .dock-bounce { animation: none; } }
-/* The progress bar under the Apple logo while the ModelCraft demo's Mac restarts. */
+/* The progress bar under the Apple logo while the Cedar demo's Mac restarts. */
 @keyframes boot { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 @keyframes ring-orbit { to { stroke-dashoffset: -48; } }
@@ -498,7 +498,7 @@
     .copy-tip { transform: none; transition: opacity 0.16s ease; }
 }
 
-/* ---------- TuneStudio piano roll ---------- */
+/* ---------- Willow piano roll ---------- */
 .roll .row { fill: color-mix(in srgb, var(--text) 5%, transparent); }
 .roll .grid-line { stroke: color-mix(in srgb, var(--text) 8%, transparent); stroke-width: 1; }
 .roll .note { fill: color-mix(in srgb, #f5a524 28%, transparent); stroke: #f5a524; stroke-width: 1.5; }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="layer0" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(140,170,216)"/><stop offset="1" stop-color="rgb(89,128,198)"/></linearGradient>
+<linearGradient id="layer1" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(61,99,254)"/><stop offset="1" stop-color="rgb(138,66,248)"/></linearGradient>
+<linearGradient id="layer2" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(28,226,197)"/><stop offset="1" stop-color="rgb(10,164,254)"/></linearGradient>
+<linearGradient id="layer3" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(255,160,43)"/><stop offset="1" stop-color="rgb(255,78,99)"/></linearGradient>
+<linearGradient id="layer4" x1="0" y1="0" x2="0.22" y2="1"><stop offset="0" stop-color="rgb(201,224,253)"/><stop offset="1" stop-color="rgb(147,187,247)"/></linearGradient>
+<filter id="depth" x="-25%" y="-30%" width="150%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#04182a" flood-opacity=".24"/></filter>
+<clipPath id="mask"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="#DDEBFF" filter="url(#depth)"/>
+<g clip-path="url(#mask)"><g transform="translate(100 100) scale(.8046875)"><g filter="url(#depth)"><g transform="rotate(-10.84 170.00 572.00)"><path d="M 170.00,520.00 L 457.12,520.00 C 488.32,520.00 509.12,540.80 509.12,572.00 L 509.12,572.00 C 509.12,603.20 488.32,624.00 457.12,624.00 L 170.00,624.00 C 138.80,624.00 118.00,603.20 118.00,572.00 L 118.00,572.00 C 118.00,540.80 138.80,520.00 170.00,520.00 Z" fill="url(#layer0)"/></g></g>
+<g filter="url(#depth)"><g transform="rotate(10.68 418.00 554.00)"><path d="M 418.00,501.00 L 849.48,501.00 C 881.28,501.00 902.48,522.20 902.48,554.00 L 902.48,554.00 C 902.48,585.80 881.28,607.00 849.48,607.00 L 418.00,607.00 C 386.20,607.00 365.00,585.80 365.00,554.00 L 365.00,554.00 C 365.00,522.20 386.20,501.00 418.00,501.00 Z" fill="url(#layer1)"/></g></g>
+<g filter="url(#depth)"><g transform="rotate(-1.07 424.00 524.00)"><path d="M 424.00,469.00 L 854.07,469.00 C 887.07,469.00 909.07,491.00 909.07,524.00 L 909.07,524.00 C 909.07,557.00 887.07,579.00 854.07,579.00 L 424.00,579.00 C 391.00,579.00 369.00,557.00 369.00,524.00 L 369.00,524.00 C 369.00,491.00 391.00,469.00 424.00,469.00 Z" fill="url(#layer2)"/></g></g>
+<g filter="url(#depth)"><g transform="rotate(-13.97 418.00 494.00)"><path d="M 418.00,441.00 L 824.00,441.00 C 855.80,441.00 877.00,462.20 877.00,494.00 L 877.00,494.00 C 877.00,525.80 855.80,547.00 824.00,547.00 L 418.00,547.00 C 386.20,547.00 365.00,525.80 365.00,494.00 L 365.00,494.00 C 365.00,462.20 386.20,441.00 418.00,441.00 Z" fill="url(#layer3)"/></g></g>
+<g filter="url(#depth)"><path d="M 420.00,316.75 C 444.36,274.55 479.64,274.55 504.00,316.75 L 714.45,681.25 C 738.81,723.45 721.17,754.00 672.45,754.00 L 251.55,754.00 C 202.83,754.00 185.19,723.45 209.55,681.25 Z" fill="url(#layer4)"/></g>
+</g></g>
+</svg>

@@ -8,8 +8,8 @@ const pill =
     "cursor-pointer rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground transition-[color,background-color,border-color,transform] duration-150 hover:text-foreground active:scale-[0.97]";
 const pillOn = "border-primary/40 bg-primary/12 text-foreground";
 
-/* ---------- ModelCraft: Interactive CLI preview ---------- */
-export function ModelCraftCliPreview() {
+/* ---------- Cedar: Interactive CLI preview ---------- */
+export function CedarCliPreview() {
     const s = useText();
     const [idx, setIdx] = useState(0);
     const cmds: { label: L; cmd: string; lines: (L | string)[] }[] = [
@@ -67,8 +67,8 @@ export function ModelCraftCliPreview() {
     );
 }
 
-/* ---------- Arthub: Interactive Subtitle Dialogue Search ---------- */
-export function ArthubDialogueSearch() {
+/* ---------- Laurel: Interactive Subtitle Dialogue Search ---------- */
+export function LaurelDialogueSearch() {
     const s = useText();
     const scenes: { query: string; quote: L; title: L; time: string; pct: number }[] = [
         {
@@ -119,7 +119,7 @@ export function ArthubDialogueSearch() {
     );
 }
 
-/* ---------- TuneStudio: Interactive 6-Track Stem Mixer ---------- */
+/* ---------- Willow: Interactive 6-Track Stem Mixer ---------- */
 const STEMS: { id: string; name: L; defaultLevel: number; color: string }[] = [
     { id: "vocals", name: ["Vocals", "人声", "人聲"], defaultLevel: 92, color: "#6a5cf0" },
     { id: "drums", name: ["Drums", "鼓组", "鼓組"], defaultLevel: 76, color: "#e5484d" },
@@ -208,31 +208,31 @@ export function StemMixerPreview() {
     );
 }
 
-/* ---------- Cellar: Interactive Database View Switcher (Table / Board / List) ---------- */
-type CellarRow = { id: number; title: L; tag: string; status: "todo" | "doing" | "done" };
-const INITIAL_CELLAR: CellarRow[] = [
+/* ---------- Amber: Interactive Database View Switcher (Table / Board / List) ---------- */
+type AmberRow = { id: number; title: L; tag: string; status: "todo" | "doing" | "done" };
+const INITIAL_AMBER: AmberRow[] = [
     { id: 1, title: ["Local RAG architecture", "本地 RAG 检索架构", "本機 RAG 檢索架構"], tag: "AI", status: "done" },
     { id: 2, title: ["SwiftData schema notes", "SwiftData 迁移笔记", "SwiftData 遷移筆記"], tag: "macOS", status: "doing" },
     { id: 3, title: ["SQLite FTS5 benchmarks", "SQLite 全文索引压测", "SQLite 全文索引壓測"], tag: "DB", status: "todo" },
 ];
-const STATUS_ORDER: CellarRow["status"][] = ["todo", "doing", "done"];
-const STATUS_LABEL: Record<CellarRow["status"], L> = {
+const STATUS_ORDER: AmberRow["status"][] = ["todo", "doing", "done"];
+const STATUS_LABEL: Record<AmberRow["status"], L> = {
     todo: ["To do", "待办", "待辦"],
     doing: ["In progress", "进行中", "進行中"],
     done: ["Done", "已完成", "已完成"],
 };
 
-export function CellarViewsPreview() {
+export function AmberViewsPreview() {
     const s = useText();
     const [view, setView] = useState<"table" | "board" | "list">("table");
-    const [rows, setRows] = useState<CellarRow[]>(INITIAL_CELLAR);
+    const [rows, setRows] = useState<AmberRow[]>(INITIAL_AMBER);
 
     const cycleStatus = (id: number) =>
         setRows((list) =>
             list.map((r) => (r.id === id ? { ...r, status: STATUS_ORDER[(STATUS_ORDER.indexOf(r.status) + 1) % 3] } : r)),
         );
 
-    const badgeCls = (st: CellarRow["status"]) =>
+    const badgeCls = (st: AmberRow["status"]) =>
         st === "done"
             ? "bg-emerald-500/14 text-emerald-700 dark:text-emerald-300"
             : st === "doing"
@@ -305,8 +305,8 @@ export function CellarViewsPreview() {
     );
 }
 
-/* ---------- Ferry: Interactive Cross-Server Copy ---------- */
-export function FerryTransferPreview() {
+/* ---------- River: Interactive Cross-Server Copy ---------- */
+export function RiverTransferPreview() {
     const s = useText();
     const files = [
         { name: "release-0.4.dmg", size: "128 MB" },
@@ -364,14 +364,14 @@ export function FerryTransferPreview() {
     );
 }
 
-/* ---------- Keel: Interactive Pattern Delete Preview ---------- */
+/* ---------- Acorn: Interactive Pattern Delete Preview ---------- */
 const PATTERNS: { glob: string; keys: string[] }[] = [
     { glob: "session:expired:*", keys: ["session:expired:8412", "session:expired:8419", "session:expired:8455"] },
     { glob: "cache:tmp:*", keys: ["cache:tmp:home-hero", "cache:tmp:search-q1"] },
     { glob: "rate:anon:*", keys: ["rate:anon:203.0.113.8", "rate:anon:198.51.100.4", "rate:anon:192.0.2.15", "rate:anon:192.0.2.91"] },
 ];
 
-export function KeelPatternDeletePreview() {
+export function AcornPatternDeletePreview() {
     const s = useText();
     const [idx, setIdx] = useState(0);
     const [deleted, setDeleted] = useState(false);
@@ -424,8 +424,8 @@ export function KeelPatternDeletePreview() {
     );
 }
 
-/* ---------- Pinch: Interactive Piece Counter ---------- */
-export function PinchCounterPreview() {
+/* ---------- Pebble: Interactive Piece Counter ---------- */
+export function PebbleCounterPreview() {
     const s = useText();
     const pieces: { name: L; grams: number }[] = [
         { name: ["Paper clip (0.46 g)", "回形针 (0.46 g)", "迴紋針 (0.46 g)"], grams: 0.46 },
@@ -473,8 +473,8 @@ export function PinchCounterPreview() {
     );
 }
 
-/* ---------- Screenshot: Interactive Endless Scroll Stitch Preview ---------- */
-export function ScreenshotStitchPreview() {
+/* ---------- Maple: Interactive Endless Scroll Stitch Preview ---------- */
+export function MapleStitchPreview() {
     const s = useText();
     const [dir, setDir] = useState<"vertical" | "horizontal">("vertical");
     const [frames, setFrames] = useState(3);
@@ -523,8 +523,8 @@ export function ScreenshotStitchPreview() {
     );
 }
 
-/* ---------- Quaero: Interactive Connection Security & NULL Inspector ---------- */
-export function QuaeroSafetyPreview() {
+/* ---------- Hazel: Interactive Connection Security & NULL Inspector ---------- */
+export function HazelSafetyPreview() {
     const s = useText();
     const [tls, setTls] = useState(true);
     const [ssh, setSsh] = useState(true);

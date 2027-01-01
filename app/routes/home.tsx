@@ -2,56 +2,69 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 
+import aspenLight from "~/assets/aspen/icon-light.svg";
+import aspenDark from "~/assets/aspen/icon-dark.svg";
+import ravenLight from "~/assets/raven/icon-light.svg";
+import ravenDark from "~/assets/raven/icon-dark.svg";
+import otter from "~/assets/otter/icon.png";
+import { ThemedImage } from "~/components/themed-image";
 import { ProductIcon } from "~/components/product-icon";
 import { ProductRing } from "~/components/product-ring";
 import { PageMeta } from "~/components/seo";
 import { Button } from "~/components/ui/button";
 import { Card } from "~/components/ui/card";
 import { CATEGORIES, PRODUCT_GROUPS, PRODUCT_LABEL_KEYS, type Category } from "~/lib/products";
-import { buildHomeJsonLd, SITE_NAME } from "~/lib/site";
+import { buildHomeJsonLd, SERIES, SITE_NAME } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 type Filter = "all" | Category;
 
+const PREVIEWS = [
+    { name: "Aspen", category: "productivity", label: "home.aspen_label", light: aspenLight, dark: aspenDark },
+    { name: "Raven", category: "developer", label: "home.raven_label", light: ravenLight, dark: ravenDark },
+    { name: "Otter", category: "productivity", label: "home.otter_label", light: otter, dark: otter },
+] as const;
+
 const HOME_KEYWORDS = [
+    SERIES,
     "Hongshen Zhang",
     "macOS apps",
     "local AI macOS",
     "Apple Silicon apps",
-    "ModelCraft",
-    "Vox",
-    "Steno",
-    "Keel",
-    "Quaero",
-    "Container",
-    "Arthub",
-    "TuneStudio",
-    "Cellar",
-    "Ferry",
-    "Pinch",
-    "Screenshot",
+    "Cedar",
+    "Robin",
+    "Feather",
+    "Acorn",
+    "Hazel",
+    "Hollow",
+    "Laurel",
+    "Willow",
+    "Amber",
+    "River",
+    "Pebble",
+    "Maple",
 ];
 
 export default function Home() {
     const { t } = useTranslation();
     const [filter, setFilter] = useState<Filter>("all");
+    const previews = PREVIEWS.filter((p) => filter === "all" || filter === p.category);
     const visibleGroups = filter === "all" ? PRODUCT_GROUPS : PRODUCT_GROUPS.filter((g) => g.category === filter);
 
     return (
         <main id="main-content" tabIndex={-1} className="pb-12">
             <PageMeta
-                title={`${SITE_NAME} — ${t("home.meta.title")}`}
+                title={`${SERIES} · ${SITE_NAME} — ${t("home.meta.title")}`}
                 description={t("home.meta.description")}
                 path="/"
                 keywords={HOME_KEYWORDS}
                 jsonLd={buildHomeJsonLd()}
             />
 
-            <section className="pt-[88px] pb-12 text-center">
+            <section className="pt-16 pb-12 text-center">
                 <div className="wrap">
-                    <h1 className="text-[clamp(36px,6vw,64px)] leading-[1.1] font-bold tracking-[-0.025em] text-balance">
-                        {t("home.made_for_every_day")}
-                    </h1>
+                    <h1 className="text-[clamp(56px,7vw,84px)] leading-[1.04] font-bold tracking-[-0.055em]">{SERIES}</h1>
+                    <p className="mt-3 text-xl tracking-tight text-muted-foreground text-balance">{t("home.made_for_every_day")}</p>
                     <search className="mt-7 flex justify-center" aria-label={t("home.filter_by_category")}>
                         <div
                             role="group"
@@ -118,14 +131,31 @@ export default function Home() {
                         </div>
                     </div>
                 ))}
+                {previews.length > 0 && (
+                    <div className="wrap">
+                        <h2 className="mb-5 text-[22px] font-bold tracking-[-0.01em]">{t("home.in_development")}</h2>
+                        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+                            {previews.map((p) => (
+                                <Card as="article" key={p.name} className="flex items-center gap-4 p-6">
+                                    <ThemedImage light={p.light} dark={p.dark} width={68} height={68}
+                                        className={p.name === "Otter" ? "mx-1.5 size-14 rounded-[23%]" : "size-[68px]"} />
+                                    <div>
+                                        <h3 className="text-xl font-bold">{p.name}</h3>
+                                        <p className="mt-1 text-[15px] text-muted-foreground">{t(p.label)}</p>
+                                    </div>
+                                </Card>
+                            ))}
+                        </div>
+                    </div>
+                )}
             </section>
 
             <section className="py-20 text-center">
                 <div className="wrap">
                     <p className="mb-3 inline-flex items-center gap-2 text-[13px] font-semibold text-primary">{t("home.better_together")}</p>
                     <h2 className="mb-3.5 text-[clamp(28px,4vw,40px)] font-bold">{t("home.one_conversation_every_app")}</h2>
-                    <p className="mx-auto max-w-[640px] text-[17px] text-muted-foreground">{t("home.tell_modelcraft_what_you_need")}</p>
-                    <ProductRing hubs={["modelcraft", "vox"]} className="mt-10" />
+                    <p className="mx-auto max-w-[640px] text-[17px] text-muted-foreground">{t("home.tell_cedar_what_you_need")}</p>
+                    <ProductRing hubs={["cedar", "robin"]} className="mt-10" />
                 </div>
             </section>
         </main>

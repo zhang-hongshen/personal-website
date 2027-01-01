@@ -1,29 +1,29 @@
 // Every product the site shows. Icons come in a light and a dark variant.
-import modelcraftIconLight from "~/assets/modelcraft/icon-light.png";
-import modelcraftIconDark from "~/assets/modelcraft/icon-dark.png";
-import arthubIconLight from "~/assets/arthub/icon-light.svg";
-import arthubIconDark from "~/assets/arthub/icon-dark.svg";
-import keelIconLight from "~/assets/keel/icon-light.png";
-import keelIconDark from "~/assets/keel/icon-dark.png";
-import tunestudioIconLight from "~/assets/tunestudio/icon-light.svg";
-import tunestudioIconDark from "~/assets/tunestudio/icon-dark.svg";
-import containerIconLight from "~/assets/container/icon-light.svg";
-import containerIconDark from "~/assets/container/icon-dark.svg";
-import cellarIconLight from "~/assets/cellar/icon-light.svg";
-import cellarIconDark from "~/assets/cellar/icon-dark.svg";
-import quaeroIconLight from "~/assets/quaero/icon-light.svg";
-import quaeroIconDark from "~/assets/quaero/icon-dark.svg";
-import pinchIconLight from "~/assets/pinch/icon-light.svg";
-import pinchIconDark from "~/assets/pinch/icon-dark.svg";
-import screenshotIconLight from "~/assets/screenshot/icon-light.png";
-import screenshotIconDark from "~/assets/screenshot/icon-dark.png";
-import ferryIconLight from "~/assets/ferry/icon-light.png";
-import ferryIconDark from "~/assets/ferry/icon-dark.png";
+import cedarIconLight from "~/assets/cedar/icon-light.svg";
+import cedarIconDark from "~/assets/cedar/icon-dark.svg";
+import laurelIconLight from "~/assets/laurel/icon-light.svg";
+import laurelIconDark from "~/assets/laurel/icon-dark.svg";
+import acornIconLight from "~/assets/acorn/icon-light.png";
+import acornIconDark from "~/assets/acorn/icon-dark.png";
+import willowIconLight from "~/assets/willow/icon-light.svg";
+import willowIconDark from "~/assets/willow/icon-dark.svg";
+import hollowIconLight from "~/assets/hollow/icon-light.svg";
+import hollowIconDark from "~/assets/hollow/icon-dark.svg";
+import amberIconLight from "~/assets/amber/icon-light.svg";
+import amberIconDark from "~/assets/amber/icon-dark.svg";
+import hazelIconLight from "~/assets/hazel/icon-light.svg";
+import hazelIconDark from "~/assets/hazel/icon-dark.svg";
+import pebbleIconLight from "~/assets/pebble/icon-light.svg";
+import pebbleIconDark from "~/assets/pebble/icon-dark.svg";
+import mapleIconLight from "~/assets/maple/icon-light.png";
+import mapleIconDark from "~/assets/maple/icon-dark.png";
+import riverIconLight from "~/assets/river/icon-light.png";
+import riverIconDark from "~/assets/river/icon-dark.png";
 
-import voxIconLight from "~/assets/vox/icon-light.png";
-import voxIconDark from "~/assets/vox/icon-dark.png";
-import stenoIconLight from "~/assets/steno/icon-light.svg";
-import stenoIconDark from "~/assets/steno/icon-dark.svg";
+import robinIconLight from "~/assets/robin/icon-light.svg";
+import robinIconDark from "~/assets/robin/icon-dark.svg";
+import featherIconLight from "~/assets/feather/icon-light.svg";
+import featherIconDark from "~/assets/feather/icon-dark.svg";
 
 /** Groups on the home page and in the Products menu, in display order. */
 export const CATEGORIES = ["ai", "developer", "media", "productivity"] as const;
@@ -46,63 +46,63 @@ export type Product = {
 
 export const PRODUCTS: Product[] = [
     {
-        id: "modelcraft", name: "ModelCraft", category: "ai", brand: "#e08a4e",
-        icon: { light: modelcraftIconLight, dark: modelcraftIconDark },
-        accent: { light: "#b85a24", dark: "#f0a06a" },
+        id: "cedar", name: "Cedar", category: "ai", brand: "#159c79",
+        icon: { light: cedarIconLight, dark: cedarIconDark },
+        accent: { light: "#066d54", dark: "#62dfb7" },
     },
     {
-        id: "vox", name: "Vox", category: "ai", brand: "#4f46e5",
-        icon: { light: voxIconLight, dark: voxIconDark },
+        id: "robin", name: "Robin", category: "ai", brand: "#4f46e5",
+        icon: { light: robinIconLight, dark: robinIconDark },
         accent: { light: "#4338ca", dark: "#8b7cff" },
     },
     {
-        id: "steno", name: "Steno", category: "ai", brand: "#246ff0", ring: false,
-        icon: { light: stenoIconLight, dark: stenoIconDark },
+        id: "feather", name: "Feather", category: "ai", brand: "#246ff0", ring: false,
+        icon: { light: featherIconLight, dark: featherIconDark },
         accent: { light: "#2143c7", dark: "#63bbff" },
     },
     {
-        id: "arthub", name: "Arthub", category: "media", brand: "#e5484d",
-        icon: { light: arthubIconLight, dark: arthubIconDark },
+        id: "laurel", name: "Laurel", category: "media", brand: "#e5484d",
+        icon: { light: laurelIconLight, dark: laurelIconDark },
         accent: { light: "#d93a3a", dark: "#ff5a52" },
     },
     {
-        id: "keel", name: "Keel", category: "developer", brand: "#d6293e",
-        icon: { light: keelIconLight, dark: keelIconDark },
+        id: "acorn", name: "Acorn", category: "developer", brand: "#d6293e",
+        icon: { light: acornIconLight, dark: acornIconDark },
         accent: { light: "#c8283a", dark: "#f0565f" },
     },
     {
-        id: "tunestudio", name: "TuneStudio", category: "media", brand: "#6a5cf0",
-        icon: { light: tunestudioIconLight, dark: tunestudioIconDark },
+        id: "willow", name: "Willow", category: "media", brand: "#6a5cf0",
+        icon: { light: willowIconLight, dark: willowIconDark },
         accent: { light: "#5240e4", dark: "#8f85ff" },
     },
     {
-        id: "container", name: "Container", category: "developer", brand: "#1a5cf2", ringTop: true,
-        icon: { light: containerIconLight, dark: containerIconDark },
+        id: "hollow", name: "Hollow", category: "developer", brand: "#1a5cf2", ringTop: true,
+        icon: { light: hollowIconLight, dark: hollowIconDark },
         accent: { light: "#1a5cf2", dark: "#4d9eff" },
     },
     {
-        id: "cellar", name: "Cellar", category: "productivity", brand: "#ee9a3a",
-        icon: { light: cellarIconLight, dark: cellarIconDark },
+        id: "amber", name: "Amber", category: "productivity", brand: "#ee9a3a",
+        icon: { light: amberIconLight, dark: amberIconDark },
         accent: { light: "#b0560f", dark: "#f5ad4c" },
     },
     {
-        id: "quaero", name: "Quaero", category: "developer", brand: "#3a3f9e",
-        icon: { light: quaeroIconLight, dark: quaeroIconDark },
+        id: "hazel", name: "Hazel", category: "developer", brand: "#3a3f9e",
+        icon: { light: hazelIconLight, dark: hazelIconDark },
         accent: { light: "#3a3f9e", dark: "#8f96ff" },
     },
     {
-        id: "pinch", name: "Pinch", category: "productivity", brand: "#ff6b4a", ring: false,
-        icon: { light: pinchIconLight, dark: pinchIconDark },
+        id: "pebble", name: "Pebble", category: "productivity", brand: "#ff6b4a", ring: false,
+        icon: { light: pebbleIconLight, dark: pebbleIconDark },
         accent: { light: "#d94a2b", dark: "#ff8c6e" },
     },
     {
-        id: "screenshot", name: "Screenshot", category: "productivity", brand: "#4a5cf0", ring: false,
-        icon: { light: screenshotIconLight, dark: screenshotIconDark },
+        id: "maple", name: "Maple", category: "productivity", brand: "#4a5cf0", ring: false,
+        icon: { light: mapleIconLight, dark: mapleIconDark },
         accent: { light: "#3a4ae0", dark: "#7f8cff" },
     },
     {
-        id: "ferry", name: "Ferry", category: "developer", brand: "#1f5fd6", ring: false,
-        icon: { light: ferryIconLight, dark: ferryIconDark },
+        id: "river", name: "River", category: "developer", brand: "#1f5fd6", ring: false,
+        icon: { light: riverIconLight, dark: riverIconDark },
         accent: { light: "#1f5fd6", dark: "#5f9bff" },
     },
 ];
@@ -121,18 +121,18 @@ export function getProduct(id: string): Product {
 
 /** Translation key for each product's short role label (used in cards, page titles, and related links). */
 export const PRODUCT_LABEL_KEYS: Record<string, string> = {
-    modelcraft: "home.on_device_ai_assistant",
-    arthub: "home.media_library",
-    keel: "home.redis_client",
-    tunestudio: "home.vocal_pitch_correction",
-    container: "home.linux_containers",
-    cellar: "home.notes_and_databases",
-    quaero: "home.database_client",
-    pinch: "home.trackpad_scale",
-    screenshot: "home.scrolling_screenshots",
-    ferry: "home.file_transfer",
-    vox: "home.voice_desktop_assistant",
-    steno: "home.local_dictation",
+    cedar: "home.on_device_ai_assistant",
+    laurel: "home.media_library",
+    acorn: "home.redis_client",
+    willow: "home.vocal_pitch_correction",
+    hollow: "home.linux_containers",
+    amber: "home.notes_and_databases",
+    hazel: "home.database_client",
+    pebble: "home.trackpad_scale",
+    maple: "home.scrolling_screenshots",
+    river: "home.file_transfer",
+    robin: "home.voice_desktop_assistant",
+    feather: "home.local_dictation",
 };
 
 /** Route handle that tints the page accent (read by root.tsx). */
