@@ -53,8 +53,8 @@
       "name": "Cedar",
       "category": "ai",
       "labelKey": "home.ai_assistant",
-      "repo": "zhang-hongshen/ModelCraft",
-      "cliRepo": "zhang-hongshen/modelcraft-cli",
+      "repo": "zhang-hongshen/Cedar",
+      "cliRepo": "zhang-hongshen/cedar-cli",
       "applicationCategory": "ProductivityApplication",
       "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow", "river"],
       "featureKeys": [
@@ -76,7 +76,7 @@
       "name": "Robin",
       "category": "ai",
       "labelKey": "home.voice_assistant",
-      "repo": "zhang-hongshen/Vox",
+      "repo": "zhang-hongshen/Robin",
       "applicationCategory": "UtilitiesApplication",
       "connectedTo": ["laurel", "amber", "hollow", "acorn", "hazel", "willow"],
       "featureKeys": [
@@ -90,7 +90,7 @@
       "name": "Feather",
       "category": "ai",
       "labelKey": "home.dictation",
-      "repo": "zhang-hongshen/Steno",
+      "repo": "zhang-hongshen/Feather",
       "applicationCategory": "ProductivityApplication",
       "featureKeys": [
         ["feather.dictate_anywhere", "feather.dictate_anywhere_body"],
@@ -103,7 +103,7 @@
       "name": "Laurel",
       "category": "media",
       "labelKey": "home.media_library",
-      "repo": "zhang-hongshen/Arthub",
+      "repo": "zhang-hongshen/Laurel",
       "applicationCategory": "MultimediaApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -123,7 +123,7 @@
       "name": "Acorn",
       "category": "developer",
       "labelKey": "home.redis_client",
-      "repo": "zhang-hongshen/Keel",
+      "repo": "zhang-hongshen/Acorn",
       "applicationCategory": "DeveloperApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -141,7 +141,7 @@
       "name": "Willow",
       "category": "media",
       "labelKey": "home.vocal_pitch_correction",
-      "repo": "zhang-hongshen/TuneStudio",
+      "repo": "zhang-hongshen/Willow",
       "applicationCategory": "MultimediaApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -168,7 +168,7 @@
       "name": "Hollow",
       "category": "developer",
       "labelKey": "home.linux_containers",
-      "repo": "zhang-hongshen/Container",
+      "repo": "zhang-hongshen/Hollow",
       "applicationCategory": "DeveloperApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -191,7 +191,7 @@
       "name": "Amber",
       "category": "productivity",
       "labelKey": "home.notes_organization",
-      "repo": "zhang-hongshen/Cellar",
+      "repo": "zhang-hongshen/Amber",
       "applicationCategory": "ProductivityApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -212,7 +212,7 @@
       "name": "Hazel",
       "category": "developer",
       "labelKey": "home.database_client",
-      "repo": "zhang-hongshen/Quaero",
+      "repo": "zhang-hongshen/Hazel",
       "applicationCategory": "DeveloperApplication",
       "connectedBy": ["cedar", "robin"],
       "featureKeys": [
@@ -229,7 +229,7 @@
       "name": "Pebble",
       "category": "productivity",
       "labelKey": "home.trackpad_scale",
-      "repo": "zhang-hongshen/Pinch",
+      "repo": "zhang-hongshen/Pebble",
       "applicationCategory": "UtilitiesApplication",
       "featureKeys": [
         ["pebble.lcd_readout", "pebble.slanted_seven_segment_digits_a"],
@@ -252,7 +252,7 @@
       "name": "Maple",
       "category": "productivity",
       "labelKey": "home.scrolling_screenshots",
-      "repo": "zhang-hongshen/Screenshot",
+      "repo": "zhang-hongshen/Maple",
       "applicationCategory": "UtilitiesApplication",
       "featureKeys": [
         ["maple.capture", "maple.click_a_window_or_drag"],
@@ -273,7 +273,7 @@
       "connectedBy": ["cedar"],
       "category": "developer",
       "labelKey": "home.file_transfer",
-      "repo": "zhang-hongshen/Ferry",
+      "repo": "zhang-hongshen/River",
       "applicationCategory": "DeveloperApplication",
       "featureKeys": [
         ["river.browse_like_finder", "river.tabs_list_icon_and_column"],

@@ -10,6 +10,7 @@ import {
 } from "~/components/sections";
 import { Button } from "~/components/ui/button";
 import { getProduct, type AccentHandle } from "~/lib/products";
+import siteData from "~/lib/site-data.json";
 
 export const handle: AccentHandle = { accent: getProduct("cedar").accent };
 
@@ -24,6 +25,7 @@ const FEATURES: Feature[] = [
 
 export default function Cedar() {
     const { t } = useTranslation();
+    const { cliRepo } = siteData.products.cedar;
     return (
         <ProductPage id="cedar">
             <Hero id="cedar" tint="#159c79 18%">
@@ -46,9 +48,9 @@ export default function Cedar() {
                 <p className="mx-auto mt-4 max-w-[600px] text-lg text-muted-foreground">{t("cedar.cli_body")}</p>
                 <CedarCliPreview />
                 <div className="mt-7 flex flex-col items-center gap-3.5">
-                    <InstallCommand repo="zhang-hongshen/modelcraft-cli" name="Cedar CLI" />
+                    <InstallCommand repo={cliRepo} name="Cedar CLI" />
                     <Button asChild variant="outline" size="sm">
-                        <a href="https://github.com/zhang-hongshen/modelcraft-cli" target="_blank" rel="noreferrer">
+                        <a href={`https://github.com/${cliRepo}`} target="_blank" rel="noreferrer">
                             {t("cedar.cli_github")}
                         </a>
                     </Button>

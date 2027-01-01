@@ -3,6 +3,7 @@ import { memo } from "react";
 import { useText, type L } from "~/components/demo-text";
 import { MAC, TrafficLights } from "~/components/mac-ui";
 import { SFSymbol } from "~/components/sf-symbol";
+import { getProductSeo } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 // The window that was captured: Maple's own README in a reader, long enough to need scrolling.
@@ -97,7 +98,7 @@ export const Doc = memo(function Doc() {
             <div className="mt-4"><Lines widths={[95, 70]} /></div>
 
             <H2>{s(["Build", "构建", "建置"])}</H2>
-            <Code lines={["git clone https://github.com/zhang-hongshen/Screenshot.git Maple", "cd Maple", "open Maple.xcodeproj"]} />
+            <Code lines={[`git clone https://github.com/${getProductSeo("maple").repo}.git`, "cd Maple", "open Maple.xcodeproj"]} />
             <div className="mt-4"><Lines widths={[88, 92, 50]} /></div>
 
             <H2>{s(["Release", "发布", "發佈"])}</H2>

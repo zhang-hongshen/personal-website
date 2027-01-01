@@ -5,7 +5,7 @@ import { Glyph } from "~/components/glyph";
 import { ProductIcon } from "~/components/product-icon";
 import { PageMeta } from "~/components/seo";
 import { Badge } from "~/components/ui/badge";
-import { AUTHOR } from "~/lib/site";
+import { AUTHOR, getProductSeo } from "~/lib/site";
 import { cn } from "~/lib/utils";
 
 // Lucide-style strokes.
@@ -201,7 +201,7 @@ export default function Resume() {
                                     hue="#c8672e"
                                     mark={<ProductIcon id="cedar" width={34} height={34} />}
                                     title="Cedar"
-                                    href="https://github.com/zhang-hongshen/ModelCraft"
+                                    href={`https://github.com/${getProductSeo("cedar").repo}`}
                                     when={t("about.jan_2024_present")}
                                     bullets="about.bullets.cedar"
                                     stack={[["swift", "Swift"], "SwiftUI", "SwiftData", "MLX"]}
