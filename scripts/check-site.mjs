@@ -1,9 +1,14 @@
 // Check the deployed files and run the Pages request handler against those same assets.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
 import { LANGUAGES, localizedPath, markdownPath } from "../app/lib/languages.ts";
 import site from "../app/lib/site-data.json" with { type: "json" };
-import { onRequest } from "../functions/[[path]].ts";
+
+// Use Vite to load the same plain JSON import that Pages bundles for the request handler.
+const handler = fileURLToPath(new URL("../functions/[[path]].ts", import.meta.url));
+const { module: { onRequest } } = await runnerImport(handler);
 
 const out = new URL("../build/client/", import.meta.url);
 const read = (path) => readFileSync(new URL(path.slice(1), out), "utf8");

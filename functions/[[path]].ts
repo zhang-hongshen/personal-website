@@ -1,5 +1,5 @@
 import { FALLBACK, localizedPath, markdownPath, splitPath } from "../app/lib/languages.ts";
-import site from "../app/lib/site-data.json" with { type: "json" };
+import site from "../app/lib/site-data.json";
 
 // Cloudflare Pages Function for HTTP Markdown content negotiation (Accept: text/markdown).
 // Normal browser requests (Accept: text/html, ...) pass straight through to static HTML.

@@ -23,4 +23,8 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
       - run: npm run build
+      - name: Check Pages Functions with the Wrangler 3 bundler
+        env:
+          WRANGLER_SEND_METRICS: "false"
+        run: npx --yes wrangler@3.114.17 pages functions build functions --outdir "$RUNNER_TEMP/pages-functions" --build-output-directory build/client
       - run: npm run check:site
